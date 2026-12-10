@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "picn-response"
+version = "0.1.0"
+description = "Perturbation-informed prediction of receiver-cell transcriptional responses"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy"]
+
+[project.urls]
+Repository = "https://github.com/hurry060215-tech/PICN"
+
+[project.optional-dependencies]
+tests = ["pytest"]
+analysis = ["scikit-learn", "threadpoolctl", "matplotlib"]
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+picn_core = ["*.R"]
+
