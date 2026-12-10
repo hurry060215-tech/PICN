@@ -13,6 +13,7 @@ Saves frozen audit tables to picn_polished_manuscript_20261209/benchmarks/.
 import gzip
 from pathlib import Path
 from paths import DATA_ROOT, RESULTS
+from corpus_keys import verified_header
 import numpy as np
 import pandas as pd
 
@@ -114,10 +115,9 @@ def run_strict_single_factor_masked_4038_audit(summary_rows):
     ligands0 = sorted(lig_counts[lig_counts >= 10].index.tolist(), key=lambda l: (-lig_counts[l], l))
     sub_info = info[info["Treatment"].isin(ligands0)].copy()
 
-    with gzip.open(DIFF_PATH, "rt") as f:
-        hdr = f.readline().rstrip("\n").split("\t")
+    hdr = verified_header(DIFF_PATH, sub_info.index)
     names = ["symbol", *hdr]
-    keep_cols = [c for c in sub_info.index if c in set(hdr)]
+    keep_cols = sub_info.index.tolist()
     sub_info = sub_info.loc[keep_cols].copy()
 
     mat = pd.read_csv(

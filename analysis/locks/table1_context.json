@@ -1,0 +1,46 @@
+{
+  "note": "Previously frozen NON-LOSO cohort summaries. The three LOSO rows are computed during replay.",
+  "sources": {
+    "picn_scop_manuscript_redesign_20261209/evidence/f2_ci.tsv": "cda8bc3895e4ed536b4b100757d13dfef3330cfe7cac91baf3a453a8a96a45f7",
+    "picn_scop_manuscript_redesign_20261209/evidence/f2_errors.tsv": "aa73e8f2a7a794d2db37fef74eecb5478fa6ef9d90b519bef88c9a2225640e28",
+    "picn_scop_manuscript_redesign_20261209/evidence/f2_correlation.tsv": "87271849273e32dd0a1b22c37bebf4e1ce73d899d5017c99af56cc79ec6765df",
+    "picn_polished_manuscript_20261209/benchmarks/openpool30_extended_summary.tsv": "8a07e3767b034dac750f0b72218679aa5a31bfd8b2b77801c8a156e807109978",
+    "picn_scop_manuscript_redesign_20261209/evidence/f4_st2.tsv": "b041e9c323bc115c9415c12b0ca23eefbfbac8fbb7c0de708da4940474437f2f",
+    "picn_polished_manuscript_20261209/benchmarks/st2_enriched.tsv": "500374b17e392564b6ae01bf3a56c77b55457192bbe1bafa45f853212e200267",
+    "picn_scop_manuscript_redesign_20261209/evidence/f4_geometry.tsv": "f94a9b9634cb5f584b92ef93dfff454359579f333c501d366289122a739fcd19"
+  },
+  "rows": [
+    [
+      "GSE146374 ASMC (n=22)",
+      "Zero-shot omission",
+      "Frozen 45-donor Q",
+      "PICN fixed",
+      "ΔMSE -0.0136",
+      "[-0.0153, -0.0119] vs zero (22/22); median r 0.69/0.29"
+    ],
+    [
+      "GSE146374 30-pool combined",
+      "Deconvolution",
+      "Train-gated 30-Q",
+      "PICN (Ridge)",
+      "MSE 0.0287; Recall@2 88.6%",
+      "vs independent NN -20.3% (0.0359); vs independent -47.2% (0.0543)"
+    ],
+    [
+      "GSE96695 / GSE96694 ST2",
+      "Receptor state",
+      "Three-fold WT Q1",
+      "Known KO gate",
+      "WT−KO MSE -59.1% / -35.7%",
+      "KO arm (estimated Q0): -83.6% / -57.6%; state sign: 94.4% / 78.8%"
+    ],
+    [
+      "MCAO 9-channel Tgfb1 (rank 2)",
+      "Identifiability",
+      "5 MG + 4 OL A",
+      "Full null space",
+      "Aggregate δmax 1.02e-15",
+      "Receptor 0.888; edge 0.894"
+    ]
+  ]
+}

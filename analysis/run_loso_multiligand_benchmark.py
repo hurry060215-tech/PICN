@@ -16,6 +16,7 @@ import time
 import tracemalloc
 from pathlib import Path
 from paths import DATA_ROOT, RESULTS
+from corpus_keys import verified_header
 
 import numpy as np
 import pandas as pd
@@ -101,10 +102,9 @@ def load_corpus():
     sub_info = info[info["Treatment"].isin(ligands)].copy()
     print(f"  Selected {len(ligands)} ligands with >=10 studies ({len(sub_info)} contrasts, {sub_info['study'].nunique()} unique studies)")
 
-    with gzip.open(DIFF_PATH, "rt") as f:
-        hdr = f.readline().rstrip("\n").split("\t")
+    hdr = verified_header(DIFF_PATH, sub_info.index)
     names = ["symbol", *hdr]
-    keep_cols = [c for c in sub_info.index if c in set(hdr)]
+    keep_cols = sub_info.index.tolist()
     sub_info = sub_info.loc[keep_cols].copy()
 
     mat = pd.read_csv(
@@ -150,13 +150,25 @@ def load_corpus():
     unit_df = unit_df[meta_df.index].copy()
 
     print(f"  After QC: {len(ligands)} ligands, {len(meta_df)} study-level units, {len(unit_df)} genes")
+    axis = OUT_DIR.parent / "axes"
+    axis.mkdir(parents=True, exist_ok=True)
+    ordered_genes = sorted(unit_df.index)
+    pd.DataFrame({"gene": ordered_genes, "role": ["inference" if i % 2 == 0 else "evaluation" for i in range(len(ordered_genes))]}).to_csv(axis / "genes.tsv", sep="\t", index=False)
+    pd.Series(ligands, name="ligand").to_csv(axis / "ligands.tsv", sep="\t", index=False)
+    meta_df.to_csv(axis / "units.tsv", sep="\t", index=True)
+    unit_keys = sub_info["Treatment"] + "__" + sub_info["study"]
+    contrasts = sub_info.assign(unit_id=unit_keys, retained=unit_keys.isin(meta_df.index))
+    positions = {contrast: i for i, contrast in enumerate(hdr)}
+    contrasts["archive_column_0based"] = [positions[k] for k in contrasts.index]
+    contrasts.index.name = "source_contrast"
+    contrasts[["unit_id", "retained", "archive_column_0based"]].to_csv(axis / "source_contrasts.tsv", sep="\t")
     return ligands, meta_df, unit_df
 
 
 def load_nichenet(ligands, genes):
     print("[2/4] Loading NicheNet v2 ligand-target matrix for the 25 ligands ...")
     hgnc_needed = {LIGAND_TO_HGNC[l] for l in ligands if l in LIGAND_TO_HGNC}
-    with gzip.open(NICHENET_PATH, "rt") as f:
+    with gzip.open(NICHENET_PATH, "rt", encoding="utf-8") as f:
         nh = f.readline().rstrip("\n").split("\t")
     avail = [c for c in nh[1:] if c in hgnc_needed]
     nn = pd.read_csv(NICHENET_PATH, sep="\t", usecols=[nh[0], *avail], index_col=0)

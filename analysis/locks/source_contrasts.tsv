@@ -1,0 +1,1528 @@
+source_contrast	unit_id	retained	archive_column_0based
+TGFB1@Condition:fibroblast&Duration:12h@GSE99999.RNASeq.SRP109118_GRCh38	TGFB1__GSE99999	True	0
+TGFB1@Condition:fibroblast&Duration:48h@GSE99999.RNASeq.SRP109118_GRCh38	TGFB1__GSE99999	True	1
+IFNA&Duration:0.5h@Condition:Huh7@GSE48400.MicroArray.GPL10558	IFNA__GSE48400	True	2
+IFNA&Duration:12h@Condition:Huh7@GSE48400.MicroArray.GPL10558	IFNA__GSE48400	True	3
+IFNA&Duration:1h@Condition:Huh7@GSE48400.MicroArray.GPL10558	IFNA__GSE48400	True	4
+IFNA&Duration:24h@Condition:Huh7@GSE48400.MicroArray.GPL10558	IFNA__GSE48400	True	5
+IFNA&Duration:2h@Condition:Huh7@GSE48400.MicroArray.GPL10558	IFNA__GSE48400	True	6
+IFNA&Duration:4h@Condition:Huh7@GSE48400.MicroArray.GPL10558	IFNA__GSE48400	True	7
+IFNA&Duration:6h@Condition:Huh7@GSE48400.MicroArray.GPL10558	IFNA__GSE48400	True	8
+IFNB&Duration:0.5h@Condition:Huh7@GSE48400.MicroArray.GPL10558	IFNB__GSE48400	True	9
+IFNB&Duration:12h@Condition:Huh7@GSE48400.MicroArray.GPL10558	IFNB__GSE48400	True	10
+IFNB&Duration:1h@Condition:Huh7@GSE48400.MicroArray.GPL10558	IFNB__GSE48400	True	11
+IFNB&Duration:24h@Condition:Huh7@GSE48400.MicroArray.GPL10558	IFNB__GSE48400	True	12
+IFNB&Duration:2h@Condition:Huh7@GSE48400.MicroArray.GPL10558	IFNB__GSE48400	True	13
+IFNB&Duration:4h@Condition:Huh7@GSE48400.MicroArray.GPL10558	IFNB__GSE48400	True	14
+IFNB&Duration:6h@Condition:Huh7@GSE48400.MicroArray.GPL10558	IFNB__GSE48400	True	15
+TGFB1&Dose:15ng/mL_Duration:48h@Condition:Epidermal Keratinocyte@GSE24965.MicroArray.GPL6947	TGFB1__GSE24965	True	23
+TNFA&Dose:40 ng/ml@Condition:MDA-MB-231_with Apigenin@GSE120550.MicroArray.GPL17692	TNFA__GSE120550	True	24
+TNFA&Dose:40 ng/ml@Condition:MDA-MB-231_without Apigenin@GSE120550.MicroArray.GPL17692	TNFA__GSE120550	True	25
+TNFA&Dose:100 ng/ml@Condition:HT-29 colorectal adenocarcinoma cell line&Duration:16h@GSE69639.MicroArray.GPL96	TNFA__GSE69639	True	26
+TNFA&Dose:5 ng/ml@Condition:HT-29 colorectal adenocarcinoma cell line&Duration:16h@GSE69639.MicroArray.GPL96	TNFA__GSE69639	True	27
+TNFA&Dose:100 ng/ml@Condition:HT-29 colorectal adenocarcinoma cell line&Duration:4h@GSE69639.MicroArray.GPL96	TNFA__GSE69639	True	28
+TNFA&Dose:5 ng/ml@Condition:HT-29 colorectal adenocarcinoma cell line&Duration:4h@GSE69639.MicroArray.GPL96	TNFA__GSE69639	True	29
+TNFA&Dose:100 ng/ml@Condition:HT-29 colorectal adenocarcinoma cell line&Duration:8h@GSE69639.MicroArray.GPL96	TNFA__GSE69639	True	30
+TNFA&Dose:5 ng/ml@Condition:HT-29 colorectal adenocarcinoma cell line&Duration:8h@GSE69639.MicroArray.GPL96	TNFA__GSE69639	True	31
+TGFB1&Dose:2ng/ml@Condition:HK-2&Duration:48h@GSE20247.MicroArray.GPL6884	TGFB1__GSE20247	True	32
+IFNA@Condition:SLE keratinocytes@GSE124939.RNASeq.SRP178271_GRCh38	IFNA__GSE124939	True	33
+IFNA@Condition:normal keratinocytes@GSE124939.RNASeq.SRP178271_GRCh38	IFNA__GSE124939	True	34
+IFNB@Condition:SLE keratinocytes@GSE124939.RNASeq.SRP178271_GRCh38	IFNB__GSE124939	True	35
+IFNB@Condition:normal keratinocytes@GSE124939.RNASeq.SRP178271_GRCh38	IFNB__GSE124939	True	36
+IFNG@Condition:SLE keratinocytes@GSE124939.RNASeq.SRP178271_GRCh38	IFNG__GSE124939	True	37
+IFNG@Condition:normal keratinocytes@GSE124939.RNASeq.SRP178271_GRCh38	IFNG__GSE124939	True	38
+IFNB@Condition:PBMC&Duration:24h@GSE14386.MicroArray.HG-U133_Plus_2	IFNB__GSE14386	True	41
+IFNA&Duration:12h@Condition:BE(2)-C@GSE16450.MicroArray.HG-U133_Plus_2	IFNA__GSE16450	True	42
+IFNA&Duration:6h@Condition:BE(2)-C@GSE16450.MicroArray.HG-U133_Plus_2	IFNA__GSE16450	True	43
+IFNA&Duration:12h@Condition:RA-differentiated BE(2)-C@GSE16450.MicroArray.HG-U133_Plus_2	IFNA__GSE16450	True	44
+IFNA&Duration:6h@Condition:RA-differentiated BE(2)-C@GSE16450.MicroArray.HG-U133_Plus_2	IFNA__GSE16450	True	45
+TGFB1&Dose:10 ng/mL_Duration:24h@Condition:MRC5@GSE97829.RNASeq.SRP104002_GRCh38	TGFB1__GSE97829	True	47
+IL13&Dose:100 ng/mL@Condition:hTERT-immortalized human esophageal epithelial cell line_ALI@GSE65335.RNASeq.SRP052856_GRCh38	IL13__GSE65335	True	48
+IFNB&Dose:500 U/ml_Duration:12h@Condition:Huh7 cells@GSE69602.RNASeq.SRP059187_GRCh38	IFNB__GSE69602	False	50
+IL10&Duration:5d@Condition:Macrophage.CCR5-using HIV-1 inoculated@GSE55029.MicroArray.GPL10558	IL10__GSE55029	True	51
+IL4&Duration:5d@Condition:Macrophage.CCR5-using HIV-1 inoculated@GSE55029.MicroArray.GPL10558	IL4__GSE55029	True	52
+IL10&Duration:5d@Condition:Macrophage.CCR5-using HIV-1 non replicating inoculated@GSE55029.MicroArray.GPL10558	IL10__GSE55029	True	53
+IL4&Duration:5d@Condition:Macrophage.CCR5-using HIV-1 non replicating inoculated@GSE55029.MicroArray.GPL10558	IL4__GSE55029	True	54
+IL4&Duration:5d@Condition:Macrophage.CXCR4-using HIV-1 inoculated@GSE55029.MicroArray.GPL10558	IL4__GSE55029	True	55
+IL4&Duration:5d@Condition:Macrophage.CXCR4-using HIV-1 non replicating inoculated@GSE55029.MicroArray.GPL10558	IL4__GSE55029	True	56
+IL10&Duration:5d@Condition:Macrophage.Uninfected@GSE55029.MicroArray.GPL10558	IL10__GSE55029	True	57
+IL4&Duration:5d@Condition:Macrophage.Uninfected@GSE55029.MicroArray.GPL10558	IL4__GSE55029	True	58
+IFNA&Dose:5000 IU_Duration:6h@Condition:endodermal cells@GSE67848.RNASeq.SRP057149_GRCh38	IFNA__GSE67848	True	59
+IFNA&Dose:5000 IU_Duration:6h@Condition:immature hepatocytes@GSE67848.RNASeq.SRP057149_GRCh38	IFNA__GSE67848	True	60
+IFNA&Dose:5000 IU_Duration:6h@Condition:post differentiation hepatoblast@GSE67848.RNASeq.SRP057149_GRCh38	IFNA__GSE67848	True	61
+TGFB1@Condition:Induced Pluripotent Cell-derived Cardiac Progenitors@GSE98941.RNASeq.SRP107288_GRCh38	TGFB1__GSE98941	True	63
+IFNB@Condition:A549&Duration:24h@GSE12664.MicroArray.GPL6480	IFNB__GSE12664	True	64
+IFNB@Condition:A549&Duration:6h@GSE12664.MicroArray.GPL6480	IFNB__GSE12664	True	65
+TGFB1@Condition:CD4 Thelper&Duration:24h@GSE14330.MicroArray.HG-U133A_2	TGFB1__GSE14330	True	66
+TGFB1@Condition:CD4 Thelper&Duration:6h@GSE14330.MicroArray.HG-U133A_2	TGFB1__GSE14330	True	67
+IFNA&Dose:1000U_Duration:12h@Condition:H tert Fibroblasts@GSE60359.MicroArray.HTA-2_0	IFNA__GSE60359	True	69
+TNFA&Dose:50 ng/mL_Duration:3d@Condition:CD4-positive, alpha-beta memory T cell@E-MTAB-5622.RNASeq.ERP022441_GRCh38	TNFA__E-MTAB-5622	True	70
+TNFA&Dose:5 pg/ml@Condition:HUVEC+RBC@E-SGRP-3.MicroArray.HG-U133_Plus_2	TNFA__E-SGRP-3	True	71
+IL13@Condition:Blood (PBMC)&Duration:24h@GSE79027.RNASeq.SRP071332_GRCh38	IL13__GSE79027	True	72
+TGFB1&Dose:2ng/ml_Duration:12h@Condition:lung epithelial cells@GSE26858.MicroArray.GPL6480	TGFB1__GSE26858	False	73
+TGFB1&Dose:2ng/ml_Duration:24h@Condition:lung epithelial cells@GSE26858.MicroArray.GPL6480	TGFB1__GSE26858	False	74
+TGFB1&Dose:2ng/ml_Duration:2h@Condition:lung epithelial cells@GSE26858.MicroArray.GPL6480	TGFB1__GSE26858	False	75
+IL1B@Condition:chondrocytes@GSE68428.MicroArray.HuGene-2_0-st	IL1B__GSE68428	True	76
+IFNG@Condition:Whole Blood&Duration:24hrs@GSE78193.MicroArray.GPL6848	IFNG__GSE78193	True	77
+IFNG@Condition:Whole Blood&Duration:48hrs@GSE78193.MicroArray.GPL6848	IFNG__GSE78193	True	78
+IFNG&Dose:250uM@Condition:SPAC-1L@GSE56026.MicroArray.HG-U133_Plus_2	IFNG__GSE56026	True	79
+IFNG@Condition:Microglia&Duration:1h@GSE1432.MicroArray.GPL96	IFNG__GSE1432	True	90
+IFNG@Condition:Microglia&Duration:24h@GSE1432.MicroArray.GPL96	IFNG__GSE1432	True	91
+IFNG@Condition:Microglia&Duration:6h@GSE1432.MicroArray.GPL96	IFNG__GSE1432	True	92
+TNFA@Condition:HepG2&Duration:72h@GSE122660.MicroArray.GPL13158	TNFA__GSE122660	True	93
+TNFA@Condition:HuH7&Duration:72h@GSE122660.MicroArray.GPL13158	TNFA__GSE122660	True	94
+TNFA@Condition:PHH&Duration:72h@GSE122660.MicroArray.GPL13158	TNFA__GSE122660	True	95
+IL1B&Duration:4h@Condition:Chondrocyte@GSE74220.RNASeq.SRP065219_GRCh38	IL1B__GSE74220	True	96
+IL1B&Dose:5ng/ml_Duration:3h@Condition:HUVEC DHA pretreated@GSE57825.MicroArray.GPL4133	IL1B__GSE57825	True	97
+IFNG@Condition:Fibrosarcoma.HT1080@GSE128392.RNASeq.SRP188564_GRCh38	IFNG__GSE128392	True	98
+TNFA@Condition:Endothelial@GSE6257.MicroArray.HG-U133_Plus_2	TNFA__GSE6257	True	99
+IFNA@Condition:B-cell@GSE117637.RNASeq.SRP155182_GRCh38	IFNA__GSE117637	True	100
+IFNA@Condition:Fibroblast@GSE117637.RNASeq.SRP155182_GRCh38	IFNA__GSE117637	True	101
+TGFB1@Condition:primary human lung fibroblasts_AZD8055 treatment&Duration:24h@GSE102674.RNASeq.SRP115472_GRCh38	TGFB1__GSE102674	True	103
+TGFB1@Condition:primary human lung fibroblasts_no treatment&Duration:24h@GSE102674.RNASeq.SRP115472_GRCh38	TGFB1__GSE102674	True	104
+TGFB1@Condition:primary human lung fibroblasts_rapamycin treatment&Duration:24h@GSE102674.RNASeq.SRP115472_GRCh38	TGFB1__GSE102674	True	105
+TGFB1@Condition:CD4+ T cells@GSE7497.MicroArray.GPL2507	TGFB1__GSE7497	True	106
+IL1B&Dose:25 ng/ml@Condition:LNCaP&Duration:3d@GSE105088.RNASeq.SRP120165_GRCh38	IL1B__GSE105088	True	108
+TNFA@Condition:Keratinocyte&Duration:6h@GSE74407.MicroArray.GPL10558	TNFA__GSE74407	True	109
+IFNA@Condition:Endothelial@GSE3920.MicroArray.GPL96	IFNA__GSE3920	True	110
+IFNB@Condition:Endothelial@GSE3920.MicroArray.GPL96	IFNB__GSE3920	True	111
+IFNG@Condition:Endothelial@GSE3920.MicroArray.GPL96	IFNG__GSE3920	True	112
+IFNA@Condition:Fibroblast@GSE3920.MicroArray.GPL96	IFNA__GSE3920	True	113
+IFNG@Condition:Fibroblast@GSE3920.MicroArray.GPL96	IFNG__GSE3920	True	114
+TGFB1&Dose:10 ng/ml@Condition:skin tissue&Duration:48h@GSE109350.RNASeq.SRP131129_GRCh38	TGFB1__GSE109350	True	115
+IL10@Condition:Dendritic&Duration:12h@GSE45466.MicroArray.GPL10558	IL10__GSE45466	True	117
+IL6@Condition:Dendritic&Duration:12h@GSE45466.MicroArray.GPL10558	IL6__GSE45466	True	118
+IL10@Condition:Macrophage&Duration:24h@GSE47538.MicroArray.GPL13497	IL10__GSE47538	True	119
+IL13@Condition:Macrophage&Duration:24h@GSE47538.MicroArray.GPL13497	IL13__GSE47538	True	120
+IL4@Condition:Macrophage&Duration:24h@GSE47538.MicroArray.GPL13497	IL4__GSE47538	True	121
+TGFB1@Condition:Macrophage&Duration:24h@GSE47538.MicroArray.GPL13497	TGFB1__GSE47538	True	122
+IL13@Condition:Monocyte&Duration:24h@GSE47538.MicroArray.GPL13497	IL13__GSE47538	True	123
+IL4@Condition:Monocyte&Duration:24h@GSE47538.MicroArray.GPL13497	IL4__GSE47538	True	124
+IL13@Condition:Monocyte&Duration:6h@GSE47538.MicroArray.GPL13497	IL13__GSE47538	True	125
+IL4@Condition:Monocyte&Duration:6h@GSE47538.MicroArray.GPL13497	IL4__GSE47538	True	126
+IL13@Condition:Normal lung fibroblast&Duration:24h@GSE47538.MicroArray.GPL13497	IL13__GSE47538	True	127
+IL4@Condition:Normal lung fibroblast&Duration:24h@GSE47538.MicroArray.GPL13497	IL4__GSE47538	True	128
+TGFB1@Condition:Normal lung fibroblast&Duration:24h@GSE47538.MicroArray.GPL13497	TGFB1__GSE47538	True	129
+IFNB&Duration:6h@Condition:Fibroblast@GSE50954.MicroArray.GPL6104	IFNB__GSE50954	True	130
+IFNG&Duration:6h@Condition:Fibroblast@GSE50954.MicroArray.GPL6104	IFNG__GSE50954	True	131
+IFNG@Condition:Primary human fibroblasts&Duration:24h@GSE106523.MicroArray.GPL13497	IFNG__GSE106523	True	132
+IFNG@Condition:Primary human fibroblasts&Duration:3h@GSE106523.MicroArray.GPL13497	IFNG__GSE106523	True	133
+IFNG@Condition:Primary human fibroblasts&Duration:6h@GSE106523.MicroArray.GPL13497	IFNG__GSE106523	True	134
+IL1B&Dose:1 ng/ml_Duration:6h@Condition:Term decidual cells@GSE65835.MicroArray.HG-U133_Plus_2	IL1B__GSE65835	True	135
+IL4&Dose:10 nM@Condition:pNSC neural stem cells&Duration:3w@GSE108038.RNASeq.SRP126670_GRCh38	IL4__GSE108038	True	137
+IL4&Dose:10 nM@Condition:pNSC neural stem cells+ab42&Duration:3w@GSE108038.RNASeq.SRP126670_GRCh38	IL4__GSE108038	True	138
+TNFA&Dose:40 ng/ml@Condition:MDA-MB-468_with Apigenin@GSE133968.MicroArray.GPL17692	TNFA__GSE133968	True	139
+TNFA&Dose:40 ng/ml@Condition:MDA-MB-468_without Apigenin@GSE133968.MicroArray.GPL17692	TNFA__GSE133968	True	140
+MCSF@Condition:Monocyte@GSE9801.MicroArray.HG-U133_Plus_2	MCSF__GSE9801	False	142
+IL1B&Dose:10ng@Condition:OA synovial tissue@GSE49604.MicroArray.GPL10558	IL1B__GSE49604	True	143
+IL1B&Dose:10ng@Condition:RA synovial tissue@GSE49604.MicroArray.GPL10558	IL1B__GSE49604	True	144
+TGFB1@Condition:Human foreskin fibroblasts_with PCM@GSE16416.MicroArray.HG-U133_Plus_2	TGFB1__GSE16416	True	147
+TGFB1@Condition:Human foreskin fibroblasts_without PCM@GSE16416.MicroArray.HG-U133_Plus_2	TGFB1__GSE16416	True	148
+TNFA&Duration:1h@Condition:HeLa cells@GSE116284.RNASeq.SRP151461_GRCh38	TNFA__GSE116284	True	149
+IL1B@Condition:hiPSC-derived astrocytes@GSE120411.RNASeq.SRP162561_GRCh38	IL1B__GSE120411	True	150
+IL6@Condition:hiPSC-derived astrocytes@GSE120411.RNASeq.SRP162561_GRCh38	IL6__GSE120411	True	151
+TNFA@Condition:hiPSC-derived astrocytes@GSE120411.RNASeq.SRP162561_GRCh38	TNFA__GSE120411	True	152
+IFNB&Dose:100 IU/mL@Condition:THP-1&Duration:20h@GSE74047.MicroArray.GPL16699	IFNB__GSE74047	True	153
+IFNB&Dose:25 IU/mL@Condition:THP-1&Duration:20h@GSE74047.MicroArray.GPL16699	IFNB__GSE74047	True	154
+TNFA@Condition:HUVEC@GSE22175.MicroArray.HG-U133A_2	TNFA__GSE22175	True	155
+IFNB@Condition:purified peripheral blood&Duration:4h@GSE129093.RNASeq.SRP189956_GRCh38	IFNB__GSE129093	True	156
+IL13@Condition:Fibroblast.IMR-90@GSE47527.MicroArray.GPL6480	IL13__GSE47527	True	159
+TNFA&Dose:10 ng/ml_Duration:17h@Condition:Jurkat cells@GSE2504.MicroArray.GPL96	TNFA__GSE2504	True	160
+IFNG@Condition:PBMC LPS primed@GSE46914.MicroArray.HG-U133_Plus_2	IFNG__GSE46914	True	161
+IL4&Dose:20 ng/ml_Duration:48h@Condition:monocyte derived macrophages@GSE35433.MicroArray.GPL6947	IL4__GSE35433	True	162
+GMCSF@Condition:pDC&Duration:24h@GSE57915.MicroArray.HG-U133_Plus_2	GMCSF__GSE57915	True	163
+GMCSF@Condition:pDC&Duration:6h@GSE57915.MicroArray.HG-U133_Plus_2	GMCSF__GSE57915	True	164
+IL2@Condition:T CD8@GSE64713.RNASeq.SRP051736_GRCh38	IL2__GSE64713	True	168
+IFNB@Condition:THP1@GSE128113.RNASeq.SRP188099_GRCh38	IFNB__GSE128113	True	171
+IL2@Condition:NK cells-peripheral blood@GSE22886.MicroArray.HG-U133A	IL2__GSE22886	True	173
+IFNB&Dose:100IU/mL_Duration:18h@Condition:PBMC@GSE71634.MicroArray.GPL10558	IFNB__GSE71634	True	174
+IFNA@Condition:Whole Blood.healthy adult&Duration:6h@GSE103500.MicroArray.GPL10558	IFNA__GSE103500	True	175
+IFNG@Condition:Whole Blood.healthy adult&Duration:6h@GSE103500.MicroArray.GPL10558	IFNG__GSE103500	True	176
+IL1B@Condition:Whole Blood.healthy adult&Duration:6h@GSE103500.MicroArray.GPL10558	IL1B__GSE103500	True	178
+TNFA@Condition:Whole Blood.healthy adult&Duration:6h@GSE103500.MicroArray.GPL10558	TNFA__GSE103500	True	184
+IL1B@Condition:Whole Blood&Duration:2h@GSE25742.MicroArray.GPL10558	IL1B__GSE25742	True	202
+TNFA@Condition:Whole Blood&Duration:2h@GSE25742.MicroArray.GPL10558	TNFA__GSE25742	True	204
+IL1B@Condition:HAEC&Duration:4h@GSE89970.RNASeq.SRP093727_GRCh38	IL1B__GSE89970	True	205
+TNFA@Condition:HAEC&Duration:4h@GSE89970.RNASeq.SRP093727_GRCh38	TNFA__GSE89970	True	206
+TNFA&Dose:20 ng/ml@Condition:HASMCs&Duration:8h@GSE45251.MicroArray.GPL4133	TNFA__GSE45251	True	207
+IFNB@Condition:Epithelial&Duration:96h@GSE106782.MicroArray.GPL10558	IFNB__GSE106782	True	208
+IFNG&Dose:100 u/m@Condition:Dendritic@E-MTAB-1326.MicroArray.SAMHD1_and_IFN_human_cells	IFNG__E-MTAB-1326	True	209
+IFNB&Dose:100 u/m@Condition:HeLa@E-MTAB-1326.MicroArray.SAMHD1_and_IFN_human_cells	IFNB__E-MTAB-1326	True	210
+IFNG&Dose:100 u/m@Condition:HeLa@E-MTAB-1326.MicroArray.SAMHD1_and_IFN_human_cells	IFNG__E-MTAB-1326	True	211
+IFNB&Dose:100 u/m@Condition:Macrophage@E-MTAB-1326.MicroArray.SAMHD1_and_IFN_human_cells	IFNB__E-MTAB-1326	True	212
+IFNG&Dose:100 u/m@Condition:Macrophage@E-MTAB-1326.MicroArray.SAMHD1_and_IFN_human_cells	IFNG__E-MTAB-1326	True	213
+IFNB&Dose:100 u/m@Condition:SupT1@E-MTAB-1326.MicroArray.SAMHD1_and_IFN_human_cells	IFNB__E-MTAB-1326	True	214
+IFNG&Dose:100 u/m@Condition:SupT1@E-MTAB-1326.MicroArray.SAMHD1_and_IFN_human_cells	IFNG__E-MTAB-1326	True	215
+IFNB&Dose:100 u/m@Condition:THP1@E-MTAB-1326.MicroArray.SAMHD1_and_IFN_human_cells	IFNB__E-MTAB-1326	True	216
+IFNG&Dose:100 u/m@Condition:THP1@E-MTAB-1326.MicroArray.SAMHD1_and_IFN_human_cells	IFNG__E-MTAB-1326	True	217
+TGFB1&Duration:8h@Condition:Fibroblasts from morphological normal mucosa@GSE64192.MicroArray.GPL13158	TGFB1__GSE64192	True	218
+TGFB1&Duration:24h@Condition:Cardiac fibroblasts@GSE123018.RNASeq.SRP170957_GRCh38	TGFB1__GSE123018	True	219
+TGFB1&Duration:2h@Condition:Cardiac fibroblasts@GSE123018.RNASeq.SRP170957_GRCh38	TGFB1__GSE123018	True	220
+TGFB1&Duration:45min@Condition:Cardiac fibroblasts@GSE123018.RNASeq.SRP170957_GRCh38	TGFB1__GSE123018	True	221
+TGFB1&Duration:6h@Condition:Cardiac fibroblasts@GSE123018.RNASeq.SRP170957_GRCh38	TGFB1__GSE123018	True	222
+TGFB1&Duration:12h@Condition:dermal fibroblasts@GSE12493.MicroArray.GPL6480	TGFB1__GSE12493	False	223
+TGFB1&Duration:24h@Condition:dermal fibroblasts@GSE12493.MicroArray.GPL6480	TGFB1__GSE12493	False	224
+TGFB1&Duration:2h@Condition:dermal fibroblasts@GSE12493.MicroArray.GPL6480	TGFB1__GSE12493	False	225
+TGFB1&Duration:4h@Condition:dermal fibroblasts@GSE12493.MicroArray.GPL6480	TGFB1__GSE12493	False	226
+TGFB1&Duration:8h@Condition:dermal fibroblasts@GSE12493.MicroArray.GPL6480	TGFB1__GSE12493	False	227
+IL1B@Condition:primary human gingival fibroblasts@GSE68685.MicroArray.GPL10558	IL1B__GSE68685	True	229
+IFNA&Dose:1000IU/mL_Duration:24 h@Condition:A549@GSE60572.MicroArray.GPL10558	IFNA__GSE60572	True	230
+IFNA&Dose:1000IU/mL_Duration:6 h@Condition:A549@GSE60572.MicroArray.GPL10558	IFNA__GSE60572	True	231
+IFNA&Dose:100IU/mL_Duration:24 h@Condition:A549@GSE60572.MicroArray.GPL10558	IFNA__GSE60572	True	232
+IFNA&Dose:100IU/mL_Duration:6 h@Condition:A549@GSE60572.MicroArray.GPL10558	IFNA__GSE60572	True	233
+IFNA&Dose:500 U/ml@Condition:IHH cells&Duration:12h@GSE71732.MicroArray.GPL13497	IFNA__GSE71732	True	235
+IFNA&Dose:500 U/ml@Condition:IHH cells&Duration:18h@GSE71732.MicroArray.GPL13497	IFNA__GSE71732	True	236
+IFNA&Dose:500 U/ml@Condition:IHH cells&Duration:6h@GSE71732.MicroArray.GPL13497	IFNA__GSE71732	True	237
+TNFA&Dose:0.1 nM@Condition:trabecular bone cells&Duration:24h@GSE21727.MicroArray.GPL6104	TNFA__GSE21727	True	238
+TNFA&Dose:0.1 nM@Condition:trabecular bone cells&Duration:2h@GSE21727.MicroArray.GPL6104	TNFA__GSE21727	True	239
+IL4&Dose:10 ng/ml_Duration:48h@Condition:macrophages@GSE35434.MicroArray.GPL6947	IL4__GSE35434	True	240
+IFNA&Dose:10000 units/ml@Condition:HuH7&Duration:3d@GSE64794.MicroArray.GPL13607	IFNA__GSE64794	True	241
+IFNB&Duration:8h@Condition:monocyte derived dendritic cellc (DCs)@GSE52081.MicroArray.HG-U133_Plus_2	IFNB__GSE52081	True	242
+IL1B&Dose:20 ng/ml@Condition:epithelium of bronchus&Duration:4h@E-MTAB-7992.MicroArray.HG-U133_Plus_2	IL1B__E-MTAB-7992	True	243
+IL1B&Dose:40 ng/ml@Condition:epithelium of bronchus&Duration:4h@E-MTAB-7992.MicroArray.HG-U133_Plus_2	IL1B__E-MTAB-7992	True	244
+TNFA&Dose:20 ng/ml@Condition:epithelium of bronchus&Duration:4h@E-MTAB-7992.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-7992	True	245
+TNFA&Dose:40 ng/ml@Condition:epithelium of bronchus&Duration:4h@E-MTAB-7992.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-7992	True	246
+IL1B@Condition:Human_Epithelial_A549@GSE101868.RNASeq.SRP113550_GRCh38	IL1B__GSE101868	True	247
+TGFB1&Duration:4d@Condition:MCF7@GSE101809.MicroArray.HTA-2_0	TGFB1__GSE101809	True	248
+TGFB1@Condition:A549@GSE49644.MicroArray.HG-U133_Plus_2	TGFB1__GSE49644	True	252
+TGFB1@Condition:HCC827@GSE49644.MicroArray.HG-U133_Plus_2	TGFB1__GSE49644	True	253
+TGFB1@Condition:NCI-H358@GSE49644.MicroArray.HG-U133_Plus_2	TGFB1__GSE49644	True	254
+IL6@Condition:Macrophage@GSE8515.MicroArray.HG-U133A	IL6__GSE8515	True	256
+TGFB1&Duration:1d@Condition:MCF10A@GSE89152.RNASeq.SRP092049_GRCh38	TGFB1__GSE89152	True	257
+TGFB1&Duration:6d@Condition:MCF10A@GSE89152.RNASeq.SRP092049_GRCh38	TGFB1__GSE89152	True	258
+TGFB1&Dose:5ng/ml@Condition:M-BE&Duration:6d@GSE40374.MicroArray.GPL6480	TGFB1__GSE40374	True	259
+IFNG@Condition:GMCSF&Duration:12h@GSE46903.MicroArray.GPL6947	IFNG__GSE46903	True	260
+IFNG@Condition:GMCSF&Duration:24h@GSE46903.MicroArray.GPL6947	IFNG__GSE46903	True	261
+IFNG@Condition:GMCSF&Duration:6h@GSE46903.MicroArray.GPL6947	IFNG__GSE46903	True	262
+IFNG@Condition:GMCSF&Duration:72h@GSE46903.MicroArray.GPL6947	IFNG__GSE46903	True	263
+IL10@Condition:GMCSF&Duration:72h@GSE46903.MicroArray.GPL6947	IL10__GSE46903	True	264
+IL13@Condition:GMCSF&Duration:72h@GSE46903.MicroArray.GPL6947	IL13__GSE46903	True	265
+IL2@Condition:CD45RA+&Duration:96h@GSE46903.MicroArray.GPL6947	IL2__GSE46903	True	266
+IL4@Condition:GMCSF&Duration:12h@GSE46903.MicroArray.GPL6947	IL4__GSE46903	True	267
+IL4@Condition:GMCSF&Duration:24h@GSE46903.MicroArray.GPL6947	IL4__GSE46903	True	268
+IL4@Condition:GMCSF&Duration:6h@GSE46903.MicroArray.GPL6947	IL4__GSE46903	True	269
+IL4@Condition:GMCSF&Duration:72h@GSE46903.MicroArray.GPL6947	IL4__GSE46903	True	270
+GMCSF@Condition:Poly-Morphonuclear Neutrophil&Duration:6h@GSE76293.MicroArray.HG-U133_Plus_2	GMCSF__GSE76293	True	271
+TGFB1@Condition:Fibroblast.female@GSE97358.RNASeq.SRP102952_GRCh38	TGFB1__GSE97358	True	272
+TGFB1@Condition:Fibroblast.male@GSE97358.RNASeq.SRP102952_GRCh38	TGFB1__GSE97358	True	273
+IL2@Condition:B cells@GSE102460.RNASeq.SRP115151_GRCh38	IL2__GSE102460	True	274
+IL17A&Dose:1ng/ml@Condition:cultured primary keratinocytes@GSE24767.MicroArray.GPL6947	IL17A__GSE24767	True	275
+TNFA&Dose:1 ng/ml@Condition:cultured primary keratinocytes@GSE24767.MicroArray.GPL6947	TNFA__GSE24767	True	276
+TNFA&Dose:10 ng/ml@Condition:cultured primary keratinocytes@GSE24767.MicroArray.GPL6947	TNFA__GSE24767	True	277
+IL10@Condition:M1 MDM_CF&Duration:24h@GSE100521.MicroArray.GPL10558	IL10__GSE100521	True	278
+IL10@Condition:M1 MDM_nonCF&Duration:24h@GSE100521.MicroArray.GPL10558	IL10__GSE100521	True	279
+IL4@Condition:M1 MDM_CF&Duration:24h@GSE100521.MicroArray.GPL10558	IL4__GSE100521	True	280
+IL4@Condition:M1 MDM_nonCF&Duration:24h@GSE100521.MicroArray.GPL10558	IL4__GSE100521	True	281
+IFNA@Condition:endothelial progenitor cells (EPCs)/myeloid circulating angiogenic cells (CACs)_healthy@GSE26949.MicroArray.GPL11670	IFNA__GSE26949	True	282
+IL10@Condition:Monocytes&Duration:1h@GSE35683.MicroArray.HG-U133_Plus_2	IL10__GSE35683	True	283
+IL10@Condition:Polymorphonuclear cells&Duration:1h@GSE35683.MicroArray.HG-U133_Plus_2	IL10__GSE35683	True	284
+IFNG@Condition:HMEC1@GSE19082.MicroArray.GPL6104	IFNG__GSE19082	True	285
+IL6@Condition:HMEC1@GSE19082.MicroArray.GPL6104	IL6__GSE19082	True	286
+IL6&Dose:10ng/ml_Duration:12h@Condition:multiple myeloma cell line@GSE115558.MicroArray.GPL10332	IL6__GSE115558	True	288
+IL6&Dose:10ng/ml_Duration:24h@Condition:multiple myeloma cell line@GSE115558.MicroArray.GPL10332	IL6__GSE115558	True	289
+IL6&Dose:10ng/ml_Duration:6h@Condition:multiple myeloma cell line@GSE115558.MicroArray.GPL10332	IL6__GSE115558	True	290
+IL2&Dose:100 U/ml_Duration:5d@Condition:purified NK cells@GSE50838.MicroArray.HuGene-1_1-st-v1	IL2__GSE50838	True	291
+IL13@Condition:Epithelial&Duration:21d@GSE37693.MicroArray.GPL6947	IL13__GSE37693	False	292
+MCSF@Condition:CD34 positive hemapoietic stem cells@GSE107006.RNASeq.SRP125117_GRCh38	MCSF__GSE107006	False	293
+IL1B@Condition:Pacreatic islets&Duration:24h@GSE131320.RNASeq.SRP198958_GRCh38	IL1B__GSE131320	True	295
+IFNG&Dose:20 ng/mL_Duration:24h@Condition:Monocyte-derived macrophage@GSE64996.MicroArray.HuEx-1_0-st-v1	IFNG__GSE64996	False	296
+IFNA@Condition:Huh7@GSE13046.MicroArray.HG-U133A_2	IFNA__GSE13046	True	297
+IL10@Condition:PBMC&Duration:24h@GSE59184.MicroArray.HG-U133_Plus_2	IL10__GSE59184	True	299
+IL10@Condition:PBMC&Duration:6h@GSE59184.MicroArray.HG-U133_Plus_2	IL10__GSE59184	True	300
+IL4@Condition:PBMC&Duration:24h@GSE59184.MicroArray.HG-U133_Plus_2	IL4__GSE59184	True	303
+IL4@Condition:PBMC&Duration:6h@GSE59184.MicroArray.HG-U133_Plus_2	IL4__GSE59184	True	304
+IL2&Dose:200U_Duration:4h@Condition:Sez-4 cell line@GSE8687.MicroArray.HG-U133_Plus_2	IL2__GSE8687	True	305
+IL17A&Dose:200ng/mL_Duration:24h@Condition:CD14+ monocytes@GSE54884.MicroArray.HG-U133A_2	IL17A__GSE54884	True	306
+IFNG@Condition:HK-2&Duration:90m@GSE68942.MicroArray.GPL10558	IFNG__GSE68942	True	307
+IFNG@Condition:Primary human lung microvascular endothelial cells&Duration:24h@GSE106524.MicroArray.GPL13497	IFNG__GSE106524	True	308
+IFNG@Condition:Primary human lung microvascular endothelial cells&Duration:3h@GSE106524.MicroArray.GPL13497	IFNG__GSE106524	True	309
+IFNG@Condition:Primary human lung microvascular endothelial cells&Duration:6h@GSE106524.MicroArray.GPL13497	IFNG__GSE106524	True	310
+TGFB1@Condition:HaCat&Duration:12h@E-MTAB-265.MicroArray.log_rsn_normalized	TGFB1__E-MTAB-265	True	311
+TGFB1@Condition:HaCat&Duration:2h@E-MTAB-265.MicroArray.log_rsn_normalized	TGFB1__E-MTAB-265	True	312
+TGFB1@Condition:HaCat&Duration:4h@E-MTAB-265.MicroArray.log_rsn_normalized	TGFB1__E-MTAB-265	True	313
+TGFB1@Condition:primary human skin fibroblasts_with LPA@GSE125519.MicroArray.GPL17077	TGFB1__GSE125519	True	314
+TGFB1@Condition:primary human skin fibroblasts_without LPA@GSE125519.MicroArray.GPL17077	TGFB1__GSE125519	True	315
+TGFB1&Duration:2h@Condition:umbilical cord blood CD34+@GSE1802.MicroArray.GPL96	TGFB1__GSE1802	True	316
+TGFB1&Duration:4h@Condition:umbilical cord blood CD34+@GSE1802.MicroArray.GPL96	TGFB1__GSE1802	True	317
+IL2@Condition:NK@GSE62654.MicroArray.GPL17077	IL2__GSE62654	True	318
+IL1B&Dose:1ng/mL_Duration:4h@Condition:dermal fibroblasts@GSE86798.MicroArray.GPL10558	IL1B__GSE86798	True	319
+IL10@Condition:epithelial cell@GSE78095.MicroArray.GPL17077	IL10__GSE78095	True	321
+IL10@Condition:mesenchymal stem cell@GSE78095.MicroArray.GPL17077	IL10__GSE78095	True	322
+IL10@Condition:mesenchymal stromal cell@GSE78095.MicroArray.GPL17077	IL10__GSE78095	True	323
+IFNG@Condition:Macrophage&Duration:7d@GSE49706.MicroArray.GPL10558	IFNG__GSE49706	True	324
+TNFA@Condition:CD4+ T cells@GSE52182.MicroArray.GPL6947	TNFA__GSE52182	True	325
+TNFA&Dose:10 ng/mL_Duration:1 year@Condition:MUG-Chor1@GSE101867.MicroArray.GPL17692	TNFA__GSE101867	True	326
+TNFA&Dose:10 ng/mL_Duration:1 year@Condition:U-CH1@GSE101867.MicroArray.GPL17692	TNFA__GSE101867	True	327
+TGFB1@Condition:HPS-19I prostate stroma cells@GSE51622.MicroArray.GPL4133	TGFB1__GSE51622	True	328
+TNFA&Duration:6h@Condition:2D10 Jurkat T cells@GSE109460.RNASeq.SRP131100_GRCh38	TNFA__GSE109460	True	329
+IFNA&Dose:100IU/ml@Condition:HuH-7&Duration:24h@E-MEXP-714.MicroArray.HG-U133A	IFNA__E-MEXP-714	True	330
+IFNA&Dose:100IU/ml@Condition:HuH-7&Duration:2h@E-MEXP-714.MicroArray.HG-U133A	IFNA__E-MEXP-714	True	331
+IFNA&Dose:100IU/ml@Condition:HuH-7&Duration:48h@E-MEXP-714.MicroArray.HG-U133A	IFNA__E-MEXP-714	True	332
+IFNA&Dose:100IU/ml@Condition:HuH-7&Duration:72h@E-MEXP-714.MicroArray.HG-U133A	IFNA__E-MEXP-714	True	333
+IFNA&Dose:100IU/ml@Condition:HuH-7&Duration:8h@E-MEXP-714.MicroArray.HG-U133A	IFNA__E-MEXP-714	True	334
+IL6@Condition:BT-483&Duration:4d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	335
+IL6@Condition:BT-483&Duration:5d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	336
+IL6@Condition:BT-483&Duration:6d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	337
+IL6@Condition:BT474&Duration:4d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	338
+IL6@Condition:BT474&Duration:5d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	339
+IL6@Condition:BT474&Duration:6d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	340
+IL6@Condition:EFM-19&Duration:4d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	341
+IL6@Condition:EFM-19&Duration:5d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	342
+IL6@Condition:EFM-19&Duration:6d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	343
+IL6@Condition:HCC1428&Duration:4d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	344
+IL6@Condition:HCC1428&Duration:5d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	345
+IL6@Condition:HCC1428&Duration:6d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	346
+IL6@Condition:MCF-7&Duration:4d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	347
+IL6@Condition:MCF-7&Duration:5d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	348
+IL6@Condition:MCF-7&Duration:6d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	349
+IL6@Condition:MDA-MB-134VI&Duration:4d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	350
+IL6@Condition:MDA-MB-134VI&Duration:5d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	351
+IL6@Condition:MDA-MB-134VI&Duration:6d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	352
+IL6@Condition:MDA-MB-175-VIIdsRed&Duration:4d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	353
+IL6@Condition:MDA-MB-175-VIIdsRed&Duration:5d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	354
+IL6@Condition:MDA-MB-175-VIIdsRed&Duration:6d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	355
+IL6@Condition:MDA-MB-415&Duration:4d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	356
+IL6@Condition:MDA-MB-415&Duration:5d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	357
+IL6@Condition:MDA-MB-415&Duration:6d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	358
+IL6@Condition:T47D&Duration:4d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	359
+IL6@Condition:T47D&Duration:5d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	360
+IL6@Condition:T47D&Duration:6d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	361
+IL6@Condition:ZR-751&Duration:4d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	362
+IL6@Condition:ZR-751&Duration:5d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	363
+IL6@Condition:ZR-751&Duration:6d@GSE54329.MicroArray.HG-U219	IL6__GSE54329	True	364
+TNFA@Condition:Detroit 562 cells@GSE91019.RNASeq.SRP094747_GRCh38	TNFA__GSE91019	True	365
+IFNG&Dose:100 IU/mL_Duration:4d@Condition:fibroblasts@GSE38798.MicroArray.GPL6947	IFNG__GSE38798	True	366
+IL4@Condition:monocyte derived macrophage@GSE120084.RNASeq.SRP161956_GRCh38	IL4__GSE120084	True	369
+IL1B@Condition:Human Lung Fibroblasts&Duration:0.5h@GSE60880.MicroArray.HG-U133A_2	IL1B__GSE60880	True	370
+IL1B@Condition:Human Lung Fibroblasts&Duration:1.0h@GSE60880.MicroArray.HG-U133A_2	IL1B__GSE60880	True	371
+IL1B@Condition:Human Lung Fibroblasts&Duration:2.0h@GSE60880.MicroArray.HG-U133A_2	IL1B__GSE60880	True	372
+IL1B@Condition:Human Lung Fibroblasts&Duration:8.0h@GSE60880.MicroArray.HG-U133A_2	IL1B__GSE60880	True	373
+TGFB1@Condition:Human Lung Fibroblasts&Duration:8.0h@GSE60880.MicroArray.HG-U133A_2	TGFB1__GSE60880	True	374
+TNFA&Dose:2 ng/ml@Condition:HUVEC&Duration:5h@GSE2639.MicroArray.HG-U133A	TNFA__GSE2639	True	375
+IFNB@Condition:memory T-cells@GSE35601.MicroArray.HuGene-1_0-st-v1	IFNB__GSE35601	True	376
+IFNG&Duration:24h@Condition:Hela cells@GSE11299.MicroArray.GPL6790	IFNG__GSE11299	True	378
+IFNG&Duration:48h@Condition:Hela cells@GSE11299.MicroArray.GPL6790	IFNG__GSE11299	True	379
+IFNG&Duration:6h@Condition:Hela cells@GSE11299.MicroArray.GPL6790	IFNG__GSE11299	True	380
+IL4&Duration:6h@Condition:Daudi cells@GSE4846.MicroArray.GPL2895	IL4__GSE4846	True	381
+IL1B@Condition:Fibroblast&Duration:2h@GSE40560.MicroArray.GPL10558	IL1B__GSE40560	True	384
+IL1B@Condition:Fibroblast&Duration:6h@GSE40560.MicroArray.GPL10558	IL1B__GSE40560	True	385
+TNFA@Condition:Fibroblast&Duration:2h@GSE40560.MicroArray.GPL10558	TNFA__GSE40560	True	386
+TNFA@Condition:Fibroblast&Duration:6h@GSE40560.MicroArray.GPL10558	TNFA__GSE40560	True	387
+TGFB1@Condition:AoSMCs@GSE61128.MicroArray.HuEx-1_0-st-v2	TGFB1__GSE61128	False	388
+TGFB1@Condition:Myofibroblasts@GSE61128.MicroArray.HuEx-1_0-st-v2	TGFB1__GSE61128	False	389
+TGFB1@Condition:PANC1@GSE90111.RNASeq.SRP093771_GRCh38	TGFB1__GSE90111	True	390
+IL1B@Condition:vascular endothelial cells@GSE115311.RNASeq.SRP149723_GRCh38	IL1B__GSE115311	True	393
+TNFA@Condition:vascular endothelial cells@GSE115311.RNASeq.SRP149723_GRCh38	TNFA__GSE115311	True	394
+TGFB1&Duration:1h@Condition:HepG2@GSE45945.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE45945	True	396
+TGFB1&Duration:20m@Condition:HepG2@GSE45945.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE45945	True	397
+TGFB1&Duration:24h@Condition:HepG2@GSE45945.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE45945	True	398
+TGFB1&Duration:2h@Condition:HepG2@GSE45945.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE45945	True	399
+TGFB1&Duration:4h@Condition:HepG2@GSE45945.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE45945	True	400
+TGFB1@Condition:Cardiac fibroblasts&Duration:24h@GSE96975.RNASeq.SRP102374_GRCh38	TGFB1__GSE96975	True	402
+IFNB&Dose:10U/ml@Condition:Astrocytes.CBL&Duration:4h@GSE89476.RNASeq.SRP092519_GRCh38	IFNB__GSE89476	True	403
+IFNB&Dose:10U/ml@Condition:Astrocytes.CTX&Duration:4h@GSE89476.RNASeq.SRP092519_GRCh38	IFNB__GSE89476	True	404
+IL13@Condition:Fibroblast.IMR90&Duration:24h@GSE47542.MicroArray.GPL6480	IL13__GSE47542	True	405
+IL4@Condition:Fibroblast.IMR90&Duration:24h@GSE47542.MicroArray.GPL6480	IL4__GSE47542	True	406
+TNFA@Condition:Fibroblast.IMR90&Duration:24h@GSE47542.MicroArray.GPL6480	TNFA__GSE47542	True	407
+IL1B&Dose:10 ng/ml_Duration:1h@Condition:amnion mesenchymal cells@GSE26315.MicroArray.HG-U133A_2	IL1B__GSE26315	True	408
+IL1B&Dose:10 ng/ml_Duration:8h@Condition:amnion mesenchymal cells@GSE26315.MicroArray.HG-U133A_2	IL1B__GSE26315	True	409
+IFNG@Condition:primary keratinocytes@GSE12109.MicroArray.GPL571	IFNG__GSE12109	True	410
+IL17A@Condition:primary keratinocytes@GSE12109.MicroArray.GPL571	IL17A__GSE12109	True	411
+IL22@Condition:primary keratinocytes@GSE12109.MicroArray.GPL571	IL22__GSE12109	True	412
+IL13&Dose:100ng/ml@Condition:control transduced_ESCC@E-MEXP-3345.MicroArray.HuGene-1_0-st-v1	IL13__E-MEXP-3345	True	413
+TNFA&Dose:10ng/mL_Duration:2h@Condition:HCT116+DMSO@GSE101628.RNASeq.SRP112886_GRCh38	TNFA__GSE101628	True	414
+TNFA&Dose:10ng/mL_Duration:2h@Condition:HCT116+SnxB@GSE101628.RNASeq.SRP112886_GRCh38	TNFA__GSE101628	True	415
+IL6&Dose:10 ng/ml_Duration:1h@Condition:HepG2@GSE4885.MicroArray.HG-U133A	IL6__GSE4885	True	419
+IL6&Dose:10 ng/ml_Duration:4h@Condition:HepG2@GSE4885.MicroArray.HG-U133A	IL6__GSE4885	True	420
+IFNG&Dose:100 u/m@Condition:primary cell@E-MTAB-5316.RNASeq.ERP020771_GRCh38	IFNG__E-MTAB-5316	True	421
+TGFB1&Dose:5ng/mL of_Duration:48h@Condition:normal ovarian fibroblasts cells@GSE40266.MicroArray.HG-U133_Plus_2	TGFB1__GSE40266	True	422
+IFNB@Condition:T CD4&Duration:4h@GSE60235.MicroArray.HuGene-1_0-st-v1	IFNB__GSE60235	True	424
+TGFB1&Dose:2ng/ml_Duration:24h@Condition:coronary artery smooth muscle cell@GSE85910.RNASeq.SRP082518_GRCh38	TGFB1__GSE85910	True	425
+TGFB1&Duration:12d@Condition:MCF10A@GSE122093.RNASeq.SRP167686_GRCh38	TGFB1__GSE122093	True	426
+TGFB1&Duration:12h@Condition:MCF10A@GSE122093.RNASeq.SRP167686_GRCh38	TGFB1__GSE122093	True	427
+TGFB1&Duration:21d@Condition:MCF10A@GSE122093.RNASeq.SRP167686_GRCh38	TGFB1__GSE122093	True	428
+TGFB1&Duration:2d@Condition:MCF10A@GSE122093.RNASeq.SRP167686_GRCh38	TGFB1__GSE122093	True	429
+TGFB1&Duration:3d@Condition:MCF10A@GSE122093.RNASeq.SRP167686_GRCh38	TGFB1__GSE122093	True	430
+TGFB1&Duration:5d@Condition:MCF10A@GSE122093.RNASeq.SRP167686_GRCh38	TGFB1__GSE122093	True	431
+TGFB1&Duration:8d@Condition:MCF10A@GSE122093.RNASeq.SRP167686_GRCh38	TGFB1__GSE122093	True	432
+IL4@Condition:primary bronchial epithelial cells&Duration:12h@GSE78914.MicroArray.HG-U133_Plus_2	IL4__GSE78914	True	434
+IL4@Condition:primary bronchial epithelial cells&Duration:24h@GSE78914.MicroArray.HG-U133_Plus_2	IL4__GSE78914	True	435
+IL4@Condition:primary bronchial epithelial cells&Duration:6h@GSE78914.MicroArray.HG-U133_Plus_2	IL4__GSE78914	True	436
+IL4@Condition:primary bronchial epithelial cells&Duration:72h@GSE78914.MicroArray.HG-U133_Plus_2	IL4__GSE78914	True	437
+IL1B&Dose:15 pg/ml_Duration:13h@Condition:MH7A@GSE72575.MicroArray.HuGene-1_0-st-v1	IL1B__GSE72575	True	438
+GMCSF@Condition:Monocyte@GSE123573.RNASeq.SRP173248_GRCh38	GMCSF__GSE123573	True	439
+MCSF@Condition:Monocyte@GSE123573.RNASeq.SRP173248_GRCh38	MCSF__GSE123573	False	440
+TGFB1&Duration:48h@Condition:Panc-1 Pancreatic Cancer@GSE23952.MicroArray.HG-U133_Plus_2	TGFB1__GSE23952	True	442
+IL2@Condition:Normal control PBMCs@GSE7345.MicroArray.HG-U133_Plus_2	IL2__GSE7345	True	443
+TGFB1@Condition:normal colon@GSE79461.MicroArray.HT_HG-U133_Plus_PM	TGFB1__GSE79461	True	444
+TGFB1@Condition:organoid culture of tubular adenoma@GSE79461.MicroArray.HT_HG-U133_Plus_PM	TGFB1__GSE79461	True	445
+IFNA&Dose:10^5 IU/ml_Duration:2h@Condition:Fibroblast@GSE38652.MicroArray.GPL10558	IFNA__GSE38652	False	446
+IFNA&Dose:10^5 IU/ml_Duration:8h@Condition:Fibroblast@GSE38652.MicroArray.GPL10558	IFNA__GSE38652	False	447
+IL1B&Dose:20ng/ml_Duration:2h@Condition:Fibroblast@GSE38652.MicroArray.GPL10558	IL1B__GSE38652	False	448
+IL1B&Dose:20ng/ml_Duration:8h@Condition:Fibroblast@GSE38652.MicroArray.GPL10558	IL1B__GSE38652	False	449
+IFNA@Condition:Endothelial Progenitor@GSE26951.MicroArray.HG-U133_Plus_2	IFNA__GSE26951	True	451
+IFNA&Dose:1,000 U/ml_Duration:72h@Condition:Melanoma cell line@GSE19428.MicroArray.HG-U133A_2	IFNA__GSE19428	True	452
+IFNG&Dose:100 U/ml_Duration:72h@Condition:Melanoma cell line@GSE19428.MicroArray.HG-U133A_2	IFNG__GSE19428	True	453
+TNFA&Dose:10 ng/ml_Duration:72h@Condition:Melanoma cell line@GSE19428.MicroArray.HG-U133A_2	TNFA__GSE19428	True	454
+TGFB1&Dose:10 uM@Condition:iPS+Rock@GSE103945.RNASeq.SRP117905_GRCh38	TGFB1__GSE103945	True	455
+TGFB1&Dose:10 uM@Condition:iPS+Rock+8Br-cAMP@GSE103945.RNASeq.SRP117905_GRCh38	TGFB1__GSE103945	True	456
+TGFB1&Dose:10 uM@Condition:iPS+Rock+BMP4@GSE103945.RNASeq.SRP117905_GRCh38	TGFB1__GSE103945	True	457
+IFNA&Dose:1000 IU/ml@Condition:Human ovarian cancer cells&Duration:5h@GSE10943.MicroArray.HG-U133_Plus_2	IFNA__GSE10943	True	458
+IFNG&Dose:20 ng/mL_Duration:24h@Condition:Alveolar macrophage@GSE64995.MicroArray.HuEx-1_0-st-v1	IFNG__GSE64995	False	459
+IL6&Duration:1h@Condition:Human multiple myeloma cells (INA6)@GSE29793.MicroArray.GPL13648	IL6__GSE29793	True	460
+IL4@Condition:Macrophage@GSE5099.MicroArray.HG-U133A	IL4__GSE5099	True	465
+GMCSF@Condition:Monocyte@GSE63662.MicroArray.HG-U133_Plus_2	GMCSF__GSE63662	True	467
+IFNB@Condition:Placenta@GSE104348.RNASeq.SRP119002_GRCh38	IFNB__GSE104348	True	470
+IL6&Dose:5 ng/ml_Duration:18h@Condition:LNCaP@GSE47973.MicroArray.HT_HG-U133_Plus_PM	IL6__GSE47973	True	473
+IL6&Dose:5 ng/ml_Duration:18h@Condition:MDA Pca 2b@GSE47973.MicroArray.HT_HG-U133_Plus_PM	IL6__GSE47973	True	474
+IL6@Condition:Ovarian cancer cell line@GSE20272.MicroArray.HG-U133_Plus_2	IL6__GSE20272	True	478
+IL2@Condition:CD4+ T cell@GSE16993.MicroArray.GPL2507	IL2__GSE16993	True	479
+IFNA&Dose:1000 IU/ml@Condition:HTLV-1-infected CD4+ T cells&Duration:6h@GSE34870.MicroArray.GPL6480	IFNA__GSE34870	True	480
+IFNB&Dose:1000 IU/ml@Condition:HTLV-1-infected CD4+ T cells&Duration:6h@GSE34870.MicroArray.GPL6480	IFNB__GSE34870	True	481
+IL2@Condition:PBMC-derived T lymphocytes@GSE13909.MicroArray.HG-U133_Plus_2	IL2__GSE13909	True	482
+IL2@Condition:peripheral blood T lymphocytes@GSE13909.MicroArray.HG-U133_Plus_2	IL2__GSE13909	True	483
+IL2@Condition:spleen-derived T lymphocytes@GSE13909.MicroArray.HG-U133_Plus_2	IL2__GSE13909	True	484
+IFNA&Dose:500U/ml@Condition:HT1080&Duration:12h@GSE31019.MicroArray.HuGene-1_0-st-v1	IFNA__GSE31019	True	486
+IFNA&Dose:500U/ml@Condition:HT1080&Duration:6h@GSE31019.MicroArray.HuGene-1_0-st-v1	IFNA__GSE31019	True	487
+IFNA&Dose:500U/ml@Condition:SKOV3&Duration:6h@GSE31019.MicroArray.HuGene-1_0-st-v1	IFNA__GSE31019	True	488
+TGFB1&Duration:24h@Condition:dermal fibroblasts@GSE137107.MicroArray.HuGene-2_0-st	TGFB1__GSE137107	True	490
+TGFB1&Duration:2h@Condition:dermal fibroblasts@GSE137107.MicroArray.HuGene-2_0-st	TGFB1__GSE137107	True	491
+TGFB1&Duration:6h@Condition:dermal fibroblasts@GSE137107.MicroArray.HuGene-2_0-st	TGFB1__GSE137107	True	492
+IL6&Dose:10 ng/ml@Condition:T CD4+CD25-&Duration:24h@GSE78922.RNASeq.SRP071170_GRCh38	IL6__GSE78922	True	493
+TGFB1@Condition:activated naive CD4 T cells@GSE78276.RNASeq.SRP070776_GRCh38	TGFB1__GSE78276	True	495
+IL13@Condition:monocyte derived macrophage@GSE120086.RNASeq.SRP161957_GRCh38	IL13__GSE120086	True	496
+IL4@Condition:monocyte derived macrophage@GSE120086.RNASeq.SRP161957_GRCh38	IL4__GSE120086	True	497
+IL2@Condition:T CD4&Duration:12h@GSE7571.MicroArray.GPL887	IL2__GSE7571	False	501
+IL2@Condition:T CD4&Duration:24h@GSE7571.MicroArray.GPL887	IL2__GSE7571	False	502
+IL2@Condition:T CD4&Duration:48h@GSE7571.MicroArray.GPL887	IL2__GSE7571	False	503
+IL2@Condition:T CD4&Duration:6h@GSE7571.MicroArray.GPL887	IL2__GSE7571	False	504
+IL2@Condition:T CD4&Duration:72h@GSE7571.MicroArray.GPL887	IL2__GSE7571	False	505
+IFNG@Condition:AALEB@GSE77154.MicroArray.HG-U133_Plus_2	IFNG__GSE77154	True	506
+TGFB1&Duration:30d@Condition:HCC827 cell line@GSE123031.MicroArray.GPL10558	TGFB1__GSE123031	True	507
+IFNG&Dose:1ng/mL@Condition:ALF1 plasma cell leukaemia cell line&Duration:2h@GSE94057.RNASeq.SRP097749_GRCh38	IFNG__GSE94057	False	508
+IFNA@Condition:primary human monocyte-derived macrophages (MDMs)@GSE54455.MicroArray.GPL6884	IFNA__GSE54455	True	509
+IL4@Condition:Macrophage@GSE123603.RNASeq.SRP173264_GRCh38	IL4__GSE123603	True	510
+IL6@Condition:Macrophage@GSE123603.RNASeq.SRP173264_GRCh38	IL6__GSE123603	True	511
+IFNB@Condition:monocyte-derived macrophages@E-MTAB-1437.MicroArray.Transformed_data_file	IFNB__E-MTAB-1437	True	513
+IFNG@Condition:Umbilical vein endothelial cells@GSE76340.MicroArray.GPL10558	IFNG__GSE76340	True	514
+TGFB1&Dose:5 ng/mL@Condition:Bronchial epithelial cells@GSE100574.RNASeq.SRP110620_GRCh38	TGFB1__GSE100574	True	515
+TGFB1&Dose:5 ng/mL@Condition:Bronchial epithelial cells+Estrogen@GSE100574.RNASeq.SRP110620_GRCh38	TGFB1__GSE100574	True	516
+TGFB1&Dose:10 ng/ml@Condition:Human Osteoblast Cell Line@GSE17843.MicroArray.GPL4133	TGFB1__GSE17843	True	518
+IL17A&Dose:10ng/ml@Condition:bronchial airway smooth muscle (ASM) cells&Duration:2h@GSE35643.MicroArray.HuGene-1_0-st-v1	IL17A__GSE35643	True	519
+IFNG@Condition:B cell@GSE111475.MicroArray.GPL10558	IFNG__GSE111475	True	520
+TGFB1&Dose:2.5 ng/ml_Duration:5d@Condition:A549@GSE100292.RNASeq.SRP110004_GRCh38	TGFB1__GSE100292	True	522
+IL1B&Dose:1ng/ml@Condition:Endometrial Stromal.T-HESC@GSE40007.MicroArray.GPL2895	IL1B__GSE40007	True	524
+TNFA&Dose:5ng/ml@Condition:Endometrial Stromal.T-HESC@GSE40007.MicroArray.GPL2895	TNFA__GSE40007	True	525
+IFNG@Condition:monocyte-dervied macrophages&Duration:24h@GSE82227.RNASeq.SRP076097_GRCh38	IFNG__GSE82227	True	526
+IFNG@Condition:monocyte-dervied macrophages&Duration:2h@GSE82227.RNASeq.SRP076097_GRCh38	IFNG__GSE82227	True	527
+IFNG@Condition:monocyte-dervied macrophages&Duration:6h@GSE82227.RNASeq.SRP076097_GRCh38	IFNG__GSE82227	True	528
+TGFB1@Condition:hepatocellular carcinoma cell line@GSE10393.MicroArray.HT_HG-U133A	TGFB1__GSE10393	True	530
+IL13@Condition:Lymphoma&Duration:0.5h@GSE23591.MicroArray.HuGene-1_0-st-v1	IL13__GSE23591	True	531
+IL13@Condition:Lymphoma&Duration:0h@GSE23591.MicroArray.HuGene-1_0-st-v1	IL13__GSE23591	True	532
+IL13@Condition:Lymphoma&Duration:1.5h@GSE23591.MicroArray.HuGene-1_0-st-v1	IL13__GSE23591	True	533
+IL13@Condition:Lymphoma&Duration:12h@GSE23591.MicroArray.HuGene-1_0-st-v1	IL13__GSE23591	True	534
+IL13@Condition:Lymphoma&Duration:1h@GSE23591.MicroArray.HuGene-1_0-st-v1	IL13__GSE23591	True	535
+IL13@Condition:Lymphoma&Duration:2h@GSE23591.MicroArray.HuGene-1_0-st-v1	IL13__GSE23591	True	536
+IL13@Condition:Lymphoma&Duration:3h@GSE23591.MicroArray.HuGene-1_0-st-v1	IL13__GSE23591	True	537
+IL13@Condition:Lymphoma&Duration:4h@GSE23591.MicroArray.HuGene-1_0-st-v1	IL13__GSE23591	True	538
+IL13@Condition:Lymphoma&Duration:6h@GSE23591.MicroArray.HuGene-1_0-st-v1	IL13__GSE23591	True	539
+IL13@Condition:Lymphoma&Duration:8h@GSE23591.MicroArray.HuGene-1_0-st-v1	IL13__GSE23591	True	540
+TNFA&Dose:10 ng/mL_Duration:1w@Condition:Chordoma cell@GSE101866.MicroArray.GPL17692	TNFA__GSE101866	True	541
+IL4@Condition:peripheral blood- isolated CD14 monocytes@GSE114181.MicroArray.HG-U133_Plus_2	IL4__GSE114181	True	542
+IFNB&Dose:500U/mL@Condition:A549@GSE35267.MicroArray.GPL10558	IFNB__GSE35267	True	543
+IFNA@Condition:HNEC@GSE19182.MicroArray.HuGene-1_0-st-v1	IFNA__GSE19182	True	545
+IFNB@Condition:HNEC@GSE19182.MicroArray.HuGene-1_0-st-v1	IFNB__GSE19182	True	546
+IFNG@Condition:HNEC@GSE19182.MicroArray.HuGene-1_0-st-v1	IFNG__GSE19182	True	547
+IL13@Condition:HNEC@GSE19182.MicroArray.HuGene-1_0-st-v1	IL13__GSE19182	True	548
+IL4@Condition:HNEC@GSE19182.MicroArray.HuGene-1_0-st-v1	IL4__GSE19182	True	549
+IL10&Duration:2d@Condition:Circulating macrophage@GSE97744.RNASeq.SRP103864_GRCh38	IL10__GSE97744	True	550
+IFNA&Dose:1000IU/mL_Duration:12h@Condition:primary dermal fibroblast.Control@GSE119709.RNASeq.SRP160881_GRCh38	IFNA__GSE119709	True	551
+IFNA&Dose:1000IU/mL_Duration:12h@Condition:primary dermal fibroblast.Patient@GSE119709.RNASeq.SRP160881_GRCh38	IFNA__GSE119709	True	552
+IFNA&Dose:1000IU/mL_Duration:6h@Condition:primary dermal fibroblast.Control@GSE119709.RNASeq.SRP160881_GRCh38	IFNA__GSE119709	True	553
+IFNA&Dose:1000IU/mL_Duration:6h@Condition:primary dermal fibroblast.Patient@GSE119709.RNASeq.SRP160881_GRCh38	IFNA__GSE119709	True	554
+TGFB1&Dose:0.5ng/ml@Condition:human OSCC cell line@GSE74580.MicroArray.GPL10558	TGFB1__GSE74580	True	555
+TNFA&Dose:2 ng/ml@Condition:HMEC&Duration:5h@GSE2638.MicroArray.HG-U133A	TNFA__GSE2638	True	561
+IL10@Condition:Monocytes@GSE82315.MicroArray.HuGene-1_0-st-v1	IL10__GSE82315	True	562
+IFNG&Dose:50 n/m_Duration:12h@Condition:A375@E-MEXP-3720.MicroArray.HuGene-1_0-st-v1	IFNG__E-MEXP-3720	True	563
+IFNG&Dose:50 n/m_Duration:24h@Condition:A375@E-MEXP-3720.MicroArray.HuGene-1_0-st-v1	IFNG__E-MEXP-3720	True	564
+IFNG&Dose:50 n/m_Duration:3h@Condition:A375@E-MEXP-3720.MicroArray.HuGene-1_0-st-v1	IFNG__E-MEXP-3720	True	565
+IFNG&Dose:50 n/m_Duration:48h@Condition:A375@E-MEXP-3720.MicroArray.HuGene-1_0-st-v1	IFNG__E-MEXP-3720	True	566
+IFNG&Dose:50 n/m_Duration:72h@Condition:A375@E-MEXP-3720.MicroArray.HuGene-1_0-st-v1	IFNG__E-MEXP-3720	True	567
+IFNG@Condition:Human monocyte-derived dendritic cells@GSE47621.MicroArray.HuGene-1_0-st-v1	IFNG__GSE47621	True	568
+TGFB1@Condition:Microglia@GSE76734.MicroArray.HuGene-2_0-st	TGFB1__GSE76734	True	569
+IFNB&Dose:100 u/m@Condition:PBMC&Duration:18h@E-MTAB-1724.MicroArray.HuGene-1_1-st-v1	IFNB__E-MTAB-1724	True	570
+IFNB&Dose:100 u/m@Condition:PBMC&Duration:2h@E-MTAB-1724.MicroArray.HuGene-1_1-st-v1	IFNB__E-MTAB-1724	True	571
+IFNB&Dose:100 u/m@Condition:PBMC&Duration:6h@E-MTAB-1724.MicroArray.HuGene-1_1-st-v1	IFNB__E-MTAB-1724	True	572
+TNFA&Duration:24h@Condition:Aortic Endothelial Cells@GSE126198.RNASeq.SRP184297_GRCh38	TNFA__GSE126198	True	573
+TNFA&Duration:4h@Condition:Aortic Endothelial Cells@GSE126198.RNASeq.SRP184297_GRCh38	TNFA__GSE126198	True	574
+IL17A@Condition:dendritic cells@GSE53163.MicroArray.HG-U133_Plus_2	IL17A__GSE53163	True	575
+IFNA&Dose:1000 u/ml@Condition:HSG&Duration:12h@GSE41291.MicroArray.GPL6947	IFNA__GSE41291	True	576
+IFNG&Dose:50 ng/ml@Condition:HSG&Duration:12h@GSE41291.MicroArray.GPL6947	IFNG__GSE41291	True	577
+IFNA&Dose:1000 u/ml@Condition:HSG&Duration:24h@GSE41291.MicroArray.GPL6947	IFNA__GSE41291	True	578
+IFNG&Dose:50 ng/ml@Condition:HSG&Duration:24h@GSE41291.MicroArray.GPL6947	IFNG__GSE41291	True	579
+IFNA&Dose:1000 u/ml@Condition:HSG&Duration:48h@GSE41291.MicroArray.GPL6947	IFNA__GSE41291	True	580
+IFNG&Dose:50 ng/ml@Condition:HSG&Duration:48h@GSE41291.MicroArray.GPL6947	IFNG__GSE41291	True	581
+IFNA&Dose:1000 u/ml@Condition:HSG&Duration:4h@GSE41291.MicroArray.GPL6947	IFNA__GSE41291	True	582
+IFNG&Dose:50 ng/ml@Condition:HSG&Duration:4h@GSE41291.MicroArray.GPL6947	IFNG__GSE41291	True	583
+IFNB@Condition:Dendritic@GSE54970.MicroArray.HG-U133_Plus_2	IFNB__GSE54970	True	584
+IFNB&Dose:1000Units/mL_Duration:8h@Condition:A375@GSE51114.MicroArray.GPL14550	IFNB__GSE51114	False	585
+IFNB&Dose:1000Units/mL_Duration:8h@Condition:SkMel105@GSE51114.MicroArray.GPL14550	IFNB__GSE51114	False	586
+IFNB&Dose:1000Units/mL_Duration:8h@Condition:SkMel133@GSE51114.MicroArray.GPL14550	IFNB__GSE51114	False	587
+IFNB&Dose:1000Units/mL_Duration:8h@Condition:SkMel2@GSE51114.MicroArray.GPL14550	IFNB__GSE51114	False	588
+IFNB&Dose:1000Units/mL_Duration:8h@Condition:SkMel39@GSE51114.MicroArray.GPL14550	IFNB__GSE51114	False	589
+IFNB&Dose:1000Units/mL_Duration:8h@Condition:WM1361@GSE51114.MicroArray.GPL14550	IFNB__GSE51114	False	590
+IFNG@Condition:Retinal pigment epithelial (RPE) cells&Duration:48h@GSE36331.MicroArray.GPL6244	IFNG__GSE36331	True	591
+TNFA@Condition:Retinal pigment epithelial (RPE) cells&Duration:48h@GSE36331.MicroArray.GPL6244	TNFA__GSE36331	True	592
+IL10@Condition:CD4+ T cell&Duration:8h@GSE17199.MicroArray.GPL2507	IL10__GSE17199	True	593
+IFNG@Condition:HCT116 colorectal cancer cell&Duration:4h@GSE122985.MicroArray.GPL10558	IFNG__GSE122985	True	594
+IFNB&Dose:100 u/ml@Condition:Lymphoblast&Duration:4h@GSE58240.MicroArray.GPL10558	IFNB__GSE58240	True	595
+TGFB1@Condition:HUVEC@GSE56309.MicroArray.GPL10558	TGFB1__GSE56309	True	596
+TNFA@Condition:A549@GSE32254.MicroArray.HuGene-1_0-st-v1	TNFA__GSE32254	True	600
+IFNG@Condition:Control@GSE11886.MicroArray.HG-U133_Plus_2	IFNG__GSE11886	True	601
+IFNG@Condition:Patient@GSE11886.MicroArray.HG-U133_Plus_2	IFNG__GSE11886	True	602
+IFNG&Dose:100 IU/ml@Condition:keratinocytes from DK-7&Duration:24h@GSE1132.MicroArray.GPL96	IFNG__GSE1132	True	603
+IFNG&Duration:2h@Condition:THP-1 macrophage_TB infected@GSE17477.MicroArray.HG-U133A_2	IFNG__GSE17477	True	604
+IFNG&Duration:2h@Condition:THP-1 macrophage_TB uninfected@GSE17477.MicroArray.HG-U133A_2	IFNG__GSE17477	True	605
+TGFB1&Dose:100 pM_Duration:2h@Condition:HaCaT@E-TABM-420.MicroArray.E-TABM-420-processed-data-1627283100	TGFB1__E-TABM-420	False	606
+TGFB1&Dose:100 pM_Duration:2h@Condition:MDA-MB-231@E-TABM-420.MicroArray.E-TABM-420-processed-data-1627283100	TGFB1__E-TABM-420	False	607
+TGFB1&Dose:3 ng/ml@Condition:Th1 cells@GSE2770.MicroArray.HG-U133A	TGFB1__GSE2770	True	608
+TGFB1&Dose:3 ng/ml@Condition:Th2 cells@GSE2770.MicroArray.HG-U133A	TGFB1__GSE2770	True	609
+TGFB1@Condition:HuCCT1@GSE102109.MicroArray.GPL17077	TGFB1__GSE102109	True	610
+TGFB1@Condition:Huh28@GSE102109.MicroArray.GPL17077	TGFB1__GSE102109	True	611
+IL17A&Dose:200pg/ml_Duration:72h@Condition:SU-DHL-2@GSE115855.MicroArray.GPL13497	IL17A__GSE115855	True	613
+TGFB1&Dose:0.1nmol/l_Duration:3h@Condition:glioma@E-MEXP-903.MicroArray.HG-U133_Plus_2	TGFB1__E-MEXP-903	True	617
+IFNG@Condition:Hep3B@E-MTAB-4570.MicroArray.HTA-2_0	IFNG__E-MTAB-4570	True	618
+IL6@Condition:Hep3B@E-MTAB-4570.MicroArray.HTA-2_0	IL6__E-MTAB-4570	True	620
+IFNG@Condition:HepG2@E-MTAB-4570.MicroArray.HTA-2_0	IFNG__E-MTAB-4570	True	621
+IL6@Condition:HepG2@E-MTAB-4570.MicroArray.HTA-2_0	IL6__E-MTAB-4570	True	623
+IFNG@Condition:HuH-7@E-MTAB-4570.MicroArray.HTA-2_0	IFNG__E-MTAB-4570	True	625
+IL6@Condition:HuH-7@E-MTAB-4570.MicroArray.HTA-2_0	IL6__E-MTAB-4570	True	627
+IFNB@Condition:PBMC@GSE53716.MicroArray.HG-U133_Plus_2	IFNB__GSE53716	True	629
+IL2&Dose:10mg/ml@Condition:Naïve CD4 T cells@GSE127664.RNASeq.SRP187181_GRCh38	IL2__GSE127664	True	630
+TGFB1@Condition:Panc-1@GSE82293.MicroArray.PrimeView	TGFB1__GSE82293	True	631
+TGFB1&Dose:5 ng/mL@Condition:MCF10A cells&Duration:72h@GSE81955.RNASeq.SRP075776_GRCh38	TGFB1__GSE81955	True	632
+TGFB1&Dose:5 ng/mL@Condition:MCF7 cells&Duration:72h@GSE81955.RNASeq.SRP075776_GRCh38	TGFB1__GSE81955	True	633
+IFNA@Condition:Macrophage@GSE16755.MicroArray.HG-U133_Plus_2	IFNA__GSE16755	True	634
+TGFB1@Condition:MRC5&Duration:48h@GSE25200.MicroArray.GPL4133	TGFB1__GSE25200	True	635
+IL2@Condition:purified naive B cells from blood&Duration:4d-6h@GSE36975.MicroArray.GPL10558	IL2__GSE36975	False	636
+IL2@Condition:purified naive B cells from blood&Duration:6h@GSE36975.MicroArray.GPL10558	IL2__GSE36975	False	637
+IFNG&Dose:50 ng/mL_Duration:24h@Condition:UM-Chor1@GSE77732.MicroArray.HuGene-2_0-st	IFNG__GSE77732	True	638
+IFNB&Dose:100U/ml_Duration:10h@Condition:HeLa@GSE103363.MicroArray.HuGene-1_0-st-v1	IFNB__GSE103363	True	639
+IFNG&Dose:100U/ml_Duration:10h@Condition:HeLa@GSE103363.MicroArray.HuGene-1_0-st-v1	IFNG__GSE103363	True	640
+IFNB@Condition:DC@GSE131990.RNASeq.SRP199919_GRCh38	IFNB__GSE131990	True	641
+IFNB@Condition:Mac@GSE131990.RNASeq.SRP199919_GRCh38	IFNB__GSE131990	True	642
+IFNB@Condition:Mono@GSE131990.RNASeq.SRP199919_GRCh38	IFNB__GSE131990	True	643
+IFNB@Condition:PMN@GSE131990.RNASeq.SRP199919_GRCh38	IFNB__GSE131990	True	644
+IFNG@Condition:DC@GSE131990.RNASeq.SRP199919_GRCh38	IFNG__GSE131990	True	645
+IFNG@Condition:Mac@GSE131990.RNASeq.SRP199919_GRCh38	IFNG__GSE131990	True	646
+IFNG@Condition:Mono@GSE131990.RNASeq.SRP199919_GRCh38	IFNG__GSE131990	True	647
+IFNG@Condition:PMN@GSE131990.RNASeq.SRP199919_GRCh38	IFNG__GSE131990	True	648
+IL10@Condition:DC@GSE131990.RNASeq.SRP199919_GRCh38	IL10__GSE131990	True	653
+IL10@Condition:Mac@GSE131990.RNASeq.SRP199919_GRCh38	IL10__GSE131990	True	654
+IL10@Condition:Mono@GSE131990.RNASeq.SRP199919_GRCh38	IL10__GSE131990	True	655
+IL10@Condition:PMN@GSE131990.RNASeq.SRP199919_GRCh38	IL10__GSE131990	True	656
+IL13@Condition:DC@GSE131990.RNASeq.SRP199919_GRCh38	IL13__GSE131990	True	657
+IL13@Condition:Mac@GSE131990.RNASeq.SRP199919_GRCh38	IL13__GSE131990	True	658
+IL13@Condition:Mono@GSE131990.RNASeq.SRP199919_GRCh38	IL13__GSE131990	True	659
+IL13@Condition:PMN@GSE131990.RNASeq.SRP199919_GRCh38	IL13__GSE131990	True	660
+IL4@Condition:DC@GSE131990.RNASeq.SRP199919_GRCh38	IL4__GSE131990	True	661
+IL4@Condition:Mac@GSE131990.RNASeq.SRP199919_GRCh38	IL4__GSE131990	True	662
+IL4@Condition:Mono@GSE131990.RNASeq.SRP199919_GRCh38	IL4__GSE131990	True	663
+IL4@Condition:PMN@GSE131990.RNASeq.SRP199919_GRCh38	IL4__GSE131990	True	664
+IFNA@Condition:Monocyte@GSE72502.RNASeq.SRP062958_GRCh38	IFNA__GSE72502	True	666
+IFNA@Condition:T CD8_with anti CD3/CD8&Duration:48h@GSE17301.MicroArray.HG-U133A_2	IFNA__GSE17301	True	667
+IFNG@Condition:human primary macrophages@GSE66809.RNASeq.SRP056098_GRCh38	IFNG__GSE66809	False	668
+IFNB&Dose:500pM@Condition:human embryonic stem cells&Duration:48h@GSE94521.MicroArray.HG-U133_Plus_2	IFNB__GSE94521	True	669
+TGFB1@Condition:A2780 cell line@GSE27526.MicroArray.HG-U133_Plus_2	TGFB1__GSE27526	True	670
+IFNG@Condition:HUVEC@GSE6092.MicroArray.HG-U133_Plus_2	IFNG__GSE6092	True	671
+IL1B@Condition:nontransformed primary fetal intestinal epithelial cell line@GSE62208.MicroArray.HuGene-2_0-st	IL1B__GSE62208	True	672
+IL10@Condition:PBMC+MEC=10:1@GSE17493.MicroArray.GPL6480	IL10__GSE17493	True	673
+IL10@Condition:PBMC+MEC=1:1@GSE17493.MicroArray.GPL6480	IL10__GSE17493	True	674
+TNFA@Condition:airway epithelial cells differentiated from the ES line CA2@GSE59472.MicroArray.HuGene-1_0-st-v1	TNFA__GSE59472	True	675
+IFNA&Dose:1000 IU/mL_Duration:10h@Condition:dermal fibroblast_control@GSE67737.MicroArray.GPL10558	IFNA__GSE67737	True	676
+IFNA&Dose:1000 IU/mL_Duration:10h@Condition:dermal fibroblast_patient@GSE67737.MicroArray.GPL10558	IFNA__GSE67737	True	677
+IFNB&Dose:1000 IU/mL_Duration:10h@Condition:dermal fibroblast_control@GSE67737.MicroArray.GPL10558	IFNB__GSE67737	True	678
+IFNB&Dose:1000 IU/mL_Duration:10h@Condition:dermal fibroblast_patient@GSE67737.MicroArray.GPL10558	IFNB__GSE67737	True	679
+IFNG&Dose:1000 IU/mL_Duration:10h@Condition:dermal fibroblast_control@GSE67737.MicroArray.GPL10558	IFNG__GSE67737	True	680
+IFNG&Dose:1000 IU/mL_Duration:10h@Condition:dermal fibroblast_patient@GSE67737.MicroArray.GPL10558	IFNG__GSE67737	True	681
+IL17A&Dose:100 ng/ml@Condition:THP1@GSE37659.MicroArray.HG-U133_Plus_2	IL17A__GSE37659	True	684
+GMCSF&Duration:12h@Condition:Monocyte@GSE35304.MicroArray.GPL6480	GMCSF__GSE35304	True	685
+GMCSF&Duration:24h@Condition:Monocyte@GSE35304.MicroArray.GPL6480	GMCSF__GSE35304	True	686
+GMCSF&Duration:48h@Condition:Monocyte@GSE35304.MicroArray.GPL6480	GMCSF__GSE35304	True	687
+GMCSF&Duration:4h@Condition:Monocyte@GSE35304.MicroArray.GPL6480	GMCSF__GSE35304	True	688
+IL4&Duration:12h@Condition:Monocyte@GSE35304.MicroArray.GPL6480	IL4__GSE35304	True	689
+IL4&Duration:24h@Condition:Monocyte@GSE35304.MicroArray.GPL6480	IL4__GSE35304	True	690
+IL4&Duration:48h@Condition:Monocyte@GSE35304.MicroArray.GPL6480	IL4__GSE35304	True	691
+IL4&Duration:4h@Condition:Monocyte@GSE35304.MicroArray.GPL6480	IL4__GSE35304	True	692
+TNFA@Condition:human umblical vein endothelial cells@GSE121958.RNASeq.SRP167203_GRCh38	TNFA__GSE121958	True	693
+IFNG&Dose:25 ng/ml@Condition:CD14(+) monocyte-derived macrophages&Duration:24h@GSE17261.MicroArray.GPL6480	IFNG__GSE17261	True	694
+IFNG&Duration:2d@Condition:THP1@GSE58096.MicroArray.HG-U133_Plus_2	IFNG__GSE58096	True	695
+IFNG&Duration:4d@Condition:THP1@GSE58096.MicroArray.HG-U133_Plus_2	IFNG__GSE58096	True	696
+IFNG&Duration:24h@Condition:A375@GSE118521.MicroArray.Clariom_D_Human	IFNG__GSE118521	True	697
+IFNA@Condition:Calu-3&Duration:12h@GSE70217.MicroArray.GPL13497	IFNA__GSE70217	True	698
+IFNA@Condition:Calu-3&Duration:18h@GSE70217.MicroArray.GPL13497	IFNA__GSE70217	True	699
+IFNA@Condition:Calu-3&Duration:6h@GSE70217.MicroArray.GPL13497	IFNA__GSE70217	True	700
+TNFA@Condition:HEK293@GSE28548.MicroArray.HG-U133_Plus_2	TNFA__GSE28548	True	701
+IFNA&Duration:6h@Condition:Hepatocyte@GSE38147.MicroArray.HuGene-1_0-st-v1	IFNA__GSE38147	True	702
+IFNG&Duration:24h@Condition:Hepatocyte@GSE38147.MicroArray.HuGene-1_0-st-v1	IFNG__GSE38147	True	703
+IFNG&Duration:6h@Condition:Hepatocyte@GSE38147.MicroArray.HuGene-1_0-st-v1	IFNG__GSE38147	True	704
+IFNA&Dose:1000 IU/ml@Condition:HTLV-1-infected CD4+ T cells&Duration:48h@GSE34572.MicroArray.GPL6244	IFNA__GSE34572	True	705
+TGFB1@Condition:Trabecular Meshwork@GSE7144.MicroArray.GPL96	TGFB1__GSE7144	True	706
+TNFA&Dose:20 ng/mL@Condition:dendritic cells&Duration:6h@GSE59237.MicroArray.HG-U133_Plus_2	TNFA__GSE59237	True	708
+TNFA@Condition:293&Duration:24h@GSE136439.MicroArray.HT_HG-U133_Plus_PM	TNFA__GSE136439	True	710
+TNFA@Condition:293&Duration:4h@GSE136439.MicroArray.HT_HG-U133_Plus_PM	TNFA__GSE136439	True	711
+TNFA@Condition:A549&Duration:24h@GSE136439.MicroArray.HT_HG-U133_Plus_PM	TNFA__GSE136439	True	712
+TNFA@Condition:A549&Duration:4h@GSE136439.MicroArray.HT_HG-U133_Plus_PM	TNFA__GSE136439	True	713
+TNFA@Condition:HT29&Duration:24h@GSE136439.MicroArray.HT_HG-U133_Plus_PM	TNFA__GSE136439	True	714
+TNFA@Condition:HT29&Duration:4h@GSE136439.MicroArray.HT_HG-U133_Plus_PM	TNFA__GSE136439	True	715
+TNFA@Condition:K562&Duration:24h@GSE136439.MicroArray.HT_HG-U133_Plus_PM	TNFA__GSE136439	True	716
+TNFA@Condition:K562&Duration:4h@GSE136439.MicroArray.HT_HG-U133_Plus_PM	TNFA__GSE136439	True	717
+IFNG&Dose:20 ng/ml@Condition:cultured macrophages@GSE18686.MicroArray.GPL6947	IFNG__GSE18686	True	718
+IL17A&Dose:@Condition:cultured macrophages@GSE18686.MicroArray.GPL6947	IL17A__GSE18686	True	719
+IL4&Dose:25ng/ml@Condition:cultured macrophages@GSE18686.MicroArray.GPL6947	IL4__GSE18686	True	720
+TNFA&Dose:20ng/ml@Condition:cultured macrophages@GSE18686.MicroArray.GPL6947	TNFA__GSE18686	True	721
+IFNA@Condition:Monocyte@GSE100382.RNASeq.SRP110187_GRCh38	IFNA__GSE100382	True	722
+TNFA@Condition:Monocyte@GSE100382.RNASeq.SRP110187_GRCh38	TNFA__GSE100382	True	723
+IFNA&Dose:1000 u/ml@Condition:HuH7&Duration:24h@GSE22801.MicroArray.GPL6883	IFNA__GSE22801	True	724
+IFNA&Dose:1000 u/ml@Condition:HuH7&Duration:4h@GSE22801.MicroArray.GPL6883	IFNA__GSE22801	True	725
+IFNA&Dose:1000 u/ml@Condition:ME15&Duration:24h@GSE22801.MicroArray.GPL6883	IFNA__GSE22801	True	726
+IFNA&Dose:1000 u/ml@Condition:ME15&Duration:4h@GSE22801.MicroArray.GPL6883	IFNA__GSE22801	True	727
+IFNB&Dose:300 IU/ml@Condition:glioma&Duration:24h@GSE53213.MicroArray.HG-U133A_2	IFNB__GSE53213	True	728
+IFNB&Dose:300 IU/ml@Condition:glioma&Duration:6h@GSE53213.MicroArray.HG-U133A_2	IFNB__GSE53213	True	729
+IFNG@Condition:Macrophage@GSE49240.MicroArray.GPL10558	IFNG__GSE49240	True	730
+IL10@Condition:Macrophage@GSE49240.MicroArray.GPL10558	IL10__GSE49240	True	731
+IL4@Condition:Macrophage@GSE49240.MicroArray.GPL10558	IL4__GSE49240	True	732
+MCSF@Condition:Macrophage@GSE49240.MicroArray.GPL10558	MCSF__GSE49240	False	733
+IFNG&Dose:1000IU/ml_Duration:48h@Condition:melanoma cell line@GSE51259.MicroArray.GPL14550	IFNG__GSE51259	True	734
+IL22&Dose:20 ng/ml@Condition:Keratinocytes&Duration:6h@GSE104509.MicroArray.HuGene-2_1-st	IL22__GSE104509	False	736
+IL2&Dose:high@Condition:NK@GSE12198.MicroArray.HG-U133_Plus_2	IL2__GSE12198	True	737
+IL2&Dose:low@Condition:NK@GSE12198.MicroArray.HG-U133_Plus_2	IL2__GSE12198	True	738
+IFNG@Condition:FACS sorted MDSC cells@GSE105142.RNASeq.SRP120383_GRCh38	IFNG__GSE105142	True	739
+TGFB1@Condition:CD4+ T cells&Duration:1d@GSE94396.RNASeq.SRP098715_GRCh38	TGFB1__GSE94396	True	740
+TGFB1@Condition:CD4+ T cells&Duration:2d@GSE94396.RNASeq.SRP098715_GRCh38	TGFB1__GSE94396	True	741
+TGFB1@Condition:CD4+ T cells&Duration:2h@GSE94396.RNASeq.SRP098715_GRCh38	TGFB1__GSE94396	True	742
+TGFB1@Condition:CD4+ T cells&Duration:6d@GSE94396.RNASeq.SRP098715_GRCh38	TGFB1__GSE94396	True	743
+TGFB1@Condition:CD4+ T cells&Duration:6h@GSE94396.RNASeq.SRP098715_GRCh38	TGFB1__GSE94396	True	744
+IFNB@Condition:human primary B cells&Duration:3h@GSE23307.MicroArray.GPL6104	IFNB__GSE23307	True	745
+IFNG&Dose:1000 IU/ml_Duration:24h@Condition:HCC cells@GSE68927.MicroArray.HG-U133_Plus_2	IFNG__GSE68927	True	746
+IL17A@Condition:Colon organoid@GSE127757.MicroArray.PrimeView	IL17A__GSE127757	True	749
+IFNA@Condition:monocyte derived macrophages (MDMs)&Duration:1d@GSE41731.MicroArray.GPL6884	IFNA__GSE41731	True	750
+IFNA@Condition:monocyte derived macrophages (MDMs)&Duration:4d@GSE41731.MicroArray.GPL6884	IFNA__GSE41731	True	751
+IFNA@Condition:monocyte derived macrophages (MDMs)&Duration:8d@GSE41731.MicroArray.GPL6884	IFNA__GSE41731	True	752
+IL2&Dose:100u/ml_Duration:24h@Condition:FACS purified Tregs@GSE49817.MicroArray.HuGene-1_0-st-v1	IL2__GSE49817	True	754
+IL13&Dose:100 ng/mL_Duration:3d@Condition:nasal mucosa from turbinates@GSE110799.MicroArray.GPL13607	IL13__GSE110799	True	755
+TGFB1@Condition:primary fibroblasts from neonatal foreskin&Duration:24h@GSE27165.MicroArray.GPL6104	TGFB1__GSE27165	True	756
+TGFB1@Condition:primary fibroblasts from neonatal foreskin&Duration:48h@GSE27165.MicroArray.GPL6104	TGFB1__GSE27165	True	757
+TGFB1@Condition:H1975&Duration:24h@GSE98979.MicroArray.HuGene-2_0-st	TGFB1__GSE98979	True	758
+TGFB1@Condition:H1975&Duration:48h@GSE98979.MicroArray.HuGene-2_0-st	TGFB1__GSE98979	True	759
+IFNA@Condition:blood sample@GSE11190.MicroArray.HG-U133_Plus_2	IFNA__GSE11190	True	760
+IFNA@Condition:liver biopsy@GSE11190.MicroArray.HG-U133_Plus_2	IFNA__GSE11190	True	761
+IL4&Duration:144h@Condition:CD14+ monocytes@GSE96715.RNASeq.SRP102019_GRCh38	IL4__GSE96715	True	762
+IL4&Duration:72h@Condition:CD14+ monocytes@GSE96715.RNASeq.SRP102019_GRCh38	IL4__GSE96715	True	763
+IFNA@Condition:ewing sarcoma cell line RD-ES@GSE107307.RNASeq.SRP125592_GRCh38	IFNA__GSE107307	True	764
+TNFA&Dose:100 pg/ml@Condition:HCAEC_3D culture&Duration:16h@E-MTAB-7555.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-7555	True	765
+TNFA&Dose:1000 pg/ml@Condition:HCAEC_3D culture&Duration:16h@E-MTAB-7555.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-7555	True	766
+TNFA&Dose:10000 pg/ml@Condition:HCAEC_3D culture&Duration:16h@E-MTAB-7555.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-7555	True	767
+TNFA&Dose:50 pg/ml@Condition:HCAEC_3D culture&Duration:16h@E-MTAB-7555.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-7555	True	768
+TNFA&Dose:500 pg/ml@Condition:HCAEC_3D culture&Duration:16h@E-MTAB-7555.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-7555	True	769
+TNFA&Dose:100 pg/ml@Condition:HCAEC_3D culture&Duration:4h@E-MTAB-7555.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-7555	True	770
+TNFA&Dose:1000 pg/ml@Condition:HCAEC_3D culture&Duration:4h@E-MTAB-7555.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-7555	True	771
+TNFA&Dose:10000 pg/ml@Condition:HCAEC_3D culture&Duration:4h@E-MTAB-7555.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-7555	True	772
+TNFA&Dose:50 pg/ml@Condition:HCAEC_3D culture&Duration:4h@E-MTAB-7555.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-7555	True	773
+TNFA&Dose:500 pg/ml@Condition:HCAEC_3D culture&Duration:4h@E-MTAB-7555.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-7555	True	774
+IL1B@Condition:Endothelial cells@GSE96962.RNASeq.SRP102361_GRCh38	IL1B__GSE96962	True	775
+TNFA@Condition:Endothelial cells@GSE96962.RNASeq.SRP102361_GRCh38	TNFA__GSE96962	True	776
+IL1B@Condition:Smooth muscle cells@GSE96962.RNASeq.SRP102361_GRCh38	IL1B__GSE96962	True	777
+TNFA@Condition:Smooth muscle cells@GSE96962.RNASeq.SRP102361_GRCh38	TNFA__GSE96962	True	778
+IL22@Condition:HaCaT@GSE72396.MicroArray.HuGene-2_0-st	IL22__GSE72396	True	779
+TGFB1&Dose:10 ng/ul@Condition:Fibroblast&Duration:48h@GSE27597.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE27597	True	780
+IFNG@Condition:AML.PLB-985@E-MTAB-5690.MicroArray.HuGene-2_0-st	IFNG__E-MTAB-5690	True	781
+IL1B&Dose:@Condition:Fibroblast@GSE92466.MicroArray.GPL10558	IL1B__GSE92466	True	782
+TNFA&Dose:20 ng/ml@Condition:Fibroblast@GSE92466.MicroArray.GPL10558	TNFA__GSE92466	True	784
+TNFA@Condition:HepG2&Duration:14h@GSE54254.MicroArray.HT_HG-U133_Plus_PM	TNFA__GSE54254	True	789
+TGFB1&Dose:5ng/ml@Condition:MCF10A1 (M1)&Duration:1h@GSE34270.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE34270	True	790
+TGFB1&Dose:5ng/ml@Condition:MCF10A1 (M1)&Duration:6h@GSE34270.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE34270	True	791
+TGFB1&Dose:5ng/ml@Condition:MCF10AT1k.cl2 (M2)&Duration:1h@GSE34270.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE34270	True	792
+TGFB1&Dose:5ng/ml@Condition:MCF10AT1k.cl2 (M2)&Duration:6h@GSE34270.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE34270	True	793
+TGFB1&Dose:5ng/ml@Condition:MCF10Ca1a.cl1 (M4)&Duration:1h@GSE34270.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE34270	True	794
+TGFB1&Dose:5ng/ml@Condition:MCF10Ca1a.cl1 (M4)&Duration:6h@GSE34270.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE34270	True	795
+TGFB1&Dose:5ng/ml@Condition:MCF10Ca1h (M3)&Duration:1h@GSE34270.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE34270	True	796
+TGFB1&Dose:5ng/ml@Condition:MCF10Ca1h (M3)&Duration:6h@GSE34270.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE34270	True	797
+IFNA@Condition:Immature DC@GSE7509.MicroArray.HG-U133_Plus_2	IFNA__GSE7509	True	801
+TGFB1&Duration:12h@Condition:adenocarcinomic human alveolar basal epithelial@GSE69667.RNASeq.SRP059252_GRCh38	TGFB1__GSE69667	True	802
+TGFB1&Duration:24h@Condition:adenocarcinomic human alveolar basal epithelial@GSE69667.RNASeq.SRP059252_GRCh38	TGFB1__GSE69667	True	803
+TGFB1&Duration:36h@Condition:adenocarcinomic human alveolar basal epithelial@GSE69667.RNASeq.SRP059252_GRCh38	TGFB1__GSE69667	True	804
+TGFB1&Duration:48h@Condition:adenocarcinomic human alveolar basal epithelial@GSE69667.RNASeq.SRP059252_GRCh38	TGFB1__GSE69667	True	805
+TGFB1&Duration:6h@Condition:adenocarcinomic human alveolar basal epithelial@GSE69667.RNASeq.SRP059252_GRCh38	TGFB1__GSE69667	True	806
+TGFB1&Duration:72h@Condition:adenocarcinomic human alveolar basal epithelial@GSE69667.RNASeq.SRP059252_GRCh38	TGFB1__GSE69667	True	807
+TGFB1&Duration:96h@Condition:adenocarcinomic human alveolar basal epithelial@GSE69667.RNASeq.SRP059252_GRCh38	TGFB1__GSE69667	True	808
+TGFB1&Duration:24h@Condition:Lung_fibroblast_IPF@GSE135065.MicroArray.PrimeView	TGFB1__GSE135065	True	809
+TGFB1&Duration:5d@Condition:Lung_fibroblast_IPF@GSE135065.MicroArray.PrimeView	TGFB1__GSE135065	True	810
+TGFB1&Duration:24h@Condition:Lung_fibroblast_normal@GSE135065.MicroArray.PrimeView	TGFB1__GSE135065	True	811
+TGFB1&Duration:5d@Condition:Lung_fibroblast_normal@GSE135065.MicroArray.PrimeView	TGFB1__GSE135065	True	812
+IFNG&Duration:24h@Condition:HCT116@GSE135458.RNASeq.SRP217546_GRCh38	IFNG__GSE135458	True	813
+IL4@Condition:CD4+ T cells&Duration:0.5h@GSE17974.MicroArray.HG-U133_Plus_2	IL4__GSE17974	True	815
+IL4@Condition:CD4+ T cells&Duration:12h@GSE17974.MicroArray.HG-U133_Plus_2	IL4__GSE17974	True	816
+IL4@Condition:CD4+ T cells&Duration:1h@GSE17974.MicroArray.HG-U133_Plus_2	IL4__GSE17974	True	817
+IL4@Condition:CD4+ T cells&Duration:24h@GSE17974.MicroArray.HG-U133_Plus_2	IL4__GSE17974	True	818
+IL4@Condition:CD4+ T cells&Duration:2h@GSE17974.MicroArray.HG-U133_Plus_2	IL4__GSE17974	True	819
+IL4@Condition:CD4+ T cells&Duration:48h@GSE17974.MicroArray.HG-U133_Plus_2	IL4__GSE17974	True	820
+IL4@Condition:CD4+ T cells&Duration:4h@GSE17974.MicroArray.HG-U133_Plus_2	IL4__GSE17974	True	821
+IL4@Condition:CD4+ T cells&Duration:6h@GSE17974.MicroArray.HG-U133_Plus_2	IL4__GSE17974	True	822
+IL4@Condition:CD4+ T cells&Duration:72h@GSE17974.MicroArray.HG-U133_Plus_2	IL4__GSE17974	True	823
+IFNG@Condition:Melanoma@GSE85898.MicroArray.HG-U133_Plus_2	IFNG__GSE85898	True	824
+TGFB1&Duration:48h@Condition:RLT-PSC, human pancreatic stellate cell (PSC) lineage@GSE59953.MicroArray.GPL16043	TGFB1__GSE59953	True	825
+IFNG&Dose:20 ng/ml@Condition:Reconstructed Human Epidermis@GSE52361.MicroArray.HG-U133_Plus_2	IFNG__GSE52361	True	826
+IL17A&Dose:200 ng/ml@Condition:Reconstructed Human Epidermis@GSE52361.MicroArray.HG-U133_Plus_2	IL17A__GSE52361	True	827
+IL22&Dose:200 ng/ml@Condition:Reconstructed Human Epidermis@GSE52361.MicroArray.HG-U133_Plus_2	IL22__GSE52361	True	828
+IFNA@Condition:Fibroblast@GSE41960.MicroArray.PrimeView	IFNA__GSE41960	True	829
+TNFA@Condition:HCT116@GSE28115.RNASeq.SRP006309_GRCh38	TNFA__GSE28115	True	830
+TGFB1&Duration:12h@Condition:synovial fibroblasts@GSE13837.MicroArray.HG-U133_Plus_2	TGFB1__GSE13837	True	831
+TGFB1&Duration:1h@Condition:synovial fibroblasts@GSE13837.MicroArray.HG-U133_Plus_2	TGFB1__GSE13837	True	832
+TGFB1&Duration:2h@Condition:synovial fibroblasts@GSE13837.MicroArray.HG-U133_Plus_2	TGFB1__GSE13837	True	833
+TGFB1&Duration:4h@Condition:synovial fibroblasts@GSE13837.MicroArray.HG-U133_Plus_2	TGFB1__GSE13837	True	834
+TNFA&Duration:12h@Condition:synovial fibroblasts@GSE13837.MicroArray.HG-U133_Plus_2	TNFA__GSE13837	True	835
+TNFA&Duration:1h@Condition:synovial fibroblasts@GSE13837.MicroArray.HG-U133_Plus_2	TNFA__GSE13837	True	836
+TNFA&Duration:2h@Condition:synovial fibroblasts@GSE13837.MicroArray.HG-U133_Plus_2	TNFA__GSE13837	True	837
+TNFA&Duration:4h@Condition:synovial fibroblasts@GSE13837.MicroArray.HG-U133_Plus_2	TNFA__GSE13837	True	838
+TNFA&Dose:5 ng/ml_Duration:24h@Condition:THP-1 cells@GSE28995.MicroArray.HG-U133_Plus_2	TNFA__GSE28995	True	839
+TNFA@Condition:Bronchial Epithelial Beas-B2@GSE16650.MicroArray.HG-U133_Plus_2	TNFA__GSE16650	True	840
+IFNG@Condition:HEK293 delta-RAF1:ER cells&Duration:1h@GSE97979.RNASeq.SRP104287_GRCh38	IFNG__GSE97979	True	841
+TGFB1@Condition:HEK293 delta-RAF1:ER cells&Duration:1h@GSE97979.RNASeq.SRP104287_GRCh38	TGFB1__GSE97979	True	842
+TNFA@Condition:HEK293 delta-RAF1:ER cells&Duration:1h@GSE97979.RNASeq.SRP104287_GRCh38	TNFA__GSE97979	True	843
+IFNG@Condition:HEK293 delta-RAF1:ER cells&Duration:4h@GSE97979.RNASeq.SRP104287_GRCh38	IFNG__GSE97979	True	844
+TGFB1@Condition:HEK293 delta-RAF1:ER cells&Duration:4h@GSE97979.RNASeq.SRP104287_GRCh38	TGFB1__GSE97979	True	845
+TNFA@Condition:HEK293 delta-RAF1:ER cells&Duration:4h@GSE97979.RNASeq.SRP104287_GRCh38	TNFA__GSE97979	True	846
+IFNG@Condition:Primary monocytes@GSE86298.MicroArray.HuGene-1_0-st-v1	IFNG__GSE86298	True	850
+IL4@Condition:Primary monocytes@GSE86298.MicroArray.HuGene-1_0-st-v1	IL4__GSE86298	True	851
+TGFB1&Dose:10 ng/ml_Duration:24h@Condition:FS fibroblasts@GSE79621.MicroArray.GPL10558	TGFB1__GSE79621	True	852
+IL1B@Condition:PBMC.HOIL deficiency&Duration:2h@GSE40838.MicroArray.GPL10558	IL1B__GSE40838	True	853
+IL1B@Condition:PBMC.HOIL deficiency&Duration:6h@GSE40838.MicroArray.GPL10558	IL1B__GSE40838	True	854
+IL1B@Condition:PBMC.Healthy&Duration:2h@GSE40838.MicroArray.GPL10558	IL1B__GSE40838	True	855
+IL1B@Condition:PBMC.Healthy&Duration:6h@GSE40838.MicroArray.GPL10558	IL1B__GSE40838	True	856
+IL1B@Condition:PBMC.Myd88 deficiency&Duration:2h@GSE40838.MicroArray.GPL10558	IL1B__GSE40838	True	857
+IL1B@Condition:PBMC.Myd88 deficiency&Duration:6h@GSE40838.MicroArray.GPL10558	IL1B__GSE40838	True	858
+TNFA@Condition:PBMC.HOIL deficiency&Duration:2h@GSE40838.MicroArray.GPL10558	TNFA__GSE40838	True	859
+TNFA@Condition:PBMC.HOIL deficiency&Duration:6h@GSE40838.MicroArray.GPL10558	TNFA__GSE40838	True	860
+TNFA@Condition:PBMC.Healthy&Duration:2h@GSE40838.MicroArray.GPL10558	TNFA__GSE40838	True	861
+TNFA@Condition:PBMC.Healthy&Duration:6h@GSE40838.MicroArray.GPL10558	TNFA__GSE40838	True	862
+TNFA@Condition:PBMC.Myd88 deficiency&Duration:2h@GSE40838.MicroArray.GPL10558	TNFA__GSE40838	True	863
+TNFA@Condition:PBMC.Myd88 deficiency&Duration:6h@GSE40838.MicroArray.GPL10558	TNFA__GSE40838	True	864
+IL2&Dose:10 ng/mL_Duration:24h@Condition:basophils@GSE74375.MicroArray.GPL17077	IL2__GSE74375	True	865
+IFNA&Duration:144h@Condition:chronic hepatitis C liver biopsy@GSE48445.MicroArray.HG-U133_Plus_2	IFNA__GSE48445	True	866
+IFNA&Duration:16h@Condition:chronic hepatitis C liver biopsy@GSE48445.MicroArray.HG-U133_Plus_2	IFNA__GSE48445	True	867
+IFNA&Duration:48h@Condition:chronic hepatitis C liver biopsy@GSE48445.MicroArray.HG-U133_Plus_2	IFNA__GSE48445	True	868
+IFNA&Duration:96h@Condition:chronic hepatitis C liver biopsy@GSE48445.MicroArray.HG-U133_Plus_2	IFNA__GSE48445	True	869
+TGFB1@Condition:MCF10A@GSE124843.RNASeq.SRP178052_GRCh38	TGFB1__GSE124843	True	870
+TNFA@Condition:Endothelium@GSE53999.MicroArray.GPL16043	TNFA__GSE53999	True	871
+TGFB1&Dose:4 ng/mL_Duration:14d@Condition:NCI-H358@GSE79235.MicroArray.GPL17077	TGFB1__GSE79235	True	872
+TGFB1&Dose:5 ng/ml@Condition:CD4 T cells&Duration:7d@GSE87508.RNASeq.SRP090680_GRCh38	TGFB1__GSE87508	False	873
+TGFB1&Dose:5 ng/ml@Condition:CD8 T cells&Duration:7d@GSE87508.RNASeq.SRP090680_GRCh38	TGFB1__GSE87508	False	874
+IL17A&Dose:40ng/mL@Condition:Primary hepatic stellate cells@GSE119047.RNASeq.SRP158826_GRCh38	IL17A__GSE119047	True	875
+IL22&Dose:40ng/mL@Condition:Primary hepatic stellate cells@GSE119047.RNASeq.SRP158826_GRCh38	IL22__GSE119047	True	876
+IFNA@Condition:endothelial progenitor cells (EPCs)/myeloid circulating angiogenic cells (CACs)_lupus@GSE26950.MicroArray.GPL11670	IFNA__GSE26950	True	879
+TGFB1&Dose:10 ng/mL_Duration:6h@Condition:NB1RGB cells_no CNP treatment@GSE106401.MicroArray.GPL10332	TGFB1__GSE106401	True	880
+TGFB1&Dose:10 ng/mL_Duration:6h@Condition:NB1RGB cells_with CNP treatment@GSE106401.MicroArray.GPL10332	TGFB1__GSE106401	True	881
+IFNA@Condition:T leukemia.PBMC@GSE85487.MicroArray.HuGene-1_0-st-v1	IFNA__GSE85487	True	882
+IFNB@Condition:T leukemia.PBMC@GSE85487.MicroArray.HuGene-1_0-st-v1	IFNB__GSE85487	True	883
+IFNA@Condition:Fibroblast&Duration:24 h@GSE24125.MicroArray.GPL10913	IFNA__GSE24125	False	884
+TGFB1&Duration:7d@Condition:penis@GSE97301.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE97301	True	885
+IFNG@Condition:Macrophage@E-MTAB-3255.MicroArray.MDM_Transformed_data_matrix	IFNG__E-MTAB-3255	True	886
+IL10@Condition:Macrophage@E-MTAB-3255.MicroArray.MDM_Transformed_data_matrix	IL10__E-MTAB-3255	True	887
+TNFA@Condition:Macrophage@E-MTAB-3255.MicroArray.MDM_Transformed_data_matrix	TNFA__E-MTAB-3255	True	888
+IL4@Condition:GMCSF Macrophage&Duration:2d@GSE61298.MicroArray.PrimeView	IL4__GSE61298	True	889
+IL10@Condition:MCSF Macrophage&Duration:2d@GSE61298.MicroArray.PrimeView	IL10__GSE61298	True	890
+IL4@Condition:MCSF Macrophage&Duration:2d@GSE61298.MicroArray.PrimeView	IL4__GSE61298	True	891
+MCSF@Condition:monocyte@GSE37356.MicroArray.GPL10558	MCSF__GSE37356	False	892
+TGFB1@Condition:Monocyte.THP1&Duration:24h@GSE17909.MicroArray.GPL6883	TGFB1__GSE17909	True	896
+IFNA@Condition:Calu-3&Duration:18h@GSE33264.MicroArray.GPL4133	IFNA__GSE33264	True	899
+IFNA@Condition:Calu-3&Duration:3h@GSE33264.MicroArray.GPL4133	IFNA__GSE33264	True	900
+IFNA@Condition:Calu-3&Duration:6h@GSE33264.MicroArray.GPL4133	IFNA__GSE33264	True	901
+IFNG@Condition:Calu-3&Duration:21h@GSE33264.MicroArray.GPL4133	IFNG__GSE33264	True	902
+IFNG@Condition:Calu-3&Duration:3h@GSE33264.MicroArray.GPL4133	IFNG__GSE33264	True	903
+IFNG@Condition:Calu-3&Duration:6h@GSE33264.MicroArray.GPL4133	IFNG__GSE33264	True	904
+IFNA&Dose:10ng/ml_Duration:6h@Condition:blood vessel endothelial cell@E-MEXP-3746.MicroArray.HuEx-1_0-st-v2	IFNA__E-MEXP-3746	False	905
+IL1B&Dose:10 ng/ml_Duration:2h@Condition:aortic smooth muscle cell@GSE59740.MicroArray.HG-U133A_2	IL1B__GSE59740	True	906
+TGFB1@Condition:HK-2 cells&Duration:48h@GSE29660.RNASeq.SRP006912_GRCh38	TGFB1__GSE29660	True	907
+IFNG@Condition:monocytes@GSE120944.RNASeq.SRP164578_GRCh38	IFNG__GSE120944	True	910
+IFNG&Dose:100 IU/ml@Condition:Normal primary thyroid cells@GSE5054.MicroArray.HG-U133A_2	IFNG__GSE5054	True	911
+IL1B&Dose:50 IU/ml@Condition:Normal primary thyroid cells@GSE5054.MicroArray.HG-U133A_2	IL1B__GSE5054	True	912
+IFNA@Condition:monocyte-derived dendritic cell@E-MEXP-2000.MicroArray.HG-U133A	IFNA__E-MEXP-2000	True	913
+IL4@Condition:monocyte-derived dendritic cell@E-MEXP-2000.MicroArray.HG-U133A	IL4__E-MEXP-2000	True	914
+TNFA&Dose:100 ng/mL@Condition:HK-2 cells&Duration:72h@GSE68941.MicroArray.GPL10558	TNFA__GSE68941	True	915
+TGFB1&Dose:150 pg/mL@Condition:CD4+ T cells@GSE22025.MicroArray.HG-U133_Plus_2	TGFB1__GSE22025	True	916
+IFNB&Dose:1000 U/ml@Condition:Bronchial Epithelial&Duration:0.25 h@GSE19392.MicroArray.HT_HG-U133A	IFNB__GSE19392	True	917
+IFNB&Dose:1000 U/ml@Condition:Bronchial Epithelial&Duration:0.5 h@GSE19392.MicroArray.HT_HG-U133A	IFNB__GSE19392	True	918
+IFNB&Dose:1000 U/ml@Condition:Bronchial Epithelial&Duration:1 h@GSE19392.MicroArray.HT_HG-U133A	IFNB__GSE19392	True	919
+IFNB&Dose:1000 U/ml@Condition:Bronchial Epithelial&Duration:1.5 h@GSE19392.MicroArray.HT_HG-U133A	IFNB__GSE19392	True	920
+IFNB&Dose:1000 U/ml@Condition:Bronchial Epithelial&Duration:12 h@GSE19392.MicroArray.HT_HG-U133A	IFNB__GSE19392	True	921
+IFNB&Dose:1000 U/ml@Condition:Bronchial Epithelial&Duration:18 h@GSE19392.MicroArray.HT_HG-U133A	IFNB__GSE19392	True	922
+IFNB&Dose:1000 U/ml@Condition:Bronchial Epithelial&Duration:2 h@GSE19392.MicroArray.HT_HG-U133A	IFNB__GSE19392	True	923
+IFNB&Dose:1000 U/ml@Condition:Bronchial Epithelial&Duration:4 h@GSE19392.MicroArray.HT_HG-U133A	IFNB__GSE19392	True	924
+IFNB&Dose:1000 U/ml@Condition:Bronchial Epithelial&Duration:6 h@GSE19392.MicroArray.HT_HG-U133A	IFNB__GSE19392	True	925
+IFNB&Dose:1000 U/ml@Condition:Bronchial Epithelial&Duration:8 h@GSE19392.MicroArray.HT_HG-U133A	IFNB__GSE19392	True	926
+IFNG@Condition:Healthy@GSE32407.MicroArray.HG-U133A_2	IFNG__GSE32407	True	927
+IFNG@Condition:Psoriasis@GSE32407.MicroArray.HG-U133A_2	IFNG__GSE32407	True	928
+TNFA@Condition:Human umbilical cord@GSE82036.MicroArray.GPL10558	TNFA__GSE82036	True	929
+TGFB1@Condition:Activated Macrophage@GSE134555.RNASeq.SRP215472_GRCh38	TGFB1__GSE134555	True	930
+TGFB1@Condition:CD4+ effector memory T cells@GSE134555.RNASeq.SRP215472_GRCh38	TGFB1__GSE134555	True	931
+TGFB1@Condition:endothelial cells (HUVEC)@GSE134555.RNASeq.SRP215472_GRCh38	TGFB1__GSE134555	True	932
+TGFB1@Condition:smooth muscle cells (HASMC)@GSE134555.RNASeq.SRP215472_GRCh38	TGFB1__GSE134555	True	933
+TNFA&Duration:12h@Condition:small airway epithelial cell line@GSE61220.RNASeq.SRP046376_GRCh38	TNFA__GSE61220	True	934
+TNFA&Duration:1h@Condition:small airway epithelial cell line@GSE61220.RNASeq.SRP046376_GRCh38	TNFA__GSE61220	True	935
+IL1B&Dose:2ng/ml_Duration:36h@Condition:Mia Paca-2@GSE26702.MicroArray.GPL6884	IL1B__GSE26702	True	939
+TGFB1&Dose:1ng/ml_Duration:12h@Condition:BM MSC early@GSE46019.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE46019	True	940
+TGFB1&Dose:1ng/ml_Duration:12h@Condition:BM MSC late@GSE46019.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE46019	True	941
+TGFB1&Dose:1ng/ml_Duration:1h@Condition:BM MSC early@GSE46019.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE46019	True	942
+TGFB1&Dose:1ng/ml_Duration:1h@Condition:BM MSC late@GSE46019.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE46019	True	943
+TGFB1&Dose:1ng/ml_Duration:4h@Condition:BM MSC early@GSE46019.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE46019	True	944
+TGFB1&Dose:1ng/ml_Duration:4h@Condition:BM MSC late@GSE46019.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE46019	True	945
+IL1B&Dose:20ng/ml@Condition:Fibroblasts from healthy control&Duration:4h@GSE32390.MicroArray.GPL10558	IL1B__GSE32390	False	946
+TGFB1&Duration:20h@Condition:CD4+ T cell@GSE17198.MicroArray.GPL2507	TGFB1__GSE17198	True	947
+TNFA@Condition:CEM (T cell line)@GSE46599.MicroArray.GPL10558	TNFA__GSE46599	True	948
+TNFA@Condition:CEM-SS (T cell line)@GSE46599.MicroArray.GPL10558	TNFA__GSE46599	True	949
+TNFA@Condition:HT1080 (fibrosarcoma cell line)@GSE46599.MicroArray.GPL10558	TNFA__GSE46599	True	950
+TNFA@Condition:Jurkat (T cell line)@GSE46599.MicroArray.GPL10558	TNFA__GSE46599	True	951
+TNFA@Condition:PMA-THP-1 (PMA-treated monocytic cell line)@GSE46599.MicroArray.GPL10558	TNFA__GSE46599	True	952
+TNFA@Condition:PMA-U937 (PMA-treated monocytic cell line)@GSE46599.MicroArray.GPL10558	TNFA__GSE46599	True	953
+TNFA@Condition:THP-1 (monocytic cell line)@GSE46599.MicroArray.GPL10558	TNFA__GSE46599	True	954
+TNFA@Condition:U87-MG (glioblastoma-astrocytoma, epithelial-like cell line)@GSE46599.MicroArray.GPL10558	TNFA__GSE46599	True	955
+TNFA@Condition:U937 (monocytic cell line)@GSE46599.MicroArray.GPL10558	TNFA__GSE46599	True	956
+TNFA@Condition:primary CD4+ T cells@GSE46599.MicroArray.GPL10558	TNFA__GSE46599	True	957
+TNFA@Condition:primary macrophages@GSE46599.MicroArray.GPL10558	TNFA__GSE46599	True	958
+MCSF@Condition:Monocyte@GSE9801.MicroArray.HG-U133A	MCSF__GSE9801	False	959
+TNFA&Dose:1000U/ml_Duration:72h@Condition:Melanoma@GSE51221.MicroArray.GPL10558	TNFA__GSE51221	True	960
+GMCSF@Condition:mDC@GSE89442.RNASeq.SRP092457_GRCh38	GMCSF__GSE89442	True	961
+IFNA@Condition:WISH cells@GSE70270.MicroArray.HuGene-1_1-st-v1	IFNA__GSE70270	True	963
+TNFA@Condition:Calu-3 2B4&Duration:24h@GSE56678.MicroArray.GPL6480	TNFA__GSE56678	True	965
+TNFA@Condition:Calu-3 2B4&Duration:6h@GSE56678.MicroArray.GPL6480	TNFA__GSE56678	True	968
+TNFA&Dose:10ng/mL_Duration:2h@Condition:HEK293+DMSO@GSE101629.RNASeq.SRP112887_GRCh38	TNFA__GSE101629	True	969
+TNFA&Dose:10ng/mL_Duration:2h@Condition:HEK293+SnxB@GSE101629.RNASeq.SRP112887_GRCh38	TNFA__GSE101629	True	970
+TGFB1@Condition:BEAS-2B cell line no treatment@GSE104908.RNASeq.SRP119863_GRCh38	TGFB1__GSE104908	True	971
+TGFB1@Condition:BEAS-2B cell line+ DEX@GSE104908.RNASeq.SRP119863_GRCh38	TGFB1__GSE104908	True	972
+GMCSF@Condition:TF-1.pMSCV-puro empty vector&Duration:12h@GSE60990.MicroArray.HuGene-1_0-st-v1	GMCSF__GSE60990	True	973
+GMCSF@Condition:TF-1.pMSCVpuro-GNB1K89E&Duration:12h@GSE60990.MicroArray.HuGene-1_0-st-v1	GMCSF__GSE60990	True	974
+TGFB1@Condition:A549 cells@GSE119145.RNASeq.SRP159066_GRCh38	TGFB1__GSE119145	True	975
+IL6@Condition:T CD4&Duration:3d@GSE65621.RNASeq.SRP053186_GRCh38	IL6__GSE65621	True	977
+IFNG@Condition:Macrophage@GSE30273.MicroArray.GPL6848	IFNG__GSE30273	True	978
+TNFA&Dose:100ng/ml_Duration:2h@Condition:Caco2 cells@GSE130226.RNASeq.SRP193559_GRCh38	TNFA__GSE130226	True	979
+IL17A&Dose:100 ng/ml_Duration:6h@Condition:Human Aortic Vascular Smooth Muscle Cells@GSE11367.MicroArray.HG-U133_Plus_2	IL17A__GSE11367	True	980
+IL10@Condition:Macrophage&Duration:12h@GSE57614.MicroArray.GPL6480	IL10__GSE57614	True	981
+IL4@Condition:Macrophage&Duration:12h@GSE57614.MicroArray.GPL6480	IL4__GSE57614	True	982
+IL10@Condition:Macrophage&Duration:24h@GSE57614.MicroArray.GPL6480	IL10__GSE57614	True	983
+IL4@Condition:Macrophage&Duration:24h@GSE57614.MicroArray.GPL6480	IL4__GSE57614	True	984
+IL10@Condition:Macrophage&Duration:6h@GSE57614.MicroArray.GPL6480	IL10__GSE57614	True	985
+IL4@Condition:Macrophage&Duration:6h@GSE57614.MicroArray.GPL6480	IL4__GSE57614	True	986
+TNFA&Dose:10ng/ml_Duration:4h@Condition:HCAEC cell@E-MTAB-3644.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-3644	True	988
+IL10@Condition:Monocyte&Duration:3h@GSE82166.MicroArray.HuGene-1_0-st-v1	IL10__GSE82166	True	990
+TNFA&Dose:10 ng/ml@Condition:human placental cytotrophoblasts&Duration:24h@GSE43685.MicroArray.HG-U133_Plus_2	TNFA__GSE43685	True	991
+TGFB1@Condition:MCF10A@GSE8240.MicroArray.HT_HG-U133A	TGFB1__GSE8240	True	992
+IFNG@Condition:Corrected iPSC-derived macrophage@GSE98454.RNASeq.SRP106049_GRCh38	IFNG__GSE98454	True	993
+IFNG@Condition:Disease iPSC-derived macrophage@GSE98454.RNASeq.SRP106049_GRCh38	IFNG__GSE98454	True	994
+IFNG@Condition:WT ESC-derived macrophage@GSE98454.RNASeq.SRP106049_GRCh38	IFNG__GSE98454	True	995
+IL4&Dose:25 ng/ml@Condition:Blood CD14+ monocytes&Duration:6d@GSE79706.MicroArray.HG-U133_Plus_2	IL4__GSE79706	True	996
+TNFA&Dose:0.1 ng/ml@Condition:bronchus epithelial cell&Duration:0.5h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	997
+TNFA&Dose:1.0 ng/ml@Condition:bronchus epithelial cell&Duration:0.5h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	998
+TNFA&Dose:10.0 ng/ml@Condition:bronchus epithelial cell&Duration:0.5h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	999
+TNFA&Dose:100.0 ng/ml@Condition:bronchus epithelial cell&Duration:0.5h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	1000
+TNFA&Dose:0.1 ng/ml@Condition:bronchus epithelial cell&Duration:2.0h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	1001
+TNFA&Dose:1.0 ng/ml@Condition:bronchus epithelial cell&Duration:2.0h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	1002
+TNFA&Dose:10.0 ng/ml@Condition:bronchus epithelial cell&Duration:2.0h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	1003
+TNFA&Dose:100.0 ng/ml@Condition:bronchus epithelial cell&Duration:2.0h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	1004
+TNFA&Dose:0.1 ng/ml@Condition:bronchus epithelial cell&Duration:24.0h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	1005
+TNFA&Dose:1.0 ng/ml@Condition:bronchus epithelial cell&Duration:24.0h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	1006
+TNFA&Dose:10.0 ng/ml@Condition:bronchus epithelial cell&Duration:24.0h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	1007
+TNFA&Dose:100.0 ng/ml@Condition:bronchus epithelial cell&Duration:24.0h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	1008
+TNFA&Dose:0.1 ng/ml@Condition:bronchus epithelial cell&Duration:4.0h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	1009
+TNFA&Dose:1.0 ng/ml@Condition:bronchus epithelial cell&Duration:4.0h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	1010
+TNFA&Dose:10.0 ng/ml@Condition:bronchus epithelial cell&Duration:4.0h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	1011
+TNFA&Dose:100.0 ng/ml@Condition:bronchus epithelial cell&Duration:4.0h@E-MTAB-1027.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1027	True	1012
+IL17A&Duration:24h@Condition:HBE cells@GSE10240.MicroArray.HG-U133A_2	IL17A__GSE10240	True	1013
+IL22&Duration:24h@Condition:HBE cells@GSE10240.MicroArray.HG-U133A_2	IL22__GSE10240	True	1014
+IL6&Dose:200 ng/ml@Condition:HK-2 cells&Duration:90min@GSE68826.MicroArray.GPL10558	IL6__GSE68826	True	1015
+IL10@Condition:T CD8@GSE79127.MicroArray.HG-U133A_2	IL10__GSE79127	True	1016
+MCSF&Duration:4h@Condition:Monocyte@GSE99609.MicroArray.GPL23538	MCSF__GSE99609	False	1017
+TNFA&Dose:40 ng/ml@Condition:Vk2/E6E7.vaginal epithelial@GSE68182.MicroArray.HG-U133_Plus_2	TNFA__GSE68182	True	1018
+IFNG@Condition:Melanoma@GSE64506.MicroArray.HuGene-2_0-st	IFNG__GSE64506	True	1019
+IFNG&Dose:100 nM_Duration:1d@Condition:THP-1@E-MTAB-5917.MicroArray.HG-U133_Plus_2	IFNG__E-MTAB-5917	True	1020
+IL4&Dose:100 nM_Duration:2d@Condition:THP-1@E-MTAB-5917.MicroArray.HG-U133_Plus_2	IL4__E-MTAB-5917	True	1021
+TNFA@Condition:SGBS adipocyte@GSE64233.RNASeq.SRP051211_GRCh38	TNFA__GSE64233	True	1022
+TGFB1&Dose:2ng/ml@Condition:IMR90 fetal lung mesenchymal cells&Duration:48h@GSE17518.MicroArray.GPL96	TGFB1__GSE17518	True	1023
+IFNA@Condition:Th0&Duration:5d@GSE54627.MicroArray.HuGene-1_1-st-v1	IFNA__GSE54627	True	1024
+IFNA@Condition:Th0&Duration:5d+4h@GSE54627.MicroArray.HuGene-1_1-st-v1	IFNA__GSE54627	True	1025
+IFNA@Condition:Th1&Duration:5d@GSE54627.MicroArray.HuGene-1_1-st-v1	IFNA__GSE54627	True	1026
+IFNA@Condition:Th1&Duration:5d+4h@GSE54627.MicroArray.HuGene-1_1-st-v1	IFNA__GSE54627	True	1027
+IFNA@Condition:Th17&Duration:5d@GSE54627.MicroArray.HuGene-1_1-st-v1	IFNA__GSE54627	True	1028
+IFNA@Condition:Th17&Duration:5d+4h@GSE54627.MicroArray.HuGene-1_1-st-v1	IFNA__GSE54627	True	1029
+IFNA@Condition:Th2&Duration:5d@GSE54627.MicroArray.HuGene-1_1-st-v1	IFNA__GSE54627	True	1030
+IFNA@Condition:Th2&Duration:5d+4h@GSE54627.MicroArray.HuGene-1_1-st-v1	IFNA__GSE54627	True	1031
+TGFB1&Dose:2ng/ml@Condition:CaSki@GSE57441.MicroArray.HG-U133_Plus_2	TGFB1__GSE57441	True	1032
+TGFB1&Dose:10 ng/ml_Duration:24h@Condition:HK-2 cells@GSE23338.MicroArray.HG-U133A_2	TGFB1__GSE23338	True	1033
+TGFB1&Dose:10 ng/ml_Duration:48h@Condition:HK-2 cells@GSE23338.MicroArray.HG-U133A_2	TGFB1__GSE23338	True	1034
+IL1B@Condition:Human ASM_GFP@GSE13168.MicroArray.HG-U133A	IL1B__GSE13168	True	1037
+IL1B@Condition:Human ASM_PKI@GSE13168.MicroArray.HG-U133A	IL1B__GSE13168	True	1038
+MCSF@Condition:monocytes@GSE131115.MicroArray.Clariom_S_Human	MCSF__GSE131115	False	1039
+IL13&Dose:20ng/mL@Condition:Human airway epithelia cell&Duration:21d@GSE106812.MicroArray.HuGene-1_0-st-v1	IL13__GSE106812	True	1040
+IFNA@Condition:CD4+ T cell&Duration:48h@GSE20198.MicroArray.HG-U133A	IFNA__GSE20198	True	1041
+IL1B&Duration:8h@Condition:Airway Smooth Muscle.Asthmatic@GSE63383.MicroArray.HuGene-1_0-st-v1	IL1B__GSE63383	True	1043
+IL1B&Duration:8h@Condition:Airway Smooth Muscle.Healthy@GSE63383.MicroArray.HuGene-1_0-st-v1	IL1B__GSE63383	True	1044
+TGFB1&Duration:8h@Condition:Airway Smooth Muscle.Asthmatic@GSE63383.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE63383	True	1045
+TGFB1&Duration:8h@Condition:Airway Smooth Muscle.Healthy@GSE63383.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE63383	True	1046
+TGFB1@Condition:hepatic stellate cells&Duration:24h@GSE128940.RNASeq.SRP189607_GRCh38	TGFB1__GSE128940	True	1047
+IL4@Condition:CD4+ Th cell&Duration:12h@GSE32959.MicroArray.HG-U133_Plus_2	IL4__GSE32959	True	1050
+IL4@Condition:CD4+ Th cell&Duration:24h@GSE32959.MicroArray.HG-U133_Plus_2	IL4__GSE32959	True	1052
+IL4@Condition:CD4+ Th cell&Duration:48h@GSE32959.MicroArray.HG-U133_Plus_2	IL4__GSE32959	True	1054
+IL4@Condition:CD4+ Th cell&Duration:72h@GSE32959.MicroArray.HG-U133_Plus_2	IL4__GSE32959	True	1056
+TGFB1&Dose:10 ng/mL_Duration:24h@Condition:MRC5@GSE97833.MicroArray.GPL17077	TGFB1__GSE97833	True	1057
+IFNA@Condition:Monocytes&Duration:1.5h@GSE38351.MicroArray.HG-U133_Plus_2	IFNA__GSE38351	True	1058
+IFNG@Condition:Monocytes&Duration:1.5h@GSE38351.MicroArray.HG-U133_Plus_2	IFNG__GSE38351	True	1059
+TNFA@Condition:Monocytes&Duration:1.5h@GSE38351.MicroArray.HG-U133_Plus_2	TNFA__GSE38351	True	1060
+TGFB1@Condition:HepG2&Duration:8d@GSE127763.MicroArray.GPL13369	TGFB1__GSE127763	True	1062
+TGFB1@Condition:Huh7&Duration:8d@GSE127763.MicroArray.GPL13369	TGFB1__GSE127763	True	1063
+TGFB1&Dose:10 ng/mL@Condition:bioprinted liver tissues&Duration:14h@GSE113630.MicroArray.Clariom_S_Human_HT	TGFB1__GSE113630	True	1074
+TGFB1&Dose:10 ng/mL@Condition:bioprinted liver tissues&Duration:28h@GSE113630.MicroArray.Clariom_S_Human_HT	TGFB1__GSE113630	True	1075
+IFNA@Condition:primary keratinocytes@GSE36287.MicroArray.HG-U133_Plus_2	IFNA__GSE36287	True	1076
+IFNG@Condition:primary keratinocytes@GSE36287.MicroArray.HG-U133_Plus_2	IFNG__GSE36287	True	1077
+IL13@Condition:primary keratinocytes@GSE36287.MicroArray.HG-U133_Plus_2	IL13__GSE36287	True	1078
+IL17A@Condition:primary keratinocytes@GSE36287.MicroArray.HG-U133_Plus_2	IL17A__GSE36287	True	1079
+IL4@Condition:primary keratinocytes@GSE36287.MicroArray.HG-U133_Plus_2	IL4__GSE36287	True	1080
+TNFA@Condition:primary keratinocytes@GSE36287.MicroArray.HG-U133_Plus_2	TNFA__GSE36287	True	1081
+GMCSF@Condition:Monocyte@GSE75938.MicroArray.PrimeView	GMCSF__GSE75938	True	1089
+TGFB1@Condition:TF1a AML cell line&Duration:3d@GSE102483.MicroArray.HuGene-2_1-st	TGFB1__GSE102483	True	1090
+IFNA&Dose:50 U/ml@Condition:Macrophage&Duration:24h@GSE85333.MicroArray.HuGene-2_1-st	IFNA__GSE85333	True	1092
+TNFA&Dose:100ng/ml@Condition:NHBE cell&Duration:0.5h@E-MTAB-1312.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1312	True	1093
+TNFA&Dose:10ng/ml@Condition:NHBE cell&Duration:0.5h@E-MTAB-1312.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1312	True	1094
+TNFA&Dose:30ng/ml@Condition:NHBE cell&Duration:0.5h@E-MTAB-1312.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1312	True	1095
+TNFA&Dose:100ng/ml@Condition:NHBE cell&Duration:2.0h@E-MTAB-1312.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1312	True	1096
+TNFA&Dose:10ng/ml@Condition:NHBE cell&Duration:2.0h@E-MTAB-1312.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1312	True	1097
+TNFA&Dose:30ng/ml@Condition:NHBE cell&Duration:2.0h@E-MTAB-1312.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1312	True	1098
+TNFA&Dose:100ng/ml@Condition:NHBE cell&Duration:24.0h@E-MTAB-1312.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1312	True	1099
+TNFA&Dose:10ng/ml@Condition:NHBE cell&Duration:24.0h@E-MTAB-1312.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1312	True	1100
+TNFA&Dose:30ng/ml@Condition:NHBE cell&Duration:24.0h@E-MTAB-1312.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1312	True	1101
+TNFA&Dose:100ng/ml@Condition:NHBE cell&Duration:4.0h@E-MTAB-1312.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1312	True	1102
+TNFA&Dose:10ng/ml@Condition:NHBE cell&Duration:4.0h@E-MTAB-1312.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1312	True	1103
+TNFA&Dose:30ng/ml@Condition:NHBE cell&Duration:4.0h@E-MTAB-1312.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-1312	True	1104
+TNFA&Dose:10ng/ml_Duration:90min@Condition:human SGBS adiposytes@GSE60462.RNASeq.SRP045545_GRCh38	TNFA__GSE60462	True	1105
+IL13&Duration:12@Condition:Fibroblast@GSE56308.MicroArray.GPL6480	IL13__GSE56308	False	1106
+IL13&Duration:24@Condition:Fibroblast@GSE56308.MicroArray.GPL6480	IL13__GSE56308	False	1107
+IL13&Duration:2@Condition:Fibroblast@GSE56308.MicroArray.GPL6480	IL13__GSE56308	False	1108
+IL13&Duration:4@Condition:Fibroblast@GSE56308.MicroArray.GPL6480	IL13__GSE56308	False	1109
+IL13&Duration:8@Condition:Fibroblast@GSE56308.MicroArray.GPL6480	IL13__GSE56308	False	1110
+IL4&Duration:12@Condition:Fibroblast@GSE56308.MicroArray.GPL6480	IL4__GSE56308	False	1111
+IL4&Duration:24@Condition:Fibroblast@GSE56308.MicroArray.GPL6480	IL4__GSE56308	False	1112
+IL4&Duration:2@Condition:Fibroblast@GSE56308.MicroArray.GPL6480	IL4__GSE56308	False	1113
+IL4&Duration:4@Condition:Fibroblast@GSE56308.MicroArray.GPL6480	IL4__GSE56308	False	1114
+IL4&Duration:8@Condition:Fibroblast@GSE56308.MicroArray.GPL6480	IL4__GSE56308	False	1115
+IFNB&Duration:12mon@Condition:PBMC from patients with multiple sclerosis@GSE26104.MicroArray.HG-U133_Plus_2	IFNB__GSE26104	True	1117
+IFNB&Duration:24mon@Condition:PBMC from patients with multiple sclerosis@GSE26104.MicroArray.HG-U133_Plus_2	IFNB__GSE26104	True	1118
+IFNB&Duration:3mon@Condition:PBMC from patients with multiple sclerosis@GSE26104.MicroArray.HG-U133_Plus_2	IFNB__GSE26104	True	1119
+IFNG&Dose:100 ng/m@Condition:NHBE@E-MTAB-2091.MicroArray.HG-U133_Plus_2	IFNG__E-MTAB-2091	True	1120
+IL1B&Dose:50 ng/m@Condition:NHBE@E-MTAB-2091.MicroArray.HG-U133_Plus_2	IL1B__E-MTAB-2091	True	1122
+IL4&Dose:100 ng/m@Condition:NHBE@E-MTAB-2091.MicroArray.HG-U133_Plus_2	IL4__E-MTAB-2091	True	1123
+TNFA&Dose:100 ng/m@Condition:NHBE@E-MTAB-2091.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-2091	True	1124
+TNFA&Dose:100ng/ml@Condition:BeWo_no IGF-1@GSE119651.MicroArray.GPL21185	TNFA__GSE119651	True	1130
+TNFA&Dose:100pg/ml@Condition:BeWo_no IGF-1@GSE119651.MicroArray.GPL21185	TNFA__GSE119651	True	1131
+TNFA&Dose:100ng/ml@Condition:BeWo_with IGF-1@GSE119651.MicroArray.GPL21185	TNFA__GSE119651	True	1132
+TNFA&Dose:100pg/ml@Condition:BeWo_with IGF-1@GSE119651.MicroArray.GPL21185	TNFA__GSE119651	True	1133
+IFNG@Condition:Macrophage&Duration:18h@GSE36537.MicroArray.GPL6480	IFNG__GSE36537	False	1134
+IL4@Condition:Macrophage&Duration:18h@GSE36537.MicroArray.GPL6480	IL4__GSE36537	False	1135
+IFNG@Condition:Monocyte&Duration:18h@GSE36537.MicroArray.GPL6480	IFNG__GSE36537	False	1136
+IL4@Condition:Monocyte&Duration:18h@GSE36537.MicroArray.GPL6480	IL4__GSE36537	False	1137
+IFNG@Condition:Monocyte&Duration:6h@GSE36537.MicroArray.GPL6480	IFNG__GSE36537	False	1138
+IL4@Condition:Monocyte&Duration:6h@GSE36537.MicroArray.GPL6480	IL4__GSE36537	False	1139
+IFNG@Condition:Macrophage@GSE98368.RNASeq.SRP105796_GRCh38	IFNG__GSE98368	True	1140
+TNFA@Condition:human gingival fibroblast cell lines&Duration:1h@GSE13903.MicroArray.GPL7768	TNFA__GSE13903	False	1141
+TNFA@Condition:human gingival fibroblast cell lines&Duration:3h@GSE13903.MicroArray.GPL7768	TNFA__GSE13903	False	1142
+TNFA@Condition:human gingival fibroblast cell lines&Duration:6h@GSE13903.MicroArray.GPL7768	TNFA__GSE13903	False	1143
+GMCSF@Condition:Eosinophil@GSE128027.RNASeq.SRP187898_GRCh38	GMCSF__GSE128027	True	1144
+IFNG&Dose:100ng/ml_Duration:20h@Condition:THP1@GSE132408.RNASeq.SRP200817_GRCh38	IFNG__GSE132408	True	1147
+IL1B@Condition:hTERT-HMA/B Human Myometrial Cell Line@GSE134896.RNASeq.SRP216421_GRCh38	IL1B__GSE134896	True	1148
+TGFB1@Condition:CD34+ progenitors&Duration:24h@GSE31318.MicroArray.HG-U133_Plus_2	TGFB1__GSE31318	True	1149
+TGFB1@Condition:CD34+ progenitors&Duration:6h@GSE31318.MicroArray.HG-U133_Plus_2	TGFB1__GSE31318	True	1150
+TNFA&Dose:10ng/mL_Duration:30min@Condition:HEK293+DMSO@GSE101626.MicroArray.GPL14550	TNFA__GSE101626	True	1152
+TNFA&Dose:10ng/mL_Duration:30min@Condition:HEK293+SnxA@GSE101626.MicroArray.GPL14550	TNFA__GSE101626	True	1153
+TGFB1&Duration:1d@Condition:primary airway epithelial cells@GSE84135.RNASeq.SRP078053_GRCh38	TGFB1__GSE84135	True	1154
+TGFB1&Duration:3d@Condition:primary airway epithelial cells@GSE84135.RNASeq.SRP078053_GRCh38	TGFB1__GSE84135	True	1155
+IL1B&Dose:0.5ng/ml@Condition:HUVEC&Duration:4h@GSE37624.MicroArray.GPL6102	IL1B__GSE37624	True	1156
+IL17A&Dose:200ng/ml_Duration:12h@Condition:HaCaT@GSE27533.MicroArray.GPL10558	IL17A__GSE27533	True	1163
+IFNG&Dose:10 ng/m@Condition:Macrophage&Duration:1d@E-MTAB-5913.MicroArray.HG-U133_Plus_2	IFNG__E-MTAB-5913	True	1164
+IFNG&Dose:10 ng/m@Condition:Macrophage&Duration:3d@E-MTAB-5913.MicroArray.HG-U133_Plus_2	IFNG__E-MTAB-5913	True	1165
+IFNG&Dose:10 ng/m@Condition:Macrophage&Duration:6d@E-MTAB-5913.MicroArray.HG-U133_Plus_2	IFNG__E-MTAB-5913	True	1166
+IL10&Dose:10 ng/m@Condition:Macrophage&Duration:1d@E-MTAB-5913.MicroArray.HG-U133_Plus_2	IL10__E-MTAB-5913	True	1167
+IL10&Dose:10 ng/m@Condition:Macrophage&Duration:3d@E-MTAB-5913.MicroArray.HG-U133_Plus_2	IL10__E-MTAB-5913	True	1168
+IL10&Dose:10 ng/m@Condition:Macrophage&Duration:6d@E-MTAB-5913.MicroArray.HG-U133_Plus_2	IL10__E-MTAB-5913	True	1169
+IL4&Dose:20 ng/m@Condition:Macrophage&Duration:1d@E-MTAB-5913.MicroArray.HG-U133_Plus_2	IL4__E-MTAB-5913	True	1170
+IL4&Dose:20 ng/m@Condition:Macrophage&Duration:3d@E-MTAB-5913.MicroArray.HG-U133_Plus_2	IL4__E-MTAB-5913	True	1171
+IL4&Dose:20 ng/m@Condition:Macrophage&Duration:6d@E-MTAB-5913.MicroArray.HG-U133_Plus_2	IL4__E-MTAB-5913	True	1172
+IL6@Condition:Prostate Fibroblast@GSE68164.MicroArray.GPL10558	IL6__GSE68164	True	1173
+TGFB1@Condition:Prostate Fibroblast@GSE68164.MicroArray.GPL10558	TGFB1__GSE68164	True	1174
+TGFB1&Duration:48h@Condition:Fibroblast&Dose:0.2ug@GSE81996.MicroArray.GPL17077	TGFB1__GSE81996	True	1176
+TNFA@Condition:primary macrophages@GSE95588.RNASeq.SRP100947_GRCh38	TNFA__GSE95588	True	1177
+IL1B@Condition:IL-1RI+ Th17@GSE127457.RNASeq.SRP187077_GRCh38	IL1B__GSE127457	True	1179
+IL1B@Condition:IL-1RI- Th17@GSE127457.RNASeq.SRP187077_GRCh38	IL1B__GSE127457	True	1180
+IFNG@Condition:Macrophage&Duration:24 h@GSE85346.MicroArray.GPL13497	IFNG__GSE85346	True	1181
+IL10@Condition:Macrophage&Duration:24 h@GSE85346.MicroArray.GPL13497	IL10__GSE85346	True	1182
+IL1B@Condition:Macrophage&Duration:24 h@GSE85346.MicroArray.GPL13497	IL1B__GSE85346	True	1183
+IL4@Condition:Macrophage&Duration:24 h@GSE85346.MicroArray.GPL13497	IL4__GSE85346	True	1184
+IFNB@Condition:Plasmacytoid dendritic cells (pDCs)@GSE37750.MicroArray.HG-U133_Plus_2	IFNB__GSE37750	True	1185
+TGFB1&Dose:10ng/ml@Condition:HK-2&Duration:24h@GSE118337.MicroArray.GPL13497	TGFB1__GSE118337	True	1187
+TGFB1&Dose:10ng/ml@Condition:RPTEC&Duration:24h@GSE118337.MicroArray.GPL13497	TGFB1__GSE118337	True	1188
+IL10@Condition:CD4+ T cell@GSE17946.MicroArray.GPL2507	IL10__GSE17946	True	1189
+TGFB1@Condition:CD4+ T cell_activated via CD3CD28@GSE17946.MicroArray.GPL2507	TGFB1__GSE17946	True	1190
+GMCSF@Condition:Monocyte@GSE123270.MicroArray.GPL10558	GMCSF__GSE123270	False	1191
+MCSF@Condition:Monocyte@GSE123270.MicroArray.GPL10558	MCSF__GSE123270	False	1192
+TGFB1&Duration:12h@Condition:IOSE cells@GSE6653.MicroArray.HG-U133_Plus_2	TGFB1__GSE6653	True	1193
+TGFB1&Duration:3h@Condition:IOSE cells@GSE6653.MicroArray.HG-U133_Plus_2	TGFB1__GSE6653	True	1194
+TGFB1&Duration:6h@Condition:IOSE cells@GSE6653.MicroArray.HG-U133_Plus_2	TGFB1__GSE6653	True	1195
+TGFB1@Condition:gingival fibroblast@GSE65069.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE65069	True	1199
+IFNB@Condition:PH5CH8&Duration:12h@GSE117127.RNASeq.SRP153809_GRCh38	IFNB__GSE117127	False	1200
+MCSF&Duration:7d@Condition:Monocyte@GSE60199.MicroArray.GPL10558	MCSF__GSE60199	False	1202
+IFNA@Condition:ENCODE EBV-immortalized B cell line@GSE72501.RNASeq.SRP062956_GRCh38	IFNA__GSE72501	True	1203
+TGFB1@Condition:IPF769@GSE109585.MicroArray.GPL21185	TGFB1__GSE109585	True	1204
+TGFB1@Condition:IPF769_ACT@GSE109585.MicroArray.GPL21185	TGFB1__GSE109585	True	1205
+IFNG@Condition:peripheral blood monocytes@GSE142672.MicroArray.HG-U133_Plus_2	IFNG__GSE142672	True	1206
+IL22&Dose:200ng/ml_Duration:12h@Condition:HaCaT@GSE28158.MicroArray.GPL10558	IL22__GSE28158	True	1207
+IL22&Duration:45min@Condition:cultured salivary gland cells@GSE74389.MicroArray.GPL10558	IL22__GSE74389	True	1208
+IFNG&Dose:100 U/mL_Duration:24h@Condition:Monocyte+MCSF@GSE11864.MicroArray.HG-U133_Plus_2	IFNG__GSE11864	True	1209
+IFNG&Dose:100 U/mL_Duration:24h@Condition:Monocyte+MCSF+Pam3cys@GSE11864.MicroArray.HG-U133_Plus_2	IFNG__GSE11864	True	1210
+IFNB@Condition:ESC H9&Duration:6d@GSE141253.MicroArray.HG-U133_Plus_2	IFNB__GSE141253	True	1211
+IL13@Condition:Human bronchial cell line A549&Duration:24h@GSE3183.MicroArray.HG-U133A	IL13__GSE3183	True	1212
+IL4@Condition:Normal B cells@GSE55288.MicroArray.GPL4133	IL4__GSE55288	True	1214
+IL4@Condition:chronic lymphocytic leukemia@GSE55288.MicroArray.GPL4133	IL4__GSE55288	True	1215
+IFNB&Duration:8h@Condition:fibroblast@E-MTAB-5919.RNASeq.ERP024336_GRCh38	IFNB__E-MTAB-5919	True	1216
+TGFB1&Dose:4 ng/ml@Condition:MCF10A&Duration:3d@GSE28569.MicroArray.GPL6480	TGFB1__GSE28569	True	1217
+TGFB1&Duration:24h@Condition:Macrophage IL4@GSE7568.MicroArray.HG-U133_Plus_2	TGFB1__GSE7568	True	1218
+TGFB1&Duration:24h@Condition:Macrophage IL4 Dex@GSE7568.MicroArray.HG-U133_Plus_2	TGFB1__GSE7568	True	1219
+TGFB1&Duration:3h@Condition:Macrophage IL4 Dex@GSE7568.MicroArray.HG-U133_Plus_2	TGFB1__GSE7568	True	1220
+IL6&Dose:50 ng/ml@Condition:THP-1 macrophage&Duration:2h@GSE126525.MicroArray.GPL26190	IL6__GSE126525	False	1222
+TNFA&Dose:10 ng/ml@Condition:THP-1 macrophage&Duration:2h@GSE126525.MicroArray.GPL26190	TNFA__GSE126525	False	1223
+IL2@Condition:Kit225@GSE40618.MicroArray.HG-U133_Plus_2	IL2__GSE40618	True	1224
+IL1B&Dose:10 ng/ml@Condition:ILC2@GSE72460.RNASeq.SRP062910_GRCh38	IL1B__GSE72460	True	1225
+TGFB1@Condition:Human pulmonary artery smooth muscle cells@GSE131998.RNASeq.SRP199934_GRCh38	TGFB1__GSE131998	True	1229
+TNFA@Condition:colon adenocarcinoma cell line HT29@GSE108621.RNASeq.SRP127714_GRCh38	TNFA__GSE108621	False	1230
+TGFB1@Condition:Squamous cell lung carcinoma cell line&Duration:24h@GSE95536.RNASeq.SRP100878_GRCh38	TGFB1__GSE95536	True	1231
+TGFB1@Condition:Squamous cell lung carcinoma cell line&Duration:48h@GSE95536.RNASeq.SRP100878_GRCh38	TGFB1__GSE95536	True	1232
+TGFB1@Condition:Squamous cell lung carcinoma cell line&Duration:8h@GSE95536.RNASeq.SRP100878_GRCh38	TGFB1__GSE95536	True	1233
+IL4@Condition:Macrophage&Duration:12h@GSE16385.MicroArray.HG-U133_Plus_2	IL4__GSE16385	True	1234
+IL4@Condition:Macrophage+Rosiglitazone&Duration:12h@GSE16385.MicroArray.HG-U133_Plus_2	IL4__GSE16385	True	1235
+TNFA&Dose:10 ng/ml@Condition:Human_MM6_and_HCAEC&Duration:4h@E-MTAB-6721.MicroArray.HG-U133_Plus_2	TNFA__E-MTAB-6721	True	1236
+TNFA@Condition:HT-29 cells@GSE69605.MicroArray.PrimeView	TNFA__GSE69605	True	1237
+IFNG@Condition:Monocytes@GSE83957.MicroArray.GPL10558	IFNG__GSE83957	True	1238
+IL4@Condition:Monocytes@GSE83957.MicroArray.GPL10558	IL4__GSE83957	True	1239
+IL2@Condition:NK cells.IL2@GSE77808.RNASeq.SRP069884_GRCh38	IL2__GSE77808	True	1241
+TGFB1@Condition:hMSC&Duration:1d@GSE84500.MicroArray.HG-U133_Plus_2	TGFB1__GSE84500	True	1242
+TGFB1@Condition:hMSC&Duration:2d@GSE84500.MicroArray.HG-U133_Plus_2	TGFB1__GSE84500	True	1243
+TGFB1@Condition:hMSC&Duration:3d@GSE84500.MicroArray.HG-U133_Plus_2	TGFB1__GSE84500	True	1244
+TGFB1@Condition:hMSC&Duration:7d@GSE84500.MicroArray.HG-U133_Plus_2	TGFB1__GSE84500	True	1245
+IFNG@Condition:Fibroblasts@GSE76340.MicroArray.GPL6947	IFNG__GSE76340	True	1246
+IFNG@Condition:Keratinocytes@GSE76340.MicroArray.GPL6947	IFNG__GSE76340	True	1247
+IFNG@Condition:Melanocytes@GSE76340.MicroArray.GPL6947	IFNG__GSE76340	True	1248
+IFNG@Condition:Proximal tubular epithelial cells@GSE76340.MicroArray.GPL6947	IFNG__GSE76340	True	1249
+IFNA@Condition:A549&Duration:24h@GSE5542.MicroArray.GPL96	IFNA__GSE5542	True	1250
+IFNG@Condition:A549&Duration:24h@GSE5542.MicroArray.GPL96	IFNG__GSE5542	True	1251
+IFNA@Condition:A549&Duration:6h@GSE5542.MicroArray.GPL96	IFNA__GSE5542	True	1252
+IFNG@Condition:A549&Duration:6h@GSE5542.MicroArray.GPL96	IFNG__GSE5542	True	1253
+IFNG&Dose:20 n/m_Duration:24h@Condition:PBMC.CD14+@E-MTAB-2232.MicroArray.AE	IFNG__E-MTAB-2232	True	1265
+IFNG&Duration:3h@Condition:monocytes stimulated with M-CSF@GSE130567.RNASeq.SRP194387_GRCh38	IFNG__GSE130567	True	1266
+IFNG&Duration:48h@Condition:monocytes stimulated with GM-CSF@GSE130567.RNASeq.SRP194387_GRCh38	IFNG__GSE130567	True	1267
+IL6@Condition:Myeloma.CMA03@GSE39685.MicroArray.HuGene-1_0-st-v1	IL6__GSE39685	True	1269
+TNFA&Dose:10ng/ml_Duration:16h@Condition:monocytes@GSE129210.RNASeq.SRP190161_GRCh38	TNFA__GSE129210	True	1270
+IFNG@Condition:human epidermal keratinocytes&Duration:24h@GSE53751.MicroArray.HG-U133_Plus_2	IFNG__GSE53751	True	1272
+IL17A@Condition:human epidermal keratinocytes&Duration:24h@GSE53751.MicroArray.HG-U133_Plus_2	IL17A__GSE53751	True	1273
+IL22@Condition:human epidermal keratinocytes&Duration:24h@GSE53751.MicroArray.HG-U133_Plus_2	IL22__GSE53751	True	1274
+IL4@Condition:human epidermal keratinocytes&Duration:24h@GSE53751.MicroArray.HG-U133_Plus_2	IL4__GSE53751	True	1275
+IL6@Condition:human epidermal keratinocytes&Duration:24h@GSE53751.MicroArray.HG-U133_Plus_2	IL6__GSE53751	True	1276
+IL1B&Dose:30 ng/mL@Condition:HeLa&Duration:1h@GSE132704.RNASeq.SRP201365_GRCh38	IL1B__GSE132704	True	1277
+TNFA&Dose:1 ng/mL@Condition:HeLa&Duration:1h@GSE132704.RNASeq.SRP201365_GRCh38	TNFA__GSE132704	True	1278
+TNFA&Dose:30 ng/mL@Condition:HeLa&Duration:1h@GSE132704.RNASeq.SRP201365_GRCh38	TNFA__GSE132704	True	1279
+IL10@Condition:PBMC&Duration:24h@GSE43700.MicroArray.HG-U133_Plus_2	IL10__GSE43700	True	1280
+IL4@Condition:CD25+ T cell&Duration:10d@GSE24634.MicroArray.HG-U133A	IL4__GSE24634	True	1281
+IL4@Condition:CD25+ T cell&Duration:3d@GSE24634.MicroArray.HG-U133A	IL4__GSE24634	True	1282
+IL4@Condition:CD25+ T cell&Duration:5d@GSE24634.MicroArray.HG-U133A	IL4__GSE24634	True	1283
+IL4@Condition:CD25+ T cell&Duration:7d@GSE24634.MicroArray.HG-U133A	IL4__GSE24634	True	1284
+IL4@Condition:CD25- T cell&Duration:10d@GSE24634.MicroArray.HG-U133A	IL4__GSE24634	True	1285
+IL4@Condition:CD25- T cell&Duration:3d@GSE24634.MicroArray.HG-U133A	IL4__GSE24634	True	1286
+IL4@Condition:CD25- T cell&Duration:5d@GSE24634.MicroArray.HG-U133A	IL4__GSE24634	True	1287
+IL4@Condition:CD25- T cell&Duration:7d@GSE24634.MicroArray.HG-U133A	IL4__GSE24634	True	1288
+MCSF@Condition:Whole Blood&Duration:24h@GSE136440.MicroArray.HT_HG-U133_Plus_PM	MCSF__GSE136440	False	1290
+MCSF@Condition:Whole Blood&Duration:4h@GSE136440.MicroArray.HT_HG-U133_Plus_PM	MCSF__GSE136440	False	1291
+TGFB1&Duration:12h@Condition:dermal fibroblasts@GSE12493.MicroArray.GPL6848	TGFB1__GSE12493	False	1292
+TGFB1&Duration:24h@Condition:dermal fibroblasts@GSE12493.MicroArray.GPL6848	TGFB1__GSE12493	False	1293
+TGFB1&Duration:2h@Condition:dermal fibroblasts@GSE12493.MicroArray.GPL6848	TGFB1__GSE12493	False	1294
+TGFB1&Duration:4h@Condition:dermal fibroblasts@GSE12493.MicroArray.GPL6848	TGFB1__GSE12493	False	1295
+TGFB1&Duration:8h@Condition:dermal fibroblasts@GSE12493.MicroArray.GPL6848	TGFB1__GSE12493	False	1296
+IFNB&Dose:100 U/ml_Duration:24h@Condition:dermal fibroblasts@GSE47616.MicroArray.GPL10558	IFNB__GSE47616	True	1297
+IL1B&Dose:10e-11M_Duration:24h@Condition:primary chondrocytes@GSE75181.MicroArray.GPL10558	IL1B__GSE75181	True	1303
+GMCSF@Condition:Monocyte@GSE41889.MicroArray.HG-U133_Plus_2	GMCSF__GSE41889	True	1304
+MCSF@Condition:Monocyte@GSE52647.MicroArray.HuGene-1_0-st-v1	MCSF__GSE52647	False	1305
+IFNA&Duration:24h@Condition:MDM@GSE83716.MicroArray.HuGene-2_0-st	IFNA__GSE83716	True	1306
+IFNA&Duration:6h@Condition:MDM@GSE83716.MicroArray.HuGene-2_0-st	IFNA__GSE83716	True	1307
+IL6&Duration:1h@Condition:HepG2&Dose:20 ng/ml@GSE14632.MicroArray.GPL6104	IL6__GSE14632	True	1308
+IL6&Duration:2h@Condition:HepG2&Dose:20 ng/ml@GSE14632.MicroArray.GPL6104	IL6__GSE14632	True	1309
+IL6&Duration:4h@Condition:HepG2&Dose:20 ng/ml@GSE14632.MicroArray.GPL6104	IL6__GSE14632	True	1310
+IL6&Duration:8h@Condition:HepG2&Dose:20 ng/ml@GSE14632.MicroArray.GPL6104	IL6__GSE14632	True	1311
+IFNA&Duration:72h@Condition:Huh7.5@GSE89610.MicroArray.HuGene-1_0-st-v1	IFNA__GSE89610	True	1312
+IL10&Duration:72h@Condition:Huh7.5@GSE89610.MicroArray.HuGene-1_0-st-v1	IL10__GSE89610	True	1314
+IL17A&Duration:24h@Condition:Huh7.5@GSE89610.MicroArray.HuGene-1_0-st-v1	IL17A__GSE89610	True	1315
+IL22&Duration:24h@Condition:Huh7.5@GSE89610.MicroArray.HuGene-1_0-st-v1	IL22__GSE89610	True	1316
+IL22&Duration:72h@Condition:Huh7.5@GSE89610.MicroArray.HuGene-1_0-st-v1	IL22__GSE89610	True	1317
+TGFB1&Dose:10ng/ml_Duration:4h@Condition:A549@GSE5450.MicroArray.HG-U133A	TGFB1__GSE5450	True	1319
+TGFB1@Condition:primary human alveolar cells type 2&Duration:48h@GSE100854.MicroArray.GPL13497	TGFB1__GSE100854	True	1320
+TGFB1@Condition:primary human alveolar cells type 2+sb431542&Duration:48h@GSE100854.MicroArray.GPL13497	TGFB1__GSE100854	True	1321
+TNFA&Duration:20min@Condition:MCF7@GSE37139.MicroArray.HuGene-1_0-st-v1	TNFA__GSE37139	True	1322
+TNFA&Duration:90min@Condition:MCF7@GSE37139.MicroArray.HuGene-1_0-st-v1	TNFA__GSE37139	True	1323
+TNFA@Condition:endocrine tumor cells@GSE64250.MicroArray.HuGene-1_1-st-v1	TNFA__GSE64250	True	1324
+IL1B@Condition:HPAECs_BET762&Duration:48h@GSE125508.MicroArray.Clariom_S_Human	IL1B__GSE125508	True	1326
+IL1B@Condition:HPAECs_control&Duration:48h@GSE125508.MicroArray.Clariom_S_Human	IL1B__GSE125508	True	1327
+TGFB1&Duration:8h@Condition:primary normal colon mucosa-derived fibroblasts@GSE39394.MicroArray.HG-U133_Plus_2	TGFB1__GSE39394	True	1328
+IL1B&Dose:100ng/ml@Condition:Swan 71 trophoblasts@GSE31679.MicroArray.GPL6947	IL1B__GSE31679	True	1329
+IL1B&Dose:10ng/ml@Condition:Swan 71 trophoblasts@GSE31679.MicroArray.GPL6947	IL1B__GSE31679	True	1330
+IL1B&Dose:1ng/ml@Condition:Swan 71 trophoblasts@GSE31679.MicroArray.GPL6947	IL1B__GSE31679	True	1331
+TNFA&Dose:100ng/ml@Condition:Swan 71 trophoblasts@GSE31679.MicroArray.GPL6947	TNFA__GSE31679	True	1332
+TNFA&Dose:10ng/ml@Condition:Swan 71 trophoblasts@GSE31679.MicroArray.GPL6947	TNFA__GSE31679	True	1333
+TNFA&Dose:1ng/ml@Condition:Swan 71 trophoblasts@GSE31679.MicroArray.GPL6947	TNFA__GSE31679	True	1334
+IL13&Dose:100ng/mL@Condition:Primary epithelial cell culture from esophageal biopsies@GSE8853.MicroArray.HG-U133_Plus_2	IL13__GSE8853	True	1335
+IFNG@Condition:Macrophage@GSE79077.MicroArray.GPL17077	IFNG__GSE79077	True	1337
+IFNA@Condition:Monocyte&Duration:1h@GSE46911.MicroArray.HG-U133A	IFNA__GSE46911	True	1343
+IFNA@Condition:Monocyte&Duration:24h@GSE46911.MicroArray.HG-U133A	IFNA__GSE46911	True	1344
+IFNA@Condition:Monocyte&Duration:2d@GSE46911.MicroArray.HG-U133A	IFNA__GSE46911	True	1345
+IFNA@Condition:Monocyte&Duration:3d@GSE46911.MicroArray.HG-U133A	IFNA__GSE46911	True	1346
+IFNA@Condition:Monocyte&Duration:6h@GSE46911.MicroArray.HG-U133A	IFNA__GSE46911	True	1347
+TNFA@Condition:HepG2@GSE12161.MicroArray.HG-U133_Plus_2	TNFA__GSE12161	True	1348
+TNFA@Condition:Cultured dermal fibroblasts@GSE98624.RNASeq.SRP106609_GRCh38	TNFA__GSE98624	True	1349
+TGFB1&Duration:15d@Condition:Fibroblast&Dose:0.2ug@GSE81997.MicroArray.GPL17077	TGFB1__GSE81997	True	1351
+TGFB1@Condition:A549 cells@GSE135402.RNASeq.SRP217502_GRCh38	TGFB1__GSE135402	True	1352
+IFNB@Condition:HEK293T@GSE99249.RNASeq.SRP107094_GRCh38	IFNB__GSE99249	True	1353
+IFNA&Dose:100u/ml@Condition:cell_line_A549&Duration:24h@GSE21158.MicroArray.GPL6098	IFNA__GSE21158	False	1355
+IFNA&Dose:100u/ml@Condition:cell_line_AsPC1&Duration:24h@GSE21158.MicroArray.GPL6098	IFNA__GSE21158	False	1356
+IFNA&Dose:100u/ml@Condition:cell_line_Calu6&Duration:24h@GSE21158.MicroArray.GPL6098	IFNA__GSE21158	False	1357
+IFNA&Dose:100u/ml@Condition:cell_line_D10&Duration:24h@GSE21158.MicroArray.GPL6098	IFNA__GSE21158	False	1358
+IFNA&Dose:100u/ml@Condition:cell_line_HCT116&Duration:24h@GSE21158.MicroArray.GPL6098	IFNA__GSE21158	False	1359
+IFNA&Dose:100u/ml@Condition:cell_line_JUSO&Duration:24h@GSE21158.MicroArray.GPL6098	IFNA__GSE21158	False	1360
+IFNA&Dose:100u/ml@Condition:cell_line_LS174_T&Duration:24h@GSE21158.MicroArray.GPL6098	IFNA__GSE21158	False	1361
+IFNA&Dose:100u/ml@Condition:cell_line_ME15&Duration:24h@GSE21158.MicroArray.GPL6098	IFNA__GSE21158	False	1362
+IFNA&Dose:100u/ml@Condition:cell_line_MIAPACA&Duration:24h@GSE21158.MicroArray.GPL6098	IFNA__GSE21158	False	1363
+IFNA&Dose:100u/ml@Condition:cell_line_PANC1&Duration:24h@GSE21158.MicroArray.GPL6098	IFNA__GSE21158	False	1364
+IFNA&Duration:6h@Condition:human hepatocytes from human hepatocyte chimeric mouse liver@GSE37715.MicroArray.HG-U133_Plus_2	IFNA__GSE37715	True	1365
+TNFA&Duration:14d@Condition:annulus cells@GSE41883.MicroArray.U133_X3P	TNFA__GSE41883	True	1366
+TNFA&Dose:10ng/mL_Duration:2h@Condition:HeLa@GSE26868.MicroArray.HG-U133_Plus_2	TNFA__GSE26868	True	1367
+TNFA&Dose:10ng/mL_Duration:2h@Condition:THP1@GSE26868.MicroArray.HG-U133_Plus_2	TNFA__GSE26868	True	1368
+TNFA@Condition:Caco-2@GSE1474.MicroArray.GPL96	TNFA__GSE1474	True	1370
+TNFA@Condition:T84@GSE1474.MicroArray.GPL96	TNFA__GSE1474	True	1372
+IL10@Condition:Macrophages@GSE76736.MicroArray.HuGene-2_0-st	IL10__GSE76736	True	1373
+TGFB1@Condition:Macrophages@GSE76736.MicroArray.HuGene-2_0-st	TGFB1__GSE76736	True	1374
+IFNA&Duration:24h@Condition:2fTGH@GSE48313.MicroArray.GPL10904	IFNA__GSE48313	True	1375
+IFNA&Duration:4h@Condition:2fTGH@GSE48313.MicroArray.GPL10904	IFNA__GSE48313	True	1376
+IFNA&Duration:8h@Condition:2fTGH@GSE48313.MicroArray.GPL10904	IFNA__GSE48313	True	1377
+IL13@Condition:MCF10CA1a.pLKO-shSCR@GSE57677.MicroArray.HuGene-1_0-st-v1	IL13__GSE57677	True	1378
+IL1B&Duration:4h@Condition:Monocyte@GSE56681.MicroArray.HG-U133_Plus_2	IL1B__GSE56681	True	1379
+TNFA&Duration:4h@Condition:Monocyte@GSE56681.MicroArray.HG-U133_Plus_2	TNFA__GSE56681	True	1380
+TGFB1@Condition:LNCaP prostate cancer cells and HPS-19I cells@GSE51617.MicroArray.GPL4133	TGFB1__GSE51617	True	1381
+TNFA&Dose:10 ng/ml_Duration:2h@Condition:MCF7@GSE11467.MicroArray.HG-U133A	TNFA__GSE11467	True	1382
+IFNG@Condition:Lung adenocarcinoma@GSE109720.RNASeq.SRP131516_GRCh38	IFNG__GSE109720	True	1383
+IFNG@Condition:Squamous cell carcinoma@GSE109720.RNASeq.SRP131516_GRCh38	IFNG__GSE109720	True	1384
+TGFB1&Dose:10ng/ml_Duration:24h@Condition:GFAP-negative lamina cribrosa cells@GSE2705.MicroArray.GPL96	TGFB1__GSE2705	True	1385
+IL10&Duration:10 h@Condition:monocytes@GSE47122.MicroArray.HG-U133_Plus_2	IL10__GSE47122	True	1387
+IL6&Dose:200 ng/mL@Condition:HK-2.IL6&Duration:90min@GSE68940.MicroArray.GPL10558	IL6__GSE68940	True	1388
+TNFA&Dose:100 ng/ml@Condition:HK-2.TNFA&Duration:90min@GSE68940.MicroArray.GPL10558	TNFA__GSE68940	True	1389
+IL13@Condition:AT CC16Lu&Duration:24 h@GSE43515.MicroArray.HG-U133A_2	IL13__GSE43515	True	1390
+IL13@Condition:AT CC16Lu&Duration:4 h@GSE43515.MicroArray.HG-U133A_2	IL13__GSE43515	True	1391
+IL13@Condition:AT CC16Lu&Duration:48 h@GSE43515.MicroArray.HG-U133A_2	IL13__GSE43515	True	1392
+GMCSF&Dose:5 ng/mL_Duration:1h@Condition:Neutrophil@GSE40548.RNASeq.SRP015360_GRCh38	GMCSF__GSE40548	True	1393
+TNFA&Dose:10 ng/mL_Duration:1h@Condition:Neutrophil@GSE40548.RNASeq.SRP015360_GRCh38	TNFA__GSE40548	True	1394
+IFNB@Condition:PBMC@GSE16214.MicroArray.HG-U133_Plus_2	IFNB__GSE16214	True	1395
+IL1B&Dose:10 ng/mL_Duration:4h@Condition:human mammary epithelial cells (HMEC)@GSE73914.MicroArray.GPL10558	IL1B__GSE73914	True	1396
+TNFA@Condition:A549 nonsmall lung cancer cell line@GSE34329.RNASeq.SRP009790_GRCh38	TNFA__GSE34329	True	1397
+IL2@Condition:Sez-4@GSE8685.MicroArray.HG-U133_Plus_2	IL2__GSE8685	True	1399
+IL1B&Dose:3 ng/ml_Duration:6h@Condition:Fibroblast@GSE121241.RNASeq.SRP165732_GRCh38	IL1B__GSE121241	True	1401
+TGFB1@Condition:CCL210 fibroblast@GSE63659.MicroArray.GPL13667	TGFB1__GSE63659	True	1402
+IFNA@Condition:CD8+CD45RA+@GSE27337.MicroArray.GPL6884	IFNA__GSE27337	True	1403
+IL13@Condition:Airway Epithelia&Duration:48h@GSE116927.RNASeq.SRP153060_GRCh38	IL13__GSE116927	True	1405
+IFNA@Condition:B cells&Duration:12h@GSE75007.MicroArray.GPL10558	IFNA__GSE75007	True	1406
+IFNA@Condition:B cells&Duration:1h@GSE75007.MicroArray.GPL10558	IFNA__GSE75007	True	1407
+IFNA@Condition:B cells&Duration:24h@GSE75007.MicroArray.GPL10558	IFNA__GSE75007	True	1408
+IFNA@Condition:B cells&Duration:3h@GSE75007.MicroArray.GPL10558	IFNA__GSE75007	True	1409
+IFNA@Condition:B cells&Duration:48h@GSE75007.MicroArray.GPL10558	IFNA__GSE75007	True	1410
+IFNA@Condition:B cells&Duration:6h@GSE75007.MicroArray.GPL10558	IFNA__GSE75007	True	1411
+IFNA@Condition:B cells&Duration:96h@GSE75007.MicroArray.GPL10558	IFNA__GSE75007	True	1412
+IFNG@Condition:B cells&Duration:12h@GSE75007.MicroArray.GPL10558	IFNG__GSE75007	True	1413
+IFNG@Condition:B cells&Duration:1h@GSE75007.MicroArray.GPL10558	IFNG__GSE75007	True	1414
+IFNG@Condition:B cells&Duration:24h@GSE75007.MicroArray.GPL10558	IFNG__GSE75007	True	1415
+IFNG@Condition:B cells&Duration:3h@GSE75007.MicroArray.GPL10558	IFNG__GSE75007	True	1416
+IFNG@Condition:B cells&Duration:48h@GSE75007.MicroArray.GPL10558	IFNG__GSE75007	True	1417
+IFNG@Condition:B cells&Duration:6h@GSE75007.MicroArray.GPL10558	IFNG__GSE75007	True	1418
+IFNG@Condition:B cells&Duration:96h@GSE75007.MicroArray.GPL10558	IFNG__GSE75007	True	1419
+IL1B@Condition:Keratinocyte&Duration:24h@GSE109182.RNASeq.SRP130972_GRCh38	IL1B__GSE109182	True	1420
+IL1B@Condition:Keratinocyte&Duration:8h@GSE109182.RNASeq.SRP130972_GRCh38	IL1B__GSE109182	True	1421
+IFNA@Condition:ascitic fluid@GSE9481.MicroArray.HG-U133_Plus_2	IFNA__GSE9481	True	1428
+IL4&Dose:20ng/ml@Condition:Human keratinocytes&Duration:5d@GSE59275.RNASeq.SRP044206_GRCh38	IL4__GSE59275	True	1429
+IFNA&Dose:2000 IU_Duration:24h@Condition:pancreatic islets@GSE124810.RNASeq.SRP177950_GRCh38	IFNA__GSE124810	True	1430
+IL1B@Condition:A549&Duration:6h@GSE120269.RNASeq.SRP162275_GRCh38	IL1B__GSE120269	True	1433
+IFNB&Dose:0.2 ng/ml_Duration:24h@Condition:BEAS-2B cells@GSE114284.RNASeq.SRP145257_GRCh38	IFNB__GSE114284	True	1434
+IFNG@Condition:Double Negative Cell@GSE89612.MicroArray.GPL16699	IFNG__GSE89612	True	1436
+IFNG@Condition:Fibroblastic Reticular Cell@GSE89612.MicroArray.GPL16699	IFNG__GSE89612	True	1437
+IFNG&Dose:100 IU/ml@Condition:Normal primary thyroid cells@GSE5054.MicroArray.HG-U133A	IFNG__GSE5054	True	1441
+IL1B&Dose:50 IU/ml@Condition:Normal primary thyroid cells@GSE5054.MicroArray.HG-U133A	IL1B__GSE5054	True	1442
+IL1B@Condition:OE-E6/E7@GSE54608.MicroArray.GPL10558	IL1B__GSE54608	True	1443
+IFNB&Duration:12mon@Condition:Peripheral blood mononuclear cells@GSE33464.MicroArray.HG-U133_Plus_2	IFNB__GSE33464	True	1444
+IFNB&Duration:1mon@Condition:Peripheral blood mononuclear cells@GSE33464.MicroArray.HG-U133_Plus_2	IFNB__GSE33464	True	1445
+IFNB&Duration:24mon@Condition:Peripheral blood mononuclear cells@GSE33464.MicroArray.HG-U133_Plus_2	IFNB__GSE33464	True	1446
+TGFB1@Condition:HFL1 fibroblast@GSE34815.MicroArray.GPL13607	TGFB1__GSE34815	True	1447
+IFNB&Duration:24h@Condition:PBMC.Complete_Responder&Dose:16MU@GSE138064.MicroArray.HTA-2_0	IFNB__GSE138064	True	1448
+IFNB&Duration:24h@Condition:PBMC.Complete_Responder&Dose:8MU@GSE138064.MicroArray.HTA-2_0	IFNB__GSE138064	True	1449
+IFNB&Duration:24h@Condition:PBMC.Partial_Responder&Dose:16MU@GSE138064.MicroArray.HTA-2_0	IFNB__GSE138064	True	1450
+IFNB&Duration:24h@Condition:PBMC.Partial_Responder&Dose:8MU@GSE138064.MicroArray.HTA-2_0	IFNB__GSE138064	True	1451
+IFNB&Duration:24h@Condition:PBMC.Partial_Responder&Dose:Clinical@GSE138064.MicroArray.HTA-2_0	IFNB__GSE138064	True	1452
+IFNB&Duration:4h@Condition:PBMC.Complete_Responder&Dose:16MU@GSE138064.MicroArray.HTA-2_0	IFNB__GSE138064	True	1453
+IFNB&Duration:4h@Condition:PBMC.Complete_Responder&Dose:8MU@GSE138064.MicroArray.HTA-2_0	IFNB__GSE138064	True	1454
+IFNB&Duration:4h@Condition:PBMC.Partial_Responder&Dose:16MU@GSE138064.MicroArray.HTA-2_0	IFNB__GSE138064	True	1455
+IFNB&Duration:4h@Condition:PBMC.Partial_Responder&Dose:8MU@GSE138064.MicroArray.HTA-2_0	IFNB__GSE138064	True	1456
+IFNB&Duration:4h@Condition:PBMC.Partial_Responder&Dose:Clinical@GSE138064.MicroArray.HTA-2_0	IFNB__GSE138064	True	1457
+IL4@Condition:blood-derived macrophages@GSE132732.RNASeq.SRP201426_GRCh38	IL4__GSE132732	True	1458
+IFNG&Duration:4h@Condition:Classical monocytes.Adult@GSE54817.MicroArray.GPL16699	IFNG__GSE54817	False	1459
+IFNG&Duration:4h@Condition:Classical monocytes.Fetal@GSE54817.MicroArray.GPL16699	IFNG__GSE54817	False	1460
+IFNB@Condition:Monocytes@GSE34627.MicroArray.GPL6884	IFNB__GSE34627	True	1461
+IFNB@Condition:T lymphocytes@GSE34627.MicroArray.GPL6884	IFNB__GSE34627	True	1462
+IL1B&Dose:10 ng/ml@Condition:chondrocytes@GSE11427.MicroArray.GPL6824	IL1B__GSE11427	True	1463
+TGFB1@Condition:Cholangiocyte cell line@GSE125577.RNASeq.SRP181858_GRCh38	TGFB1__GSE125577	True	1464
+IL2@Condition:primary T-cell activaiton in CD4+ and CD8+ subsets&Duration:06h@GSE7572.MicroArray.GPL887	IL2__GSE7572	False	1465
+IL2@Condition:primary T-cell activaiton in CD4+ and CD8+ subsets&Duration:12h@GSE7572.MicroArray.GPL887	IL2__GSE7572	False	1466
+IL2@Condition:primary T-cell activaiton in CD4+ and CD8+ subsets&Duration:24h@GSE7572.MicroArray.GPL887	IL2__GSE7572	False	1467
+IL2@Condition:primary T-cell activaiton in CD4+ and CD8+ subsets&Duration:48h@GSE7572.MicroArray.GPL887	IL2__GSE7572	False	1468
+IL2@Condition:primary T-cell activaiton in CD4+ and CD8+ subsets&Duration:72h@GSE7572.MicroArray.GPL887	IL2__GSE7572	False	1469
+IL1B&Duration:3h@Condition:breast cancer cell line@GSE67295.RNASeq.SRP056552_GRCh38	IL1B__GSE67295	True	1470
+IL1B&Duration:@Condition:breast cancer cell line@GSE67295.RNASeq.SRP056552_GRCh38	IL1B__GSE67295	True	1471
+TNFA&Duration:3h@Condition:breast cancer cell line@GSE67295.RNASeq.SRP056552_GRCh38	TNFA__GSE67295	True	1472
+TNFA&Duration:@Condition:breast cancer cell line@GSE67295.RNASeq.SRP056552_GRCh38	TNFA__GSE67295	True	1473
+IL10@Condition:Human monocyte isolation from buffy coats@GSE92852.RNASeq.SRP095566_GRCh38	IL10__GSE92852	True	1474
+TGFB1@Condition:fibroblasts isolated from skin biopsy&Duration:24h@GSE83642.MicroArray.HuGene-2_0-st	TGFB1__GSE83642	True	1480
+IL13@Condition:lung fibroblast cell line@GSE56338.MicroArray.GPL10558	IL13__GSE56338	True	1481
+IL1B@Condition:Decidualized human endometrial stromal cells&Duration:6 h@GSE58220.MicroArray.HuGene-2_0-st	IL1B__GSE58220	True	1484
+IFNB@Condition:BJ@GSE20613.MicroArray.GPL6102	IFNB__GSE20613	True	1487
+IFNB&Dose:8 ng/mL_Duration:12h@Condition:CVB3-infected hiPSC-CMs@GSE57781.MicroArray.HuGene-2_0-st	IFNB__GSE57781	True	1488
+IFNB&Duration:8h@Condition:Primary foreskin fibroblasts@GSE122791.RNASeq.SRP170013_GRCh38	IFNB__GSE122791	True	1489
+IFNB&Duration:8h@Condition:iPSC 553 clone 1@GSE122791.RNASeq.SRP170013_GRCh38	IFNB__GSE122791	True	1490
+IFNA&Duration:24h@Condition:primary human hepatocytes@GSE31193.MicroArray.HG-U133_Plus_2	IFNA__GSE31193	True	1491
+IFNA&Duration:6h@Condition:primary human hepatocytes@GSE31193.MicroArray.HG-U133_Plus_2	IFNA__GSE31193	True	1492
+GMCSF&Duration:72h@Condition:CD14pos_monocyte@GSE96703.MicroArray.GPL6947	GMCSF__GSE96703	False	1495
+MCSF&Duration:72h@Condition:CD14pos_monocyte@GSE96703.MicroArray.GPL6947	MCSF__GSE96703	False	1496
+IL1B&Dose:5ng/ml@Condition:fibroblast&Duration:24h@GSE31064.MicroArray.GPL10558	IL1B__GSE31064	False	1497
+IL1B&Dose:5ng/ml@Condition:fibroblast&Duration:8h@GSE31064.MicroArray.GPL10558	IL1B__GSE31064	False	1498
+TNFA&Dose:5ng/ml@Condition:fibroblast&Duration:24h@GSE31064.MicroArray.GPL10558	TNFA__GSE31064	False	1499
+TNFA&Dose:5ng/ml@Condition:fibroblast&Duration:8h@GSE31064.MicroArray.GPL10558	TNFA__GSE31064	False	1500
+TNFA&Dose:10 ng/ml_Duration:3h@Condition:adalimumab therapy_blood@E-MTAB-5094.MicroArray.Transformed_Loess_Normalised_Data	TNFA__E-MTAB-5094	True	1501
+TNFA&Dose:10 ng/ml_Duration:3h@Condition:etanercept therapy_blood@E-MTAB-5094.MicroArray.Transformed_Loess_Normalised_Data	TNFA__E-MTAB-5094	True	1502
+TNFA&Dose:10 ng/ml_Duration:3h@Condition:healthy volunteer_blood@E-MTAB-5094.MicroArray.Transformed_Loess_Normalised_Data	TNFA__E-MTAB-5094	True	1503
+TNFA&Dose:10 ng/ml_Duration:3h@Condition:methotrexate therapy_blood@E-MTAB-5094.MicroArray.Transformed_Loess_Normalised_Data	TNFA__E-MTAB-5094	True	1504
+IFNG@Condition:NHEK@GSE7216.MicroArray.HG-U133_Plus_2	IFNG__GSE7216	True	1505
+IL1B@Condition:NHEK@GSE7216.MicroArray.HG-U133_Plus_2	IL1B__GSE7216	True	1507
+IL22@Condition:NHEK@GSE7216.MicroArray.HG-U133_Plus_2	IL22__GSE7216	True	1509
+IFNA@Condition:liver biopsy@GSE38663.MicroArray.HG-U133_Plus_2	IFNA__GSE38663	True	1514
+TGFB1@Condition:A549@GSE5457.MicroArray.HG-U133A	TGFB1__GSE5457	True	1515
+TGFB1&Duration:0.5h@Condition:A549@GSE17708.MicroArray.HG-U133_Plus_2	TGFB1__GSE17708	True	1516
+TGFB1&Duration:16h@Condition:A549@GSE17708.MicroArray.HG-U133_Plus_2	TGFB1__GSE17708	True	1517
+TGFB1&Duration:1h@Condition:A549@GSE17708.MicroArray.HG-U133_Plus_2	TGFB1__GSE17708	True	1518
+TGFB1&Duration:24h@Condition:A549@GSE17708.MicroArray.HG-U133_Plus_2	TGFB1__GSE17708	True	1519
+TGFB1&Duration:2h@Condition:A549@GSE17708.MicroArray.HG-U133_Plus_2	TGFB1__GSE17708	True	1520
+TGFB1&Duration:4h@Condition:A549@GSE17708.MicroArray.HG-U133_Plus_2	TGFB1__GSE17708	True	1521
+TGFB1&Duration:72h@Condition:A549@GSE17708.MicroArray.HG-U133_Plus_2	TGFB1__GSE17708	True	1522
+TGFB1&Duration:8h@Condition:A549@GSE17708.MicroArray.HG-U133_Plus_2	TGFB1__GSE17708	True	1523
+TNFA&Duration:1.5h@Condition:HUVEC@GSE27870.MicroArray.GPL4044	TNFA__GSE27870	False	1524
+TNFA&Duration:1h@Condition:HUVEC@GSE27870.MicroArray.GPL4044	TNFA__GSE27870	False	1525
+TNFA&Duration:2h@Condition:HUVEC@GSE27870.MicroArray.GPL4044	TNFA__GSE27870	False	1526
+TNFA&Duration:3h@Condition:HUVEC@GSE27870.MicroArray.GPL4044	TNFA__GSE27870	False	1527
+TNFA&Duration:4h@Condition:HUVEC@GSE27870.MicroArray.GPL4044	TNFA__GSE27870	False	1528
+TNFA&Duration:5h@Condition:HUVEC@GSE27870.MicroArray.GPL4044	TNFA__GSE27870	False	1529
+TNFA&Duration:6h@Condition:HUVEC@GSE27870.MicroArray.GPL4044	TNFA__GSE27870	False	1530
+TNFA@Condition:synovium.OA@GSE93720.MicroArray.GPL570	TNFA__GSE93720	True	1531
+TNFA@Condition:synovium.RA@GSE93720.MicroArray.GPL570	TNFA__GSE93720	True	1532
+TNFA@Condition:HUVEC@GSE9647.MicroArray.HG-U133_Plus_2	TNFA__GSE9647	True	1533
+GMCSF@Condition:Neutrophil&Duration:1h@GSE70068.RNASeq.SRP059695_GRCh38	GMCSF__GSE70068	True	1534
+TNFA@Condition:Neutrophil&Duration:1h@GSE70068.RNASeq.SRP059695_GRCh38	TNFA__GSE70068	True	1535
+IFNG@Condition:PBMC+RV16@GSE106963.MicroArray.HuGene-2_1-st	IFNG__GSE106963	True	1536
+IL4@Condition:PBMC+RV16@GSE106963.MicroArray.HuGene-2_1-st	IL4__GSE106963	True	1537
+TGFB1&Dose:10 ng/ml@Condition:hepatic stellate cells&Duration:2h@GSE119606.RNASeq.SRP159956_GRCh38	TGFB1__GSE119606	True	1538
+TGFB1&Dose:10 ng/ml@Condition:hepatic stellate cells&Duration:48h@GSE119606.RNASeq.SRP159956_GRCh38	TGFB1__GSE119606	True	1539
+TGFB1@Condition:Smooth Muscle Cell@GSE30004.MicroArray.HuGene-1_0-st-v1	TGFB1__GSE30004	True	1540
+TGFB1@Condition:CD4+ T cell&Duration:18+1@GSE15390.MicroArray.GPL2507	TGFB1__GSE15390	True	1541
+TGFB1@Condition:CD4+ T cell&Duration:18+8@GSE15390.MicroArray.GPL2507	TGFB1__GSE15390	True	1542
+TGFB1@Condition:CD4+ T cell&Duration:20@GSE15390.MicroArray.GPL2507	TGFB1__GSE15390	True	1543
+IL10@Condition:CD4+ T cell&Duration:8@GSE15390.MicroArray.GPL2507	IL10__GSE15390	True	1544
+IL17A&Duration:12h@Condition:Human fibroblasts&Dose:1 ng/mL@GSE129484.MicroArray.HuGene-1_0-st-v1	IL17A__GSE129484	True	1545
+IL17A&Duration:18h@Condition:Human fibroblasts&Dose:1 ng/mL@GSE129484.MicroArray.HuGene-1_0-st-v1	IL17A__GSE129484	True	1546
+IL17A&Duration:1h@Condition:Human fibroblasts&Dose:1 ng/mL@GSE129484.MicroArray.HuGene-1_0-st-v1	IL17A__GSE129484	True	1547
+IL17A&Duration:24h@Condition:Human fibroblasts&Dose:1 ng/mL@GSE129484.MicroArray.HuGene-1_0-st-v1	IL17A__GSE129484	True	1548
+IL17A&Duration:2h@Condition:Human fibroblasts&Dose:1 ng/mL@GSE129484.MicroArray.HuGene-1_0-st-v1	IL17A__GSE129484	True	1549
+IL17A&Duration:4h@Condition:Human fibroblasts&Dose:1 ng/mL@GSE129484.MicroArray.HuGene-1_0-st-v1	IL17A__GSE129484	True	1550
+IL17A&Duration:8h@Condition:Human fibroblasts&Dose:1 ng/mL@GSE129484.MicroArray.HuGene-1_0-st-v1	IL17A__GSE129484	True	1551
+CXCL12&Dose:150ng/ml@Condition:CD34+ progenitors cells&Duration:24h@GSE5168.MicroArray.GPL96	CXCL12__GSE5168	True	1553
+CXCL12@Condition:CORD BLOOD CELLS@GSE20891.MicroArray.HG-U133_Plus_2	CXCL12__GSE20891	True	1555
+CXCL12@Condition:CD38-negative embryoid body cells&Duration:48h@GSE102943.RNASeq.SRP115953_GRCh38	CXCL12__GSE102943	True	1556
+CXCL12@Condition:CD38-positive PGC-like cells&Duration:48h@GSE102943.RNASeq.SRP115953_GRCh38	CXCL12__GSE102943	True	1557
+CXCL12@Condition:CD14+ Peripheral Blood Monocytes@GSE24496.MicroArray.GPL11010	CXCL12__GSE24496	True	1558
+CXCL12&Dose:10nM@Condition:MDA-MB231&Duration:1h@GSE7307.MicroArray.HG-U133_Plus_2	CXCL12__GSE7307	True	1559
+CXCL12&Dose:10nM@Condition:MDA-MB231&Duration:6h@GSE7307.MicroArray.HG-U133_Plus_2	CXCL12__GSE7307	True	1560
+CXCL12&Dose:75nM@Condition:MDA-MB231&Duration:6h@GSE7307.MicroArray.HG-U133_Plus_2	CXCL12__GSE7307	True	1561
+CXCL12@Condition:Ex Vivo expanded HSPC@GSE37334.MicroArray.GPL13252	CXCL12__GSE37334	True	1562
+CXCL12@Condition:BCWM@GSE83150.MicroArray.HuGene-2_0-st	CXCL12__GSE83150	True	1563
+CXCL12&Duration:120min@Condition:B cells@GSE120368.MicroArray.GPL10558	CXCL12__GSE120368	True	1564
+CXCL12&Duration:30min@Condition:B cells@GSE120368.MicroArray.GPL10558	CXCL12__GSE120368	True	1565
+CXCL12&Duration:360min@Condition:B cells@GSE120368.MicroArray.GPL10558	CXCL12__GSE120368	True	1566
+CXCL12@Condition:MDA-MB-231@GSE15893.MicroArray.HG-U133_Plus_2	CXCL12__GSE15893	True	1567
+CXCL12@Condition:T cell@GSE12449.MicroArray.GPL1708	CXCL12__GSE12449	True	1569
+CXCL12&Dose:200 ng/ ml@Condition:HeLa&Duration:48h@GSE93568.MicroArray.GPL13252	CXCL12__GSE93568	True	1578
+CXCL12&Duration:12h@Condition:SW480 Colon cancer@GSE40017.MicroArray.GPL6883	CXCL12__GSE40017	True	1579
+CXCL12&Duration:3h@Condition:SW480 Colon cancer@GSE40017.MicroArray.GPL6883	CXCL12__GSE40017	True	1580
+VEGFA&Duration:1h@Condition:HUVEC@GSE18913.MicroArray.HG-U133_Plus_2	VEGFA__GSE18913	True	1581
+VEGFA&Duration:4h@Condition:HUVEC@GSE18913.MicroArray.HG-U133_Plus_2	VEGFA__GSE18913	True	1582
+EGF&Dose:100 ng/ml@Condition:HT-29 colorectal adenocarcinoma cell line&Duration:16h@GSE69639.MicroArray.GPL96	EGF__GSE69639	True	1583
+EGF&Dose:100 ng/ml@Condition:HT-29 colorectal adenocarcinoma cell line&Duration:4h@GSE69639.MicroArray.GPL96	EGF__GSE69639	True	1585
+EGF&Dose:100 ng/ml@Condition:HT-29 colorectal adenocarcinoma cell line&Duration:8h@GSE69639.MicroArray.GPL96	EGF__GSE69639	True	1587
+EGF@Condition:Human fetal colon@GSE33806.MicroArray.GPL10558	EGF__GSE33806	True	1591
+EGF@Condition:Human fetal ileum@GSE33806.MicroArray.GPL10558	EGF__GSE33806	True	1592
+HGF&Dose:80 ng/ml@Condition:BxPC-3 pancreatic cancer cells&Duration:1h@GSE129075.RNASeq.SRP189898_GRCh38	HGF__GSE129075	True	1593
+HGF&Dose:80 ng/ml@Condition:BxPC-3 pancreatic cancer cells&Duration:4h@GSE129075.RNASeq.SRP189898_GRCh38	HGF__GSE129075	True	1595
+BMP2@Condition:CCL171&Duration:24h@GSE66108.MicroArray.GPL9257	BMP2__GSE66108	True	1598
+BMP4@Condition:CCL171&Duration:24h@GSE66108.MicroArray.GPL9257	BMP4__GSE66108	True	1599
+BMP2@Condition:MDA-MB-231&Duration:24h@GSE66108.MicroArray.GPL9257	BMP2__GSE66108	True	1601
+BMP4@Condition:MDA-MB-231&Duration:24h@GSE66108.MicroArray.GPL9257	BMP4__GSE66108	True	1602
+BMP2@Condition:T47D&Duration:24h@GSE66108.MicroArray.GPL9257	BMP2__GSE66108	True	1604
+EGF&Dose:100ng/ml@Condition:HeLa Kyoto cells&Duration:4h@GSE121485.RNASeq.SRP166109_GRCh38	EGF__GSE121485	True	1611
+EGF&Dose:12.5ng/ml@Condition:HeLa Kyoto cells&Duration:4h@GSE121485.RNASeq.SRP166109_GRCh38	EGF__GSE121485	True	1612
+EGF&Dose:6.25ng/ml@Condition:HeLa Kyoto cells&Duration:4h@GSE121485.RNASeq.SRP166109_GRCh38	EGF__GSE121485	True	1613
+IGF1&Dose:100ng/ml@Condition:HeLa Kyoto cells&Duration:4h@GSE121485.RNASeq.SRP166109_GRCh38	IGF1__GSE121485	True	1614
+IGF1&Dose:12.5ng/ml@Condition:HeLa Kyoto cells&Duration:4h@GSE121485.RNASeq.SRP166109_GRCh38	IGF1__GSE121485	True	1615
+IGF1&Dose:6.25ng/ml@Condition:HeLa Kyoto cells&Duration:4h@GSE121485.RNASeq.SRP166109_GRCh38	IGF1__GSE121485	True	1616
+BMP4&Dose:25ng/ul_Duration:2h@Condition:moPB CD34+ selected cells@GSE26351.MicroArray.HG-U133_Plus_2	BMP4__GSE26351	True	1629
+BMP2&Duration:4h@Condition:Hep3B@GSE20671.MicroArray.HuGene-1_0-st-v1	BMP2__GSE20671	True	1630
+EGF@Condition:MCF7@GSE112295.RNASeq.SRP136387_GRCh38	EGF__GSE112295	True	1635
+BMP4&Duration:120h@Condition:hESC.WA01@GSE10469.MicroArray.GPL6480	BMP4__GSE10469	True	1636
+BMP4&Duration:12h@Condition:hESC.WA01@GSE10469.MicroArray.GPL6480	BMP4__GSE10469	True	1637
+BMP4&Duration:24h@Condition:hESC.WA01@GSE10469.MicroArray.GPL6480	BMP4__GSE10469	True	1638
+BMP4&Duration:3h@Condition:hESC.WA01@GSE10469.MicroArray.GPL6480	BMP4__GSE10469	True	1639
+BMP4&Duration:72h@Condition:hESC.WA01@GSE10469.MicroArray.GPL6480	BMP4__GSE10469	True	1640
+VEGFA&Duration:30min@Condition:HUVEC@GSE19335.MicroArray.GPL6947	VEGFA__GSE19335	True	1641
+EGF&Duration:1h@Condition:SV589@GSE50982.MicroArray.GPL10558	EGF__GSE50982	True	1642
+EGF&Duration:3h@Condition:SV589@GSE50982.MicroArray.GPL10558	EGF__GSE50982	True	1643
+BMP2&Dose:0.1 µg/ml@Condition:osteoblasts&Duration:24h@GSE21727.MicroArray.GPL6104	BMP2__GSE21727	True	1647
+IGF1&Dose:100 nM@Condition:osteoblasts&Duration:24h@GSE21727.MicroArray.GPL6104	IGF1__GSE21727	True	1648
+BMP2&Dose:0.1 µg/ml@Condition:osteoblasts&Duration:2h@GSE21727.MicroArray.GPL6104	BMP2__GSE21727	True	1649
+IGF1&Dose:100 nM@Condition:osteoblasts&Duration:2h@GSE21727.MicroArray.GPL6104	IGF1__GSE21727	True	1650
+BMP2&Duration:10d@Condition:NT2 cells@GSE125370.RNASeq.SRP180340_GRCh38	BMP2__GSE125370	True	1651
+BMP2&Duration:21d@Condition:NT2 cells@GSE125370.RNASeq.SRP180340_GRCh38	BMP2__GSE125370	True	1652
+BMP2&Duration:5d@Condition:NT2 cells@GSE125370.RNASeq.SRP180340_GRCh38	BMP2__GSE125370	True	1653
+WNT3A@Condition:CCD-18Co human normal colon myofibroblasts@GSE120106.RNASeq.SRP162014_GRCh38	WNT3A__GSE120106	True	1654
+Activin A&Duration:48h@Condition:H9 hESC&Dose:50 ng/mL@GSE76586.RNASeq.SRP068151_GRCh38	Activin A__GSE76586	False	1655
+Activin A&Duration:6h@Condition:H9 hESC&Dose:50 ng/mL@GSE76586.RNASeq.SRP068151_GRCh38	Activin A__GSE76586	False	1656
+IGF1&Dose:50ng/ml_Duration:24h@Condition:Normal Fibroblasts@GSE18952.MicroArray.GPL9551	IGF1__GSE18952	True	1657
+IGF1&Dose:50ng/ml_Duration:24h@Condition:Tumor Fibroblasts@GSE18952.MicroArray.GPL9551	IGF1__GSE18952	True	1658
+WNT3A&Duration:12h@Condition:H1 hESC@GSE103175.RNASeq.SRP116319_GRCh38	WNT3A__GSE103175	True	1659
+WNT3A&Duration:24h@Condition:H1 hESC@GSE103175.RNASeq.SRP116319_GRCh38	WNT3A__GSE103175	True	1660
+WNT3A&Duration:48h@Condition:H1 hESC@GSE103175.RNASeq.SRP116319_GRCh38	WNT3A__GSE103175	True	1661
+EGF&Duration:15min@Condition:MCF10a&Dose:10ng/ml@GSE69822.RNASeq.SRP059431_GRCh38	EGF__GSE69822	True	1672
+EGF&Duration:180min@Condition:MCF10a&Dose:10ng/ml@GSE69822.RNASeq.SRP059431_GRCh38	EGF__GSE69822	True	1673
+EGF&Duration:300min@Condition:MCF10a&Dose:10ng/ml@GSE69822.RNASeq.SRP059431_GRCh38	EGF__GSE69822	True	1674
+EGF&Duration:40min@Condition:MCF10a&Dose:10ng/ml@GSE69822.RNASeq.SRP059431_GRCh38	EGF__GSE69822	True	1675
+EGF&Duration:90min@Condition:MCF10a&Dose:10ng/ml@GSE69822.RNASeq.SRP059431_GRCh38	EGF__GSE69822	True	1676
+FGF2@Condition:Neural progenitor cells@GSE63015.RNASeq.SRP049553_GRCh38	FGF2__GSE63015	True	1682
+FGF2@Condition:H9 hESCs&Duration:24h@GSE11302.MicroArray.GPL6104	FGF2__GSE11302	True	1684
+EGF@Condition:Human Lung Fibroblasts&Duration:0.5h@GSE60880.MicroArray.HG-U133A_2	EGF__GSE60880	True	1690
+EGF@Condition:Human Lung Fibroblasts&Duration:1.0h@GSE60880.MicroArray.HG-U133A_2	EGF__GSE60880	True	1691
+EGF@Condition:Human Lung Fibroblasts&Duration:2.0h@GSE60880.MicroArray.HG-U133A_2	EGF__GSE60880	True	1692
+EGF@Condition:Human Lung Fibroblasts&Duration:8.0h@GSE60880.MicroArray.HG-U133A_2	EGF__GSE60880	True	1693
+EGF@Condition:Glioblastoma.X01&Duration:5d@GSE77751.RNASeq.SRP069837_GRCh38	EGF__GSE77751	True	1694
+EGF@Condition:Glioblastoma.X04&Duration:5d@GSE77751.RNASeq.SRP069837_GRCh38	EGF__GSE77751	True	1695
+EGF@Condition:Glioblastoma.X08&Duration:5d@GSE77751.RNASeq.SRP069837_GRCh38	EGF__GSE77751	True	1696
+WNT3A@Condition:Hela@E-MTAB-2872.MicroArray.HuGene-2_0-st	WNT3A__E-MTAB-2872	True	1697
+VEGFA&Duration:1h@Condition:HUVEC@GSE112172.MicroArray.GPL16699	VEGFA__GSE112172	True	1698
+IGF1@Condition:MCF7&Duration:24h@GSE26834.MicroArray.HG-U133A_2	IGF1__GSE26834	True	1716
+IGF1@Condition:MCF7&Duration:3h@GSE26834.MicroArray.HG-U133A_2	IGF1__GSE26834	True	1717
+WNT3A@Condition:fibroblast&Duration:24h@E-MTAB-837.MicroArray.ChipsterNormalized_Replicate1+2_24h	WNT3A__E-MTAB-837	True	1718
+IGF1@Condition:MCF-7&Duration:24h@GSE7561.MicroArray.HG-U133A_2	IGF1__GSE7561	True	1719
+IGF1@Condition:MCF-7&Duration:3h@GSE7561.MicroArray.HG-U133A_2	IGF1__GSE7561	True	1720
+BMP4&Dose:100 ng/ml_Duration:3h@Condition:breast cancer@GSE84577.RNASeq.SRP078931_GRCh38	BMP4__GSE84577	True	1721
+Activin A&Dose:100 ng/mL@Condition:induced mesenchymal stromal cell@GSE62783.MicroArray.HG-U133_Plus_2	Activin A__GSE62783	False	1722
+BMP4@Condition:Immature bone marrow mesenchymal stem cells@GSE66723.MicroArray.GPL11532	BMP4__GSE66723	True	1724
+Activin A&Dose:50ng/ml_Duration:48h@Condition:H1 hESC@GSE41009.RNASeq.SRP015819_GRCh38	Activin A__GSE41009	False	1725
+BMP4@Condition:induced pluripotent stem cell (IPSCs)&Duration:15d@GSE103945.RNASeq.SRP117905_GRCh38	BMP4__GSE103945	True	1726
+BMP4@Condition:induced pluripotent stem cell (IPSCs)&Duration:5d@GSE103945.RNASeq.SRP117905_GRCh38	BMP4__GSE103945	True	1727
+BMP2&Duration:1d@Condition:human BM MSC@GSE10315.MicroArray.HG-U133_Plus_2	BMP2__GSE10315	True	1729
+BMP2&Duration:21d@Condition:human BM MSC@GSE10315.MicroArray.HG-U133_Plus_2	BMP2__GSE10315	True	1730
+BMP2&Duration:3d@Condition:human BM MSC@GSE10315.MicroArray.HG-U133_Plus_2	BMP2__GSE10315	True	1731
+BMP2&Duration:7d@Condition:human BM MSC@GSE10315.MicroArray.HG-U133_Plus_2	BMP2__GSE10315	True	1732
+IGF1&Dose:50ng/ml@Condition:MCF-7 breast cancer cells&Duration:24h@GSE18953.MicroArray.GPL9550	IGF1__GSE18953	True	1735
+EGF&Duration:24h@Condition:HeLa&Dose:150 ng/ml@GSE17403.MicroArray.GPL6102	EGF__GSE17403	True	1738
+EGF&Duration:6h@Condition:HeLa&Dose:150 ng/ml@GSE17403.MicroArray.GPL6102	EGF__GSE17403	True	1739
+EGF@Condition:Basal breast cancer cells@GSE121663.RNASeq.SRP166454_GRCh38	EGF__GSE121663	True	1740
+HGF@Condition:lymphatic endothelial cells@E-MEXP-256.MicroArray.HG-U133_Plus_2	HGF__E-MEXP-256	True	1748
+Activin A@Condition:PBMC@GSE78276.RNASeq.SRP070776_GRCh38	Activin A__GSE78276	False	1750
+Activin A&Dose:100 ng/ml_Duration:1d@Condition:embryonic stem cells@GSE29421.MicroArray.HuEx-1_0-st-v2	Activin A__GSE29421	False	1757
+Activin A&Dose:100 ng/ml_Duration:3d@Condition:embryonic stem cells@GSE29421.MicroArray.HuEx-1_0-st-v2	Activin A__GSE29421	False	1758
+Activin A&Dose:100 ng/ml_Duration:5d@Condition:embryonic stem cells@GSE29421.MicroArray.HuEx-1_0-st-v2	Activin A__GSE29421	False	1759
+VEGFA&Duration:1h@Condition:HUVEC@GSE71967.MicroArray.PrimeView	VEGFA__GSE71967	True	1760
+VEGFA&Duration:2h@Condition:HUVEC@GSE71967.MicroArray.PrimeView	VEGFA__GSE71967	True	1761
+VEGFA&Duration:4h@Condition:HUVEC@GSE71967.MicroArray.PrimeView	VEGFA__GSE71967	True	1762
+VEGFA&Duration:8h@Condition:HUVEC@GSE71967.MicroArray.PrimeView	VEGFA__GSE71967	True	1763
+FGF2&Dose:24ng/ml@Condition:H1 hESC@GSE51159.MicroArray.GPL6883	FGF2__GSE51159	True	1765
+BMP2@Condition:Primary human osteoblast like cells&Duration:24h@GSE10311.MicroArray.HG-U133_Plus_2	BMP2__GSE10311	True	1767
+BMP2@Condition:Primary human osteoblast like cells&Duration:2h@GSE10311.MicroArray.HG-U133_Plus_2	BMP2__GSE10311	True	1768
+VEGFA&Dose:50ng/ml_Duration:30min@Condition:endothelial cell@GSE93590.RNASeq.SRP096716_GRCh38	VEGFA__GSE93590	True	1769
+HGF&Dose:25 ng/ml@Condition:expanded islets@GSE15543.MicroArray.HG-U133_Plus_2	HGF__GSE15543	True	1770
+WNT3A@Condition:HCC38&Duration:12h@GSE65238.MicroArray.HuGene-1_1-st-v1	WNT3A__GSE65238	True	1771
+WNT3A@Condition:HCC38&Duration:24h@GSE65238.MicroArray.HuGene-1_1-st-v1	WNT3A__GSE65238	True	1772
+WNT3A@Condition:HCC38&Duration:6h@GSE65238.MicroArray.HuGene-1_1-st-v1	WNT3A__GSE65238	True	1773
+WNT3A@Condition:MDA-MB-468&Duration:12h@GSE65238.MicroArray.HuGene-1_1-st-v1	WNT3A__GSE65238	True	1774
+WNT3A@Condition:MDA-MB-468&Duration:24h@GSE65238.MicroArray.HuGene-1_1-st-v1	WNT3A__GSE65238	True	1775
+WNT3A@Condition:MDA-MB-468&Duration:6h@GSE65238.MicroArray.HuGene-1_1-st-v1	WNT3A__GSE65238	True	1776
+EGF@Condition:primary keratinocyte@GSE32217.MicroArray.HuGene-1_0-st-v1	EGF__GSE32217	True	1777
+FGF2&Duration:1h@Condition:AG01518 forskin human fibroblasts@GSE14256.MicroArray.HG-U133A_2	FGF2__GSE14256	True	1778
+FGF2&Duration:24h@Condition:AG01518 forskin human fibroblasts@GSE14256.MicroArray.HG-U133A_2	FGF2__GSE14256	True	1779
+Activin A&Duration:3d@Condition:H9@GSE25557.MicroArray.HuGene-1_0-st-v1	Activin A__GSE25557	False	1783
+Activin A&Duration:3d@Condition:iPSC 3.12@GSE25557.MicroArray.HuGene-1_0-st-v1	Activin A__GSE25557	False	1784
+Activin A&Duration:3d@Condition:iPSC 3.5@GSE25557.MicroArray.HuGene-1_0-st-v1	Activin A__GSE25557	False	1785
+Activin A&Duration:3d@Condition:iPSC 3.6@GSE25557.MicroArray.HuGene-1_0-st-v1	Activin A__GSE25557	False	1786
+VEGFA@Condition:HUVEC@GSE71216.RNASeq.SRP061426_GRCh38	VEGFA__GSE71216	True	1787
+EGF&Dose:10ng/ml@Condition:MCF10A&Duration:24h@GSE26264.MicroArray.GPL6947	EGF__GSE26264	True	1791
+FGF2@Condition:hMSCS@GSE14828.MicroArray.HG-U133A_2	FGF2__GSE14828	True	1792
+FGF2@Condition:Fetal RPE-Donor D&Duration:32d@GSE62224.MicroArray.GPL4133	FGF2__GSE62224	True	1795
+FGF2@Condition:Fetal RPE-Donor D&Duration:3d@GSE62224.MicroArray.GPL4133	FGF2__GSE62224	True	1796
+IGF1@Condition:WM35@GSE59343.MicroArray.GPL10558	IGF1__GSE59343	True	1798
+WNT3A&Dose:150ng/ml@Condition:CHRF 288-11 cells&Duration:8h@GSE42071.MicroArray.GPL6884	WNT3A__GSE42071	True	1800
+FGF2@Condition:LNCaP@GSE62192.MicroArray.GPL4133	FGF2__GSE62192	True	1803
+BMP4&Dose:10 ng/ml_Duration:5d@Condition:hESCs@GSE30125.MicroArray.GPL6883	BMP4__GSE30125	True	1808
+FGF2&Dose:20 ng/ml_Duration:@Condition:hESCs@GSE30125.MicroArray.GPL6883	FGF2__GSE30125	True	1809
+WNT3A@Condition:HepaRG@GSE68633.MicroArray.GPL17077	WNT3A__GSE68633	False	1810
+IGF1&Dose:50ng/ml@Condition:CCL 171 fibroblasts&Duration:24h@GSE18954.MicroArray.GPL9550	IGF1__GSE18954	True	1813
+VEGFA&Dose:100ng/ml@Condition:HT29&Duration:24h@GSE68412.MicroArray.PrimeView	VEGFA__GSE68412	True	1814
+VEGFA&Dose:100ng/ml@Condition:HT29&Duration:48h@GSE68412.MicroArray.PrimeView	VEGFA__GSE68412	True	1815
+VEGFA&Dose:100ng/ml@Condition:HT29&Duration:72h@GSE68412.MicroArray.PrimeView	VEGFA__GSE68412	True	1816
+HGF@Condition:H1975&Duration:24h@GSE98979.MicroArray.HuGene-2_0-st	HGF__GSE98979	True	1818
+HGF@Condition:H1975&Duration:48h@GSE98979.MicroArray.HuGene-2_0-st	HGF__GSE98979	True	1819
+FGF2@Condition:hESC@GSE25479.MicroArray.GPL11226	FGF2__GSE25479	True	1820
+EGF@Condition:Mesenchymal stromal cells@GSE121697.RNASeq.SRP166560_GRCh38	EGF__GSE121697	True	1821
+EGF&Dose:20ng/ml@Condition:MCF10A@E-MTAB-5370.RNASeq.ERP020890_GRCh38	EGF__E-MTAB-5370	True	1823
+BMP4&Duration:10d@Condition:hESCs@GSE30915.MicroArray.HuGene-1_0-st-v1	BMP4__GSE30915	True	1829
+BMP4&Duration:12d@Condition:hESCs@GSE30915.MicroArray.HuGene-1_0-st-v1	BMP4__GSE30915	True	1830
+BMP4&Duration:2d@Condition:hESCs@GSE30915.MicroArray.HuGene-1_0-st-v1	BMP4__GSE30915	True	1831
+BMP4&Duration:4d@Condition:hESCs@GSE30915.MicroArray.HuGene-1_0-st-v1	BMP4__GSE30915	True	1832
+BMP4&Duration:6d@Condition:hESCs@GSE30915.MicroArray.HuGene-1_0-st-v1	BMP4__GSE30915	True	1833
+BMP4&Duration:8d@Condition:hESCs@GSE30915.MicroArray.HuGene-1_0-st-v1	BMP4__GSE30915	True	1834
+BMP2@Condition:dental progenitor/stem cells&Duration:7d@GSE20963.MicroArray.HuGene-1_0-st-v1	BMP2__GSE20963	True	1843
+WNT3A@Condition:SV40LT-HFL@GSE106755.MicroArray.HuGene-2_1-st	WNT3A__GSE106755	True	1845
+WNT3A@Condition:human fetal liver progenitor cells (hFLPC)@GSE106755.MicroArray.HuGene-2_1-st	WNT3A__GSE106755	True	1847
+VEGFA&Dose:50 ng/ml_Duration:12h@Condition:HUVECs@GSE100404.MicroArray.GPL10558	VEGFA__GSE100404	True	1850
+VEGFA&Dose:50 ng/ml_Duration:20min@Condition:HUVECs@GSE100404.MicroArray.GPL10558	VEGFA__GSE100404	True	1851
+VEGFA&Dose:50 ng/ml_Duration:2h@Condition:HUVECs@GSE100404.MicroArray.GPL10558	VEGFA__GSE100404	True	1852
+VEGFA&Dose:50 ng/ml_Duration:45min@Condition:HUVECs@GSE100404.MicroArray.GPL10558	VEGFA__GSE100404	True	1853
+VEGFA&Dose:50 ng/ml_Duration:6h@Condition:HUVECs@GSE100404.MicroArray.GPL10558	VEGFA__GSE100404	True	1854
+WNT3A@Condition:CCD-18Co colon fibroblasts@GSE89124.RNASeq.SRP092000_GRCh38	WNT3A__GSE89124	True	1855
+BMP4@Condition:embryonic stem cell@E-MEXP-1192.MicroArray.HG-U133_Plus_2	BMP4__E-MEXP-1192	True	1856
+FGF2&Dose:10ng/ml_Duration:24h@Condition:bone marrow derived stromal cells@GSE115240.RNASeq.SRP149572_GRCh38	FGF2__GSE115240	True	1857
+HGF&Dose:50 ng/ml@Condition:HNSCC cell line Detroit 562&Duration:48h@GSE135552.RNASeq.SRP217801_GRCh38	HGF__GSE135552	True	1859
+HGF&Dose:50 ng/ml@Condition:HNSCC cell line FaDu&Duration:48h@GSE135552.RNASeq.SRP217801_GRCh38	HGF__GSE135552	True	1860
+HGF&Dose:50 ng/ml@Condition:HNSCC cell line SCC-9&Duration:48h@GSE135552.RNASeq.SRP217801_GRCh38	HGF__GSE135552	True	1861
+EGF&Duration:60min@Condition:HCT116@GSE94374.RNASeq.SRP098688_GRCh38	EGF__GSE94374	True	1869
+WNT3A@Condition:HeLa-MZ&Duration:2h@E-MTAB-6623.RNASeq.ERP107744_GRCh38	WNT3A__E-MTAB-6623	True	1870
+WNT3A@Condition:HeLa-MZ&Duration:6h@E-MTAB-6623.RNASeq.ERP107744_GRCh38	WNT3A__E-MTAB-6623	True	1871
+EGF@Condition:MCF10A&Duration:20min@GSE53405.MicroArray.HuEx-1_0-st-v1	EGF__GSE53405	False	1872
+EGF@Condition:MCF10A&Duration:40min@GSE53405.MicroArray.HuEx-1_0-st-v1	EGF__GSE53405	False	1873
+EGF@Condition:MCF10A&Duration:60min@GSE53405.MicroArray.HuEx-1_0-st-v1	EGF__GSE53405	False	1874
+EGF@Condition:Human proximal tubular epithelial cells@GSE113039.RNASeq.SRP139759_GRCh38	EGF__GSE113039	True	1875
+VEGFA&Duration:7h@Condition:HUVEC@GSE58663.RNASeq.SRP043426_GRCh38	VEGFA__GSE58663	True	1876
+EGF&Dose:100.0ng/ml@Condition:epithelial cell@E-MTAB-2091.MicroArray.HG-U133_Plus_2	EGF__E-MTAB-2091	True	1879
+VEGFA@Condition:adipose-derived stromal cell@E-MTAB-3066.MicroArray.HT_HG-U133_Plus_PM	VEGFA__E-MTAB-3066	True	1887
+BMP4&Duration:16h@Condition:hESC.H9@GSE104969.RNASeq.SRP119933_GRCh38	BMP4__GSE104969	True	1888
+BMP4&Duration:24h@Condition:hESC.H9@GSE104969.RNASeq.SRP119933_GRCh38	BMP4__GSE104969	True	1889
+BMP4&Duration:48h@Condition:hESC.H9@GSE104969.RNASeq.SRP119933_GRCh38	BMP4__GSE104969	True	1890
+BMP4&Duration:72h@Condition:hESC.H9@GSE104969.RNASeq.SRP119933_GRCh38	BMP4__GSE104969	True	1891
+BMP4&Duration:8h@Condition:hESC.H9@GSE104969.RNASeq.SRP119933_GRCh38	BMP4__GSE104969	True	1892
+WNT3A&Duration:24h@Condition:A549@GSE67571.MicroArray.GPL10558	WNT3A__GSE67571	True	1893
+FGF2@Condition:Dermal fibroblasts&Duration:72h@GSE122368.RNASeq.SRP168353_GRCh38	FGF2__GSE122368	True	1894
+IGF1&Dose:100ng/ml@Condition:choriocarcinoma cell line&Duration:48h@GSE119651.MicroArray.GPL21185	IGF1__GSE119651	True	1905
+Activin A&Dose:100 ng/ml_Duration:5d@Condition:hES-H9@GSE39210.MicroArray.HuGene-1_0-st-v1	Activin A__GSE39210	False	1907
+BMP4&Dose:50 ng/ml_Duration:5d@Condition:hES-H9@GSE39210.MicroArray.HuGene-1_0-st-v1	BMP4__GSE39210	True	1908
+Activin A&Dose:100 ng/ml_Duration:5d@Condition:hiPS-HUVhiPS4F1@GSE39210.MicroArray.HuGene-1_0-st-v1	Activin A__GSE39210	False	1909
+BMP4&Dose:50 ng/ml_Duration:5d@Condition:hiPS-HUVhiPS4F1@GSE39210.MicroArray.HuGene-1_0-st-v1	BMP4__GSE39210	True	1910
+Activin A&Dose:100 ng/ml_Duration:5d@Condition:hiPS-HUVhiPS4F3@GSE39210.MicroArray.HuGene-1_0-st-v1	Activin A__GSE39210	False	1911
+BMP4&Dose:50 ng/ml_Duration:5d@Condition:hiPS-HUVhiPS4F3@GSE39210.MicroArray.HuGene-1_0-st-v1	BMP4__GSE39210	True	1912
+EGF&Duration:40 min@Condition:Hela cells, CCL-2@GSE20277.MicroArray.GPL6480	EGF__GSE20277	True	1913
+HGF@Condition:prostate adenocarcinoma cell line PC3M&Duration:16h@GSE71404.MicroArray.GPL570	HGF__GSE71404	True	1914
+HGF@Condition:prostate adenocarcinoma cell line PC3M&Duration:32h@GSE71404.MicroArray.GPL570	HGF__GSE71404	True	1915
+HGF@Condition:prostate adenocarcinoma cell line PC3M&Duration:8h@GSE71404.MicroArray.GPL570	HGF__GSE71404	True	1916
+HGF&Duration:1h@Condition:MDA-MB-435@GSE26735.MicroArray.GPL2725	HGF__GSE26735	True	1918
+HGF&Duration:24hs@Condition:MDA-MB-435@GSE26735.MicroArray.GPL2725	HGF__GSE26735	True	1919
+HGF&Duration:6hs@Condition:MDA-MB-435@GSE26735.MicroArray.GPL2725	HGF__GSE26735	True	1920
+BMP2@Condition:adipocyte&Duration:12h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1923
+BMP2@Condition:adipocyte&Duration:192h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1924
+BMP2@Condition:adipocyte&Duration:24h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1925
+BMP2@Condition:adipocyte&Duration:384h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1926
+BMP2@Condition:adipocyte&Duration:3h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1927
+BMP2@Condition:adipocyte&Duration:48h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1928
+BMP2@Condition:adipocyte&Duration:6h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1929
+BMP2@Condition:adipocyte&Duration:72h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1930
+BMP2@Condition:osteocyte&Duration:120h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1931
+BMP2@Condition:osteocyte&Duration:12h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1932
+BMP2@Condition:osteocyte&Duration:192h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1933
+BMP2@Condition:osteocyte&Duration:1h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1934
+BMP2@Condition:osteocyte&Duration:24h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1935
+BMP2@Condition:osteocyte&Duration:288h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1936
+BMP2@Condition:osteocyte&Duration:3h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1937
+BMP2@Condition:osteocyte&Duration:48h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1938
+BMP2@Condition:osteocyte&Duration:6h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1939
+BMP2@Condition:osteocyte&Duration:72h@E-MTAB-3731.MicroArray.HG-U133A	BMP2__E-MTAB-3731	True	1940
+HGF&Dose:200ng/ml@Condition:Human umbilical vein endothelial cells@GSE121297.MicroArray.HG-U219	HGF__GSE121297	True	1942
+VEGFA@Condition:HUVEC@GSE19098.MicroArray.HG-U133_Plus_2	VEGFA__GSE19098	True	1943
+BMP4@Condition:HPASMC@GSE131998.RNASeq.SRP199934_GRCh38	BMP4__GSE131998	True	1944
+HGF&Duration:1h@Condition:MDA-MB-435@GSE26732.MicroArray.HG-U133A	HGF__GSE26732	True	1945
+HGF&Duration:24hs@Condition:MDA-MB-435@GSE26732.MicroArray.HG-U133A	HGF__GSE26732	True	1946
+HGF&Duration:6hs@Condition:MDA-MB-435@GSE26732.MicroArray.HG-U133A	HGF__GSE26732	True	1947
+EGF&Duration:12h@Condition:MCF7@GSE26081.MicroArray.HG-U133_Plus_2	EGF__GSE26081	True	1948
+EGF&Duration:3h@Condition:MCF7@GSE26081.MicroArray.HG-U133_Plus_2	EGF__GSE26081	True	1949
+BMP2&Duration:1d@Condition:hMSC@GSE84500.MicroArray.HG-U133_Plus_2	BMP2__GSE84500	True	1951
+BMP2&Duration:2d@Condition:hMSC@GSE84500.MicroArray.HG-U133_Plus_2	BMP2__GSE84500	True	1952
+BMP2&Duration:3d@Condition:hMSC@GSE84500.MicroArray.HG-U133_Plus_2	BMP2__GSE84500	True	1953
+BMP2&Duration:7d@Condition:hMSC@GSE84500.MicroArray.HG-U133_Plus_2	BMP2__GSE84500	True	1954
+VEGFA@Condition:HUVEC@GSE129275.MicroArray.GPL10558	VEGFA__GSE129275	True	1959
+FGF2&Dose:100ng/L@Condition:pancreatic beta cell.EndoC-BH1&Duration:144h@GSE103383.RNASeq.SRP131337_GRCh38	FGF2__GSE103383	True	1962
+FGF2&Dose:100ng/L@Condition:pancreatic beta cell.EndoC-BH1&Duration:24h@GSE103383.RNASeq.SRP131337_GRCh38	FGF2__GSE103383	True	1963
+FGF2&Dose:100ng/L@Condition:pancreatic beta cell.EndoC-BH1&Duration:4h@GSE103383.RNASeq.SRP131337_GRCh38	FGF2__GSE103383	True	1964
+FGF2&Dose:100ng/L@Condition:pancreatic beta cell.EndoC-BH1&Duration:72h@GSE103383.RNASeq.SRP131337_GRCh38	FGF2__GSE103383	True	1965
+WNT3A@Condition:HeLa&Duration:3h@GSE50248.MicroArray.GPL10558	WNT3A__GSE50248	True	1971
+BMP4&Duration:6d@Condition:H9 human ES cells@GSE31965.MicroArray.GPL4133	BMP4__GSE31965	True	1976
+EGF&Duration:120min@Condition:MCF10A@GSE24391.MicroArray.HuEx-1_0-st-v1	EGF__GSE24391	False	1977
+EGF&Duration:20min@Condition:MCF10A@GSE24391.MicroArray.HuEx-1_0-st-v1	EGF__GSE24391	False	1978
+EGF&Duration:240min@Condition:MCF10A@GSE24391.MicroArray.HuEx-1_0-st-v1	EGF__GSE24391	False	1979
+EGF&Duration:40min@Condition:MCF10A@GSE24391.MicroArray.HuEx-1_0-st-v1	EGF__GSE24391	False	1980
+EGF&Duration:480min@Condition:MCF10A@GSE24391.MicroArray.HuEx-1_0-st-v1	EGF__GSE24391	False	1981
+EGF&Duration:60min@Condition:MCF10A@GSE24391.MicroArray.HuEx-1_0-st-v1	EGF__GSE24391	False	1982
+BMP4@Condition:HES3&Duration:3d@GSE30630.MicroArray.GPL6883	BMP4__GSE30630	True	1985
+Activin A@Condition:induced chondrocyte@GSE69459.MicroArray.HuGene-1_0-st-v1	Activin A__GSE69459	False	1987
+IGF1@Condition:endometrial carcinoma@GSE109022.MicroArray.GPL17692	IGF1__GSE109022	True	1988
+IGF1@Condition:H9&Duration:45d@GSE89957.RNASeq.SRP093677_GRCh38	IGF1__GSE89957	True	1995
+IGF1@Condition:H9&Duration:90d@GSE89957.RNASeq.SRP093677_GRCh38	IGF1__GSE89957	True	1996
+VEGFA&Duration:1h@Condition:lymphatic endothelial cell@GSE11228.MicroArray.GPL2986	VEGFA__GSE11228	False	1997
+VEGFA&Duration:24h@Condition:lymphatic endothelial cell@GSE11228.MicroArray.GPL2986	VEGFA__GSE11228	False	1998
+VEGFA&Duration:4h@Condition:lymphatic endothelial cell@GSE11228.MicroArray.GPL2986	VEGFA__GSE11228	False	1999
+VEGFA&Duration:8h@Condition:lymphatic endothelial cell@GSE11228.MicroArray.GPL2986	VEGFA__GSE11228	False	2000
+EGF&Duration:60min@Condition:IMR90@GSE94408.RNASeq.SRP098730_GRCh38	EGF__GSE94408	True	2005
+EGF&Duration:60min@Condition:MCF7@GSE94408.RNASeq.SRP098730_GRCh38	EGF__GSE94408	True	2006
+WNT3A@Condition:fibroblast&Duration:8h@E-MTAB-837.MicroArray.ChipsterNormalized_Replicate1+2_8h	WNT3A__E-MTAB-837	True	2007
+BMP4@Condition:CCL-171&Duration:12h@GSE66109.MicroArray.GPL19807	BMP4__GSE66109	True	2008
+BMP4@Condition:CCL-171&Duration:24h@GSE66109.MicroArray.GPL19807	BMP4__GSE66109	True	2009
+BMP4@Condition:CCL-171&Duration:3h@GSE66109.MicroArray.GPL19807	BMP4__GSE66109	True	2010
+BMP4@Condition:CCL-171&Duration:48h@GSE66109.MicroArray.GPL19807	BMP4__GSE66109	True	2011
+Activin A&Duration:24h@Condition:Embryonic Stem Cell H1@GSE99202.RNASeq.SRP107845_GRCh38	Activin A__GSE99202	False	2014
+Activin A&Duration:30h@Condition:Embryonic Stem Cell H1@GSE99202.RNASeq.SRP107845_GRCh38	Activin A__GSE99202	False	2015
+Activin A&Duration:72h@Condition:Embryonic Stem Cell H1@GSE99202.RNASeq.SRP107845_GRCh38	Activin A__GSE99202	False	2016
+BMP2&Dose:100 ng/ml_Duration:24h@Condition:SK-OV-3@GSE60135.MicroArray.HG-U133_Plus_2	BMP2__GSE60135	True	2017
+WNT3A@Condition:H2030-BrM3@GSE14107.MicroArray.HG-U133A_2	WNT3A__GSE14107	True	2019
+WNT3A@Condition:Parental PC9@GSE14107.MicroArray.HG-U133A_2	WNT3A__GSE14107	True	2020
+WNT3A@Condition:Pc9-BrM3@GSE14107.MicroArray.HG-U133A_2	WNT3A__GSE14107	True	2021
+WNT3A@Condition:parental H2030@GSE14107.MicroArray.HG-U133A_2	WNT3A__GSE14107	True	2022
+Activin A@Condition:hESC line H1@GSE21715.MicroArray.GPL10399	Activin A__GSE21715	False	2023
+EGF@Condition:Hec50co&Duration:12h@GSE20854.MicroArray.HG-U133_Plus_2	EGF__GSE20854	True	2024
+EGF@Condition:Hec50co&Duration:24h@GSE20854.MicroArray.HG-U133_Plus_2	EGF__GSE20854	True	2025
+EGF@Condition:Ishikawa H&Duration:12h@GSE20854.MicroArray.HG-U133_Plus_2	EGF__GSE20854	True	2026
+EGF@Condition:Ishikawa H&Duration:24h@GSE20854.MicroArray.HG-U133_Plus_2	EGF__GSE20854	True	2027
+HGF@Condition:Primary Renal Proximal Tubule Epithelial Cells@GSE111542.MicroArray.GPL13497	HGF__GSE111542	True	2029
+VEGFA@Condition:T CD4@GSE15390.MicroArray.GPL2507	VEGFA__GSE15390	True	2031
