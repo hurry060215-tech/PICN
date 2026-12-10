@@ -1,0 +1,41 @@
+{
+  "python": "3.10.20 | packaged by conda-forge | (main, Mar  5 2026, 16:36:49) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "scipy": "1.11.4",
+  "sklearn": "1.7.2",
+  "platform": "Windows-10-10.0.22631-SP0",
+  "header_encoding": "utf-8",
+  "input_sha256": {
+    "picn_four_figure_run_20261209/level1/original_inputs/diff.merge.info": "60314c4c3059750915cb790d80203e1dcb0170cdb84786c551358dc1233413a0",
+    "picn_scop_manuscript_redesign_20261209/reference/diff.merge.gz": "a3e13649a99036a7352c1f3d908bd202096ddc3f4c2ed3fc5998c4cfede2d222",
+    "picn_nature_redesign_20261209/data/nichenet_v2_lt.tsv.gz": "970379fb576a2666970427cc8cb9346064ce274bff2e75c4af5268b5a98f71f1"
+  },
+  "context_sha256": "5a19b979f844e6286bcb095f2b9248f423ef0406871557fa44bc0645ff4231e5",
+  "outputs": {
+    "axes/genes.tsv": "9115333dbb7deb1f614a6553b87db8c6f44378307cc0e20d49390a2a50a91e51",
+    "axes/ligands.tsv": "6c1a14c0f9c97a8e75774eb6858383a9abeef68719dcf6db5c0cc6551c3a442d",
+    "axes/source_contrasts.tsv": "6ae03d65dd735461f6450b1493a433f4add5481c4897da60a18a765c8f11d1ed",
+    "axes/units.tsv": "5a78674c41b058bead4967d29e40062315c2fea2c126533776acc63e7ab2600b",
+    "benchmarks/ismb_final_paired_stats.tsv": "5028d7894ba7f7e7d2bcd1e2eca424ef622b69d8db463ac3773110136ecf30c5",
+    "benchmarks/loso_cluster_and_observed_audit.tsv": "eef995a5dc2514ff64626b95bfe8ac9f263d43f416a2ab4b27a82bd50bb979ca",
+    "benchmarks/loso_context_by_nsame.tsv": "6187116cda4570b7a29c8715e640794705a155b14033c337f002d2364f09f2cd",
+    "benchmarks/loso_context_cluster_ci.tsv": "9fe666c02af1424b46986f1a088a12ad9326517a13f585cb8c8266b24a9198f2",
+    "benchmarks/loso_context_summary.tsv": "ca98a281e73336c563432b5a117627f010d4e978991933637dccabbe28826aaf",
+    "benchmarks/loso_context_units.tsv": "c08bf3462eff5e218029e845b237df88d7ba6946c057e9a3ec15cea24bc34376",
+    "benchmarks/loso_observed_fixed4038_units.tsv": "439270f0f2307cf356588936230ed0c6e97379ddf74ee20efc0e156cc5cb3f7d",
+    "benchmarks/loso_solvers_by_ligand.tsv": "88a2c899b88953bb861fc693e6f2ada7625e29df3694e299a51c441ab1461394",
+    "benchmarks/loso_solvers_summary.tsv": "0bc468a0cff5449a4a2a7acba3762e30f5e0493119b5969c38ae1023d5cc9c33",
+    "benchmarks/loso_solvers_units.tsv": "01327b2094c4e2ad1c4063ac8b6577d418b55b4af400cc109b4f116a6f718e82",
+    "benchmarks/loso_taskA_by_ligand.tsv": "3082b3f46b38a47b9e0bcb03c452842b237cb74c9c9e86d0bbefdb873ebbf9b5",
+    "benchmarks/loso_taskA_units.tsv": "a53264beba1203558348c24fa8d0d501657d073162eef0b749739bf93d5bae4f",
+    "benchmarks/scalability_benchmark.tsv": "2f724cca154b810098026ecb5288022c1882a11ebe687d30a241fda034f929a9",
+    "figures/Figure2.pdf": "431cd1db2d980c73d2196ccba279bb443829c5bf92f846c9cb034d2faabf673a",
+    "figures/Figure2.png": "f033a83f3960f87ff24725371f7064295d4b407c416b276bb1ea92070c6703fc",
+    "figures/Figure2.svg": "04cda2c3f4c9da7e9242de7712bc002de0105a9b3e1128ebe57551f3bf90d7aa",
+    "figures/FigureS1.pdf": "e035d2889a7e083e54af45779c860a21a4633149061ed10a10c4eb7e8a8b9aab",
+    "figures/FigureS1.png": "fcedfb1ef0fe1637f9801f961d73a6cfcdd8ba685a2886a97736d06bd9f934c6",
+    "figures/FigureS1.svg": "55e8e1cf0b07213b45e75ad454a7583f99e3fd1f84f603cdc842de5081e71519",
+    "Table1.tsv": "2dbdeb6039a5c9f624fdac30b63e212a62b2514665c39db316684226d8aa9625"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "tables": 12,
+  "columns": 152,
+  "max_abs_error": 6.217248937900877e-15,
+  "contrasts_pre_qc": 1527,
+  "contrasts_final": 1380,
+  "units": 736,
+  "studies": 599,
+  "ligands": 23,
+  "genes": 8077,
+  "eval_genes": 4038,
+  "header_ids": 2056,
+  "changed_by_cp936": 23,
+  "eligible_keys_lost": 11
+}

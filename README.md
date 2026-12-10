@@ -4,7 +4,7 @@ Perturbation-informed prediction and multi-ligand deconvolution of receiver-cell
 
 ## Install and run
 
-**Verification status.** The installable response solver and its tests passed. The current LOSO analysis source and checked public inputs produced a different cohort size from the frozen manuscript. See [replay status and affected outputs](analysis/REPRODUCIBILITY.md) before using the benchmark for a numerical comparison.
+**Submission benchmark reproduced.** A clean checkout and isolated Python environment recovered 736 ligand–study units from 599 studies, 23 ligands and 4,038 held-out genes. Twelve numerical tables matched the frozen production outputs, including per-unit values and rankings. [Reproduce Figure 2 and Table 1](analysis/REPRODUCIBILITY.md).
 
 Use Python 3.10 or later. From a fresh checkout:
 

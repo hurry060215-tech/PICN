@@ -4,7 +4,7 @@ Start in the repository root. The response-learning interface and synthetic exam
 
 ## Study-excluded benchmark (main Figure 2; supplementary S1/S3)
 
-**Current status:** run `python analysis/check_cohort.py` after input preparation. It reports a documented discrepancy in the frozen cohort denominator. The downstream commands below describe the intended production path; the fixed-mask audit currently stops. See [verification details](REPRODUCIBILITY.md).
+**Verified production path:** after input preparation, run `python analysis/submission_replay.py` with a new `PICN_RESULTS` directory. It builds and checks the ordered keys, reruns the benchmark and fixed-mask audit, and renders Figure 2, supplementary Figure S1 and Table 1. The separate scripts below can be used for individual stages. A preliminary cohort-only check must use a different output directory. [Verification and input roles](REPRODUCIBILITY.md).
 
 1. Install the Python analysis dependencies with `python -m pip install ".[analysis]"`; install R for converting the official NicheNet prior.
 2. Run `python analysis/prepare_loso_inputs.py`. It fetches CytoSig's original study annotations and differential-expression archive and the NicheNet v2 human ligand–target matrix from Mendeley Data and Zenodo. [Public input URLs and SHA256](public_inputs.tsv). Reserve several GB of RAM and disk space. Existing archives are hash checked.
