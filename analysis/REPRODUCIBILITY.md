@@ -26,3 +26,7 @@ The compressed matrix header contains 2,056 contrast names, including non-ASCII 
 - [Ligand order](locks/ligands.tsv) and [gene roles](locks/genes.tsv): 23 candidates and 8,077 genes, with 4,039 inference and 4,038 evaluation genes. The gene list was reconstructed from the verified inputs and production rules. Its identity is supported by replay of the per-unit fixed-gene metrics; the original run did not separately archive a gene manifest.
 - [Comparison with archived tables](verification/frozen_comparison.tsv): 12 files, 152 columns, identical labels/order and missingness; maximum absolute numerical difference 6.22e-15. The comparison used 1e-9 absolute and relative tolerance. It covered fixed, shuffled and wrong references, conditional solvers and ranks, context, paired estimates and the fixed-mask sensitivity. Wall-clock measurements were regenerated and excluded from the numerical identity claim.
 - Checksums of the verification run and expected scientific inputs: [run manifest](verification/run_manifest.json). PDF metadata, timings and environment fields can differ on another machine. The broader historical sensitivity and unrelated cohort-specific experiments were not repeated in this targeted reconstruction.
+
+## Cohort figures
+
+A separately versioned [cohort workflow](cohort_figures/README.md) supplies the data, generation steps and exact dependencies for Figures 1, 3 and 4. It does not change the Fig. 2/Table 1 benchmark.

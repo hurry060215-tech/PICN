@@ -1,0 +1,11 @@
+# Python 3.10.20, frozen numerical replay environment
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.11.4
+scikit-learn==1.7.2
+threadpoolctl==3.6.0
+joblib==1.6.0
+python-dateutil==3.0.0
+pytz==2026.6
+tzdata==2026.6
+six==1.17.0

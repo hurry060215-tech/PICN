@@ -1,0 +1,9 @@
+component	version_or_sha256	source	local_path
+CytoSig	ce53cc7f496f996dc0f759652e21afcd0f20bb8e	https://github.com/data2intelligence/CytoSig/tree/ce53cc7f496f996dc0f759652e21afcd0f20bb8e	vendor/CytoSig-master
+CytoSig.default43	60a3152afe429a7dbb41fa0597ab9730141ce858af16a35f7063e64bfc239bde	https://raw.githubusercontent.com/data2intelligence/CytoSig/ce53cc7f496f996dc0f759652e21afcd0f20bb8e/CytoSig/signature.centroid	vendor/CytoSig-master/CytoSig/signature.centroid
+data_significance	532e2930b1199d0786677f16f677bc0da309eb1b	https://github.com/data2intelligence/data_significance/tree/532e2930b1199d0786677f16f677bc0da309eb1b	vendor/data_significance-main
+Lignature	7798d3b1a46c9c067e6bb0b0ba9403a9cb55a3e7	https://github.com/yingxinac/Lignature/tree/7798d3b1a46c9c067e6bb0b0ba9403a9cb55a3e7	vendor/Lignature-main
+LignatureData.siglist	1b38d6b4a7032fc30fc60cf4ae49a5792be3d484a3a03e6f34cabc0c5c775f50	https://media.githubusercontent.com/media/yingxinac/LignatureData/main/siglist.RData	vendor/data_siglist.RData
+LignatureData.sigmeta	74d3b42455feca73dfaca28aad4ea6917f9a2bcc738992da191fce97dd893276	https://media.githubusercontent.com/media/yingxinac/LignatureData/main/sigmeta.RData	vendor/data_sigmeta.RData
+CytoSig.condition_level_logFC	a3e13649a99036a7352c1f3d908bd202096ddc3f4c2ed3fc5998c4cfede2d222	https://data.mendeley.com/datasets/4fyw6y3mg4/1	diff.merge.gz
+

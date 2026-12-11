@@ -1,11 +1,8 @@
-# Figure 3 (4-Row Full-Page Nature Methods Edition: 184 x 226 mm, 11 panels a-k)
-# DISTINCT Bright `thisplot` `Pastel`/`Set2` Palette: Luminous Rose-Pink (#F07A9B hero PICN), Periwinkle (#8AAAE8), Turquoise (#66C5CC), Sunny Gold (#F6CF71)!
-# ZERO borders on bars/violins/heatmaps/legends! Diverse chart types across 4 compact balanced rows:
-# Row 1: a (Cross-cohort transfer lollipop) + b (Combined-arm trade-off scatter) + c (Per-donor waterfall 66/66)
-# Row 2: d (Borderless 4x8 square scorecard) + e (Borderless per-arm MSE) + f (Borderless violin+jitter Asthma CV)
-# Row 3: g (Paired 66-test Slopegraph Indep -> PICN) + h (Open-pool MSE ECDF across 66 tests) + i (IL-17A True-Ligand Rank Violin across tools!)
-# Row 4: j (Transposed horizontal 3x6 borderless native heatmap) + k (Strictly equal-width borderless rank-percentile bars)
-source(file.path(dirname(normalizePath(sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value=TRUE)[1]))), "style_polished.R"))
+# Figure 3 (ISMB/ECCB 2027 Final Full-Width Edition: 184 x 164 mm, 9 strictly grid-aligned panels a-i)
+# Exact full-precision -20.3% & -47.2% on 3b, enlarged crisp Top-1% cells on 3h (median ranks in caption/Supplement),
+# strict vertical grid alignment across Rows 1-3 (Col1=1.0, Col2=64.0, Col3=123.0), compact 164mm height for FULL 1.00\textwidth OUP!
+source(file.path(dirname(normalizePath(sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value=TRUE)[1]))), "style_cohorts.R"))
+set.seed(42)
 
 B_DIR <- file.path(OUT_ROOT, "benchmarks")
 refs  <- reference("reference_units.tsv")
@@ -26,16 +23,16 @@ m_map <- c(
   NicheNet_v2 = "NicheNet v2"
 )
 f3_cols <- c(
-  "PICN"        = f3_hero,
+  "PICN"        = c_picn,
   "OLS"         = f3_peri,
   "NNLS+L2"     = f3_aqua,
   "LASSO"       = f3_gold,
   "Elastic Net" = f3_lav,
-  "Indep. (NN)" = g_dk,
+  "Indep. (NN)" = f3_rose,
   "Independent" = g_md,
   "NicheNet v2" = g_lt,
   "CytoSig"     = f3_peri,
-  "Lignature"   = g_pale
+  "Lignature"   = f3_gold
 )
 
 # --- Panel a: Cross-cohort reference transfer lollipop ---
@@ -61,52 +58,66 @@ agg_a$lbl_x <- ifelse(agg_a$delta >= 0,
 p_a <- ggplot(u, aes(delta, j)) +
   geom_hline(yintercept = 2.5, colour = rule_c, linewidth = 0.35, linetype = "11") +
   geom_vline(xintercept = 0, linetype = "dashed", colour = g_dk, linewidth = 0.38) +
-  geom_segment(data = agg_a, aes(x = 0, xend = delta, y = y, yend = y, colour = regime), inherit.aes = FALSE, linewidth = 0.80) +
-  geom_point(aes(colour = regime), shape = 16, size = 1.2, alpha = 0.65) +
-  geom_point(data = agg_a, aes(x = delta, y = y, fill = regime), inherit.aes = FALSE, shape = 23, size = 2.0, colour = ink, stroke = 0.35) +
+  geom_segment(data = agg_a, aes(x = 0, xend = delta, y = y, yend = y, colour = regime), inherit.aes = FALSE, linewidth = 0.82) +
+  geom_point(aes(colour = regime), shape = 16, size = 1.20, alpha = 0.65) +
+  geom_point(data = agg_a, aes(x = delta, y = y, fill = regime), inherit.aes = FALSE, shape = 23, size = 2.0, colour = ink, stroke = 0.34) +
   geom_text(data = agg_a, aes(x = lbl_x, y = y, label = lbl, hjust = ifelse(delta >= 0, 0, 1)),
-            inherit.aes = FALSE, size = 1.80, colour = ink, family = "Arial") +
-  scale_colour_manual(values = c(matched_wins = f3_peri, pool_wins = f3_hero)) +
-  scale_fill_manual(values = c(matched_wins = f3_peri, pool_wins = f3_hero)) +
+            inherit.aes = FALSE, size = 1.95, colour = ink, family = "Arial") +
+  scale_colour_manual(values = c(matched_wins = c_picn, pool_wins = f3_rose)) +
+  scale_fill_manual(values = c(matched_wins = c_picn, pool_wins = f3_rose)) +
   scale_y_continuous(breaks = 1:5, labels = rev(lbl), limits = c(0.45, 5.55)) +
-  scale_x_continuous(breaks = c(-0.1, 0, 0.1, 0.2, 0.3), limits = c(-0.15, 0.34)) +
-  labs(title = "Cross-cohort transfer", x = expression(Delta * "MSE (Pooled \u2212 In-study)"), y = NULL) +
-  theme_nature(base_size = 6.4)
+  scale_x_continuous(breaks = c(-0.1, 0, 0.1, 0.2, 0.3), limits = c(-0.16, 0.36)) +
+  labs(title = "Cross-cohort transfer", x = expression(Delta * "MSE (Pooled \u2212 task-specific)"), y = NULL) +
+  theme_nature(base_size = 6.9)
 
-# --- Panel b: Combined-arm trade-off scatter ---
+# --- Panel b: Combined-arm trade-off scatter (EXACT full-precision -20.3% & -47.2%!) ---
 comb_df <- op_s[op_s$arm == "Combined" &
                 op_s$method %in% c("Ridge", "Joint_OLS", "Full_PICN", "LASSO", "ElasticNet", "Indep_Q_sum", "Indep_OLS"), ]
 comb_df$label <- factor(m_map[comb_df$method],
                         levels = c("PICN", "OLS", "NNLS+L2", "LASSO", "Elastic Net", "Indep. (NN)", "Independent"))
 c_off <- list(
-  "PICN"        = c(0.0020, -2.1),
-  "OLS"         = c(0.0020,  0.5),
-  "NNLS+L2"     = c(0.0020,  2.2),
+  "PICN"        = c(-0.0005, -2.5),
+  "OLS"         = c(0.0022,  0.4),
+  "NNLS+L2"     = c(0.0020,  2.4),
   "LASSO"       = c(0.0020,  0.3),
-  "Elastic Net" = c(0.0020, -0.5),
-  "Indep. (NN)" = c(-0.0016, 1.5),
-  "Independent" = c(-0.0018, -2.4)
+  "Elastic Net" = c(0.0020, -0.6),
+  "Indep. (NN)" = c(-0.0014, 2.2),
+  "Independent" = c(-0.0016, -2.6)
 )
 comb_df$lx <- mapply(function(m, x) x + c_off[[as.character(m)]][1], comb_df$label, comb_df$mean_mse)
 comb_df$ly <- mapply(function(m, y) y * 100 + c_off[[as.character(m)]][2], comb_df$label, comb_df$recall_at_k)
-comb_df$hj <- ifelse(comb_df$label %in% c("Indep. (NN)", "Independent"), 1, 0)
+comb_df$hj <- ifelse(comb_df$label %in% c("Indep. (NN)", "Independent", "PICN"), 1, 0)
+
+x_r <- comb_df$mean_mse[comb_df$method == "Ridge"]
+y_r <- comb_df$recall_at_k[comb_df$method == "Ridge"] * 100
+x_nn <- comb_df$mean_mse[comb_df$method == "Indep_Q_sum"]
+y_nn <- comb_df$recall_at_k[comb_df$method == "Indep_Q_sum"] * 100
+x_i <- comb_df$mean_mse[comb_df$method == "Indep_OLS"]
+y_i <- comb_df$recall_at_k[comb_df$method == "Indep_OLS"] * 100
+
+pct_nn  <- (1 - x_r / x_nn) * 100
+pct_ind <- (1 - x_r / x_i) * 100
 
 p_b <- ggplot(comb_df, aes(x = mean_mse, y = recall_at_k * 100, fill = label)) +
-  geom_segment(x = comb_df$mean_mse[comb_df$method == "Indep_OLS"],
-               y = comb_df$recall_at_k[comb_df$method == "Indep_OLS"] * 100,
-               xend = comb_df$mean_mse[comb_df$method == "Ridge"],
-               yend = comb_df$recall_at_k[comb_df$method == "Ridge"] * 100,
-               inherit.aes = FALSE, colour = f3_hero, linewidth = 0.52, linetype = "dashed",
+  geom_segment(x = x_i, y = y_i, xend = x_r, yend = y_r,
+               inherit.aes = FALSE, colour = g_dk, linewidth = 0.50, linetype = "dashed",
                arrow = arrow(length = unit(1.25, "mm"), type = "closed")) +
+  geom_segment(x = x_nn, y = y_nn, xend = x_r, yend = y_r,
+               inherit.aes = FALSE, colour = c_picn_d, linewidth = 0.62,
+               arrow = arrow(length = unit(1.25, "mm"), type = "closed")) +
+  annotate("text", x = (x_nn + x_r) / 2 + 0.0015, y = (y_nn + y_r) / 2 + 1.4,
+           label = sprintf("\u2212%.1f%%", pct_nn), size = 2.05, fontface = "bold", colour = c_picn_d, family = "Arial", hjust = 0) +
+  annotate("text", x = (x_i + x_r) / 2 + 0.001, y = (y_i + y_r) / 2 - 2.3,
+           label = sprintf("\u2212%.1f%%", pct_ind), size = 1.95, fontface = "bold", colour = mid, family = "Arial", hjust = 0) +
   geom_point(aes(size = ifelse(label == "PICN", 3.1, 2.1)), shape = 21, colour = ink, stroke = 0.30) + scale_size_identity() +
   geom_text(aes(x = lx, y = ly, label = label, hjust = hj, fontface = ifelse(label == "PICN", "bold", "plain")),
-            colour = ink, size = 1.80, family = "Arial") +
+            colour = ink, size = 1.95, family = "Arial") +
   scale_fill_manual(values = f3_cols) +
-  coord_cartesian(xlim = c(0.025, 0.059), ylim = c(80, 102)) +
+  coord_cartesian(xlim = c(0.022, 0.060), ylim = c(80, 103)) +
   labs(title = "Combined-arm trade-off", x = "Response MSE", y = "Recall@2 (%)") +
-  theme_nature(base_size = 6.4)
+  theme_nature(base_size = 6.9)
 
-# --- Panel c: Borderless Per-Donor Waterfall (66/66) ---
+# --- Panel c: Per-Query Waterfall ---
 u_r <- op_u[op_u$method == "Ridge", c("arm", "donor", "mse")]
 u_i <- op_u[op_u$method == "Indep_OLS", c("arm", "donor", "mse")]
 wf  <- merge(u_r, u_i, by = c("arm", "donor"), suffixes = c("_picn", "_ind"))
@@ -120,14 +131,14 @@ p_c <- ggplot(wf, aes(x = idx, y = pct, fill = arm_f)) +
   geom_col(width = 0.84, colour = NA) +
   annotate("text", x = 65, y = -76, label = sprintf("%d / %d (med. %.1f%%)",
                                                     sum(wf$pct < 0), nrow(wf), median(wf$pct)),
-           hjust = 1, size = 1.85, family = "Arial", fontface = "bold", colour = "#C84E73") +
-  scale_fill_manual(values = c("IL-13" = f3_hero, "IL-17A" = f3_peri, "Combined" = f3_gold), name = NULL) +
+           hjust = 1, size = 2.0, family = "Arial", fontface = "bold", colour = c_picn_d) +
+  scale_fill_manual(values = c("IL-13" = c_picn, "IL-17A" = f3_rose, "Combined" = f3_gold), name = NULL) +
   coord_cartesian(ylim = c(-85, 6)) +
-  labs(title = "Per-donor error gain (n = 66)", x = "Sorted donor-arm tests", y = expression(Delta * "MSE (%)")) +
-  theme_nature(base_size = 6.4) +
-  theme(legend.position = c(0.78, 0.36))
+  labs(title = "66 donor\u2013arm queries (22 donors)", x = "Sorted donor\u2013arm queries", y = expression(Delta * "MSE vs Indep. (%)")) +
+  theme_nature(base_size = 6.9) +
+  theme(legend.position = c(0.77, 0.36))
 
-# --- Panel d: Borderless Exact-Fit 4x8 Square-Tile Scorecard ---
+# --- Panel d: Borderless Square-Tile 30-Pool Scorecard ---
 op_all <- op_s[op_s$arm == "All_3_arms" & op_s$method != "Zero", ]
 op_all$label <- factor(m_map[op_all$method],
                        levels = rev(c("PICN", "OLS", "NNLS+L2", "LASSO", "Elastic Net",
@@ -147,26 +158,26 @@ sc3 <- do.call(rbind, lapply(mets3, function(mt) {
              txt = ifelse(fin, mt$fmt(v), "\u2014"), stringsAsFactors = FALSE)
 }))
 sc3$metric <- factor(sc3$metric, levels = c("MSE", "Recall", "AP", "AUC"))
-p_d <- plot_nature_scorecard(sc3, pal_f3_sq, "30-pool scorecard", hero_label = "PICN", hero_col = "#D45379")
+p_d <- plot_nature_scorecard(sc3, pal_f3_sq, "30-pool scorecard", hero_label = "PICN", hero_col = c_picn_d)
 
-# --- Panel e: Borderless Equal-Width Per-Arm Open-Pool MSE ---
+# --- Panel e: Per-Arm Open-Pool MSE ---
 arm_df <- op_s[op_s$arm %in% c("IL13", "IL17", "Combined") &
-               op_s$method %in% c("Ridge", "Joint_OLS", "Full_PICN", "LASSO", "Indep_OLS"), ]
-arm_df$label <- factor(m_map[arm_df$method], levels = c("PICN", "OLS", "NNLS+L2", "LASSO", "Independent"))
+               op_s$method %in% c("Ridge", "Joint_OLS", "Full_PICN", "Indep_Q_sum", "Indep_OLS"), ]
+arm_df$label <- factor(m_map[arm_df$method], levels = c("PICN", "OLS", "NNLS+L2", "Indep. (NN)", "Independent"))
 arm_df$arm_f <- factor(arm_df$arm, levels = c("IL13", "IL17", "Combined"), labels = c("IL-13", "IL-17A", "Combined"))
 
 p_e <- ggplot(arm_df, aes(x = arm_f, y = mean_mse, fill = label)) +
   geom_col(position = position_dodge(width = 0.78, preserve = "single"), width = 0.66, colour = NA) +
   geom_errorbar(aes(ymin = lo_mse, ymax = hi_mse),
                 position = position_dodge(width = 0.78, preserve = "single"), width = 0.22, linewidth = 0.26, colour = ink) +
-  scale_fill_manual(values = f3_cols[c("PICN", "OLS", "NNLS+L2", "LASSO", "Independent")], name = NULL) +
-  scale_y_continuous(expand = expansion(mult = c(0, 0.04)), limits = c(0, 0.140)) +
+  scale_fill_manual(values = f3_cols[c("PICN", "OLS", "NNLS+L2", "Indep. (NN)", "Independent")], name = NULL) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.04)), limits = c(0, 0.145)) +
   labs(title = "Open-pool MSE by arm", x = NULL, y = "Mean response MSE") +
-  theme_nature(base_size = 6.4) +
-  theme(legend.position = c(0.58, 0.88), legend.direction = "horizontal") +
+  theme_nature(base_size = 6.9) +
+  theme(legend.position = c(0.56, 0.88), legend.direction = "horizontal") +
   guides(fill = guide_legend(nrow = 2))
 
-# --- Panel f: Borderless Violin + Paired Donor Hairlines Asthma CV ---
+# --- Panel f: Asthma CV ---
 cschemes <- c("pooled", "matched", "half")
 train <- cv[cv$split == "training_CV", ]
 base_cv <- train[train$scheme == "pooled", c("donor", "mse")]
@@ -181,48 +192,17 @@ p_f <- ggplot(train, aes(x, delta)) +
   geom_line(aes(group = donor), colour = g_pale, linewidth = 0.22) +
   geom_violin(aes(x = x0, fill = scheme, group = scheme), width = 0.56, colour = NA, alpha = 0.42, trim = TRUE) +
   geom_point(aes(colour = scheme), shape = 16, size = 0.90, alpha = 0.75) +
-  geom_point(data = agg_f, aes(x = x0, y = delta), inherit.aes = FALSE, shape = 23, size = 1.75, fill = white, colour = ink, stroke = 0.40) +
+  geom_point(data = agg_f, aes(x = x0, y = delta), inherit.aes = FALSE, shape = 23, size = 1.80, fill = white, colour = ink, stroke = 0.38) +
   geom_text(data = agg_f, aes(x = x0, y = max(train$delta) * 1.12, label = lbl),
-            inherit.aes = FALSE, size = 1.80, colour = ink, family = "Arial") +
-  scale_fill_manual(values = c(pooled = f3_peri, matched = f3_hero, half = f3_gold)) +
-  scale_colour_manual(values = c(pooled = "#5B80CE", matched = "#D45379", half = "#C99A3B")) +
+            inherit.aes = FALSE, size = 1.95, colour = ink, family = "Arial") +
+  scale_fill_manual(values = c(pooled = c_picn, matched = f3_rose, half = f3_gold)) +
+  scale_colour_manual(values = c(pooled = c_picn_d, matched = "#C84E73", half = "#C99A3B")) +
   scale_x_continuous(breaks = 1:3, labels = c("Pooled", "Asthma", "50:50"), limits = c(0.5, 3.5)) +
   coord_cartesian(ylim = c(-0.0011, max(train$delta) * 1.24)) +
-  labs(title = "Asthma CV (n = 45)", x = NULL, y = expression(Delta * "MSE vs Pooled")) +
-  theme_nature(base_size = 6.4)
+  labs(title = "Asthma CV (n = 45 donors)", x = NULL, y = expression(Delta * "MSE vs Pooled")) +
+  theme_nature(base_size = 6.9)
 
-# --- Row 3 NEW Panel g: Paired 66-Test Slopegraph (Independent MSE -> PICN MSE, colored by arm!) ---
-slp3 <- rbind(
-  data.frame(id = paste(wf$arm_f, wf$donor), arm = wf$arm_f, state = "Independent", mse = wf$mse_ind),
-  data.frame(id = paste(wf$arm_f, wf$donor), arm = wf$arm_f, state = "PICN",        mse = wf$mse_picn)
-)
-slp3$state <- factor(slp3$state, levels = c("Independent", "PICN"))
-
-p_g <- ggplot(slp3, aes(x = state, y = mse, colour = arm)) +
-  geom_line(aes(group = id), linewidth = 0.34, alpha = 0.55) +
-  geom_point(size = 1.15, alpha = 0.75) +
-  scale_colour_manual(values = c("IL-13" = f3_hero, "IL-17A" = f3_peri, "Combined" = f3_gold), name = NULL) +
-  scale_x_discrete(expand = expansion(add = 0.32)) +
-  coord_cartesian(ylim = c(0, 0.20)) +
-  labs(title = "Paired open-pool MSE (n = 66)", x = NULL, y = "Held-out MSE") +
-  theme_nature(base_size = 6.4) +
-  theme(legend.position = c(0.76, 0.84))
-
-# --- Row 3 NEW Panel h: Open-Pool Donor-Arm MSE ECDF across 66 tests ---
-ec3 <- op_u[op_u$method %in% c("Ridge", "Joint_OLS", "Full_PICN", "LASSO", "Indep_Q_sum", "Indep_OLS"), ]
-ec3$label <- factor(m_map[ec3$method], levels = c("PICN", "OLS", "NNLS+L2", "LASSO", "Indep. (NN)", "Independent"))
-
-p_h <- ggplot(ec3, aes(x = mse, colour = label)) +
-  stat_ecdf(aes(linewidth = ifelse(label == "PICN", 0.90, 0.55)), pad = FALSE) +
-  scale_linewidth_identity() +
-  scale_colour_manual(values = f3_cols, name = NULL) +
-  coord_cartesian(xlim = c(0, 0.145), ylim = c(0, 1.02)) +
-  labs(title = "Open-pool MSE ECDF", x = "Donor-arm MSE", y = "Cumulative fraction") +
-  theme_nature(base_size = 6.4) +
-  theme(legend.position = c(0.74, 0.36))
-
-# --- Row 3 NEW Panel i: IL-17A True-Ligand Rank Distribution across Tools (log10 rank violin+jitter!) ---
-# Combine PICN open-pool IL17 donor ranks (pct_rank -> rank = 1 + (1 - auroc)*29) + native tool ranks on GSE146374 IL17A
+# --- Row 3 Panel g: ASMC IL-17A Target Rank Violin ---
 nat17 <- nat_u[nat_u$dataset == "GSE146374" & nat_u$target == "IL17A", ]
 nat17$tool <- ifelse(nat17$method == "CytoSig_native", "CytoSig",
               ifelse(nat17$method == "NicheNet_v2_native", "NicheNet", "Lignature"))
@@ -231,19 +211,20 @@ picn17_rk <- data.frame(tool = "PICN", rank = pmax(1, round(1 + (1 - op17_picn$a
 rk17 <- rbind(picn17_rk, data.frame(tool = nat17$tool, rank = nat17$rank))
 rk17$tool <- factor(rk17$tool, levels = c("PICN", "CytoSig", "NicheNet", "Lignature"))
 
-p_i <- ggplot(rk17, aes(x = tool, y = rank, fill = tool)) +
+p_g <- ggplot(rk17, aes(x = tool, y = rank, fill = tool)) +
   geom_violin(width = 0.68, colour = NA, alpha = 0.45, trim = TRUE) +
-  geom_jitter(aes(colour = tool), width = 0.11, size = 1.0, shape = 16, alpha = 0.85) +
-  stat_summary(fun = median, geom = "point", shape = 21, size = 1.9, fill = white, colour = ink, stroke = 0.45) +
-  scale_fill_manual(values = c("PICN" = f3_hero, "CytoSig" = f3_peri, "NicheNet" = f3_aqua, "Lignature" = f3_gold)) +
-  scale_colour_manual(values = c("PICN" = "#D45379", "CytoSig" = "#5B80CE", "NicheNet" = "#399AA3", "Lignature" = "#C99A3B")) +
+  geom_jitter(aes(colour = tool), width = 0.11, size = 0.95, shape = 16, alpha = 0.85) +
+  stat_summary(fun = median, geom = "point", shape = 21, size = 1.85, fill = white, colour = ink, stroke = 0.44) +
+  scale_fill_manual(values = c("PICN" = c_picn, "CytoSig" = f3_peri, "NicheNet" = f3_aqua, "Lignature" = f3_gold)) +
+  scale_colour_manual(values = c("PICN" = c_picn_d, "CytoSig" = "#5B80CE", "NicheNet" = "#399AA3", "Lignature" = "#C99A3B")) +
   scale_y_log10(breaks = c(1, 3, 10, 30, 100, 300)) +
-  labs(title = "ASMC IL-17A target rank", x = NULL, y = "Target rank (log10)") +
-  theme_nature(base_size = 6.4)
+  labs(title = "ASMC IL-17A rank", x = NULL, y = "Target rank (log10)") +
+  theme_nature(base_size = 6.9) +
+  theme(axis.text.x = element_text(size = 5.8, angle = 22, hjust = 1))
 
-# --- Row 4 Panel j: TRANSPOSED HORIZONTAL 3x6 BORDERLESS SQUARE-TILE HEATMAP ---
-tasks <- c("GSE146374\nIL-13", "GSE146374\nIL-17A", "GSE123603\nIL-4",
-           "GSE123603\nIL-6", "GSE46903\nIL-4", "GSE46903\nIncr.")
+# --- Row 3 Panel h: CRISP LARGE-FONT 3x6 NATIVE TOP-1% HEATMAP (median ranks in caption/Supplement!) ---
+tasks <- c("ASMC\nIL-13", "ASMC\nIL-17A", "Mac\nIL-4",
+           "Mac\nIL-6", "Mono\nIL-4", "Mono\nIncr.")
 t_key <- function(ds, tgt) {
   if (ds == "GSE146374" && tgt == "IL13")  return(tasks[1])
   if (ds == "GSE146374" && tgt == "IL17A") return(tasks[2])
@@ -256,73 +237,72 @@ t_key <- function(ds, tgt) {
 nat_s$task_lbl <- mapply(t_key, nat_s$dataset, nat_s$target)
 nat_s$m_lbl <- ifelse(nat_s$method == "CytoSig_native", "CytoSig",
                ifelse(nat_s$method == "NicheNet_v2_native", "NicheNet v2", "Lignature"))
-grid_j <- expand.grid(task_lbl = tasks, m_lbl = c("CytoSig", "NicheNet v2", "Lignature"), stringsAsFactors = FALSE)
-grid_j <- merge(grid_j, nat_s[, c("task_lbl", "m_lbl", "top1", "median_rank", "mrr", "mean_pct_rank")],
+grid_h <- expand.grid(task_lbl = tasks, m_lbl = c("CytoSig", "NicheNet v2", "Lignature"), stringsAsFactors = FALSE)
+grid_h <- merge(grid_h, nat_s[, c("task_lbl", "m_lbl", "top1", "median_rank", "mrr", "mean_pct_rank")],
                 by = c("task_lbl", "m_lbl"), all.x = TRUE)
-grid_j$task_lbl <- factor(grid_j$task_lbl, levels = tasks)
-grid_j$m_lbl    <- factor(grid_j$m_lbl, levels = rev(c("CytoSig", "NicheNet v2", "Lignature")))
-grid_j$txt      <- ifelse(is.na(grid_j$top1), "\u2014", sprintf("%.0f%%\n(#%.0f)", grid_j$top1 * 100, grid_j$median_rank))
+grid_h$task_lbl <- factor(grid_h$task_lbl, levels = tasks)
+grid_h$m_lbl    <- factor(grid_h$m_lbl, levels = rev(c("CytoSig", "NicheNet v2", "Lignature")))
+grid_h$txt      <- ifelse(is.na(grid_h$top1), "\u2014", sprintf("%.0f%%", grid_h$top1 * 100))
 
-p_j <- ggplot(grid_j, aes(x = task_lbl, y = m_lbl)) +
+p_h <- ggplot(grid_h, aes(x = task_lbl, y = m_lbl)) +
   geom_tile(aes(fill = mrr), width = 0.90, height = 0.90, colour = white, linewidth = 0.65) +
-  geom_text(aes(label = txt), colour = ink, size = 1.72, family = "Arial", lineheight = 0.86) +
+  geom_text(aes(label = txt, fontface = ifelse(!is.na(top1) & top1 > 0.5, "bold", "plain")),
+            colour = ink, size = 2.35, family = "Arial") +
   scale_fill_gradientn(colours = pal_f3_sq, limits = c(0, 1), breaks = c(0, 0.5, 1.0),
                        na.value = "#F2F4F6", name = "MRR",
-                       guide = guide_colorbar(barheight = unit(15, "mm"), barwidth = unit(2.0, "mm"),
+                       guide = guide_colorbar(barheight = unit(16, "mm"), barwidth = unit(2.1, "mm"),
                                               frame.colour = NA, ticks.colour = ink)) +
   coord_fixed(ratio = 1) +
-  labs(title = "Native tools: Top-1% (rank)", x = NULL, y = NULL) +
-  theme_nature(base_size = 6.3) +
+  labs(title = "Native libraries: Top-1% (6 contrasts)", x = NULL, y = NULL) +
+  theme_nature(base_size = 6.9) +
   theme(axis.line = element_blank(), axis.ticks = element_blank(),
-        axis.text.x = element_text(size = 5.2, colour = ink, lineheight = 0.88),
-        axis.text.y = element_text(size = 5.7, colour = ink),
+        axis.text.x = element_text(size = 5.6, colour = ink, lineheight = 0.90),
+        axis.text.y = element_text(size = 6.2, colour = ink),
         legend.position = "right")
 
-# --- Row 4 Panel k: STRICTLY EQUAL-WIDTH BORDERLESS RANK PERCENTILE BARS ---
+# --- Row 3 Panel i: NON-TRUNCATED (0-100%) RANK PERCENTILE BARS ---
 op_pct <- op_s[op_s$arm %in% c("IL13", "IL17") & op_s$method == "Ridge", ]
 picn_rows <- data.frame(task_lbl = ifelse(op_pct$arm == "IL13", tasks[1], tasks[2]),
                         tool = "PICN", pct = op_pct$auroc * 100, stringsAsFactors = FALSE)
 nat_pct <- data.frame(task_lbl = nat_s$task_lbl, tool = nat_s$m_lbl, pct = nat_s$mean_pct_rank * 100, stringsAsFactors = FALSE)
-k_df <- expand.grid(task_lbl = tasks, tool = c("PICN", "CytoSig", "NicheNet v2", "Lignature"), stringsAsFactors = FALSE)
-k_df <- merge(k_df, rbind(picn_rows, nat_pct), by = c("task_lbl", "tool"), all.x = TRUE)
-k_df$task_lbl <- factor(k_df$task_lbl, levels = tasks)
-k_df$tool     <- factor(k_df$tool, levels = c("PICN", "CytoSig", "NicheNet v2", "Lignature"))
+i_df <- expand.grid(task_lbl = tasks, tool = c("PICN", "CytoSig", "NicheNet v2", "Lignature"), stringsAsFactors = FALSE)
+i_df <- merge(i_df, rbind(picn_rows, nat_pct), by = c("task_lbl", "tool"), all.x = TRUE)
+i_df$task_lbl <- factor(i_df$task_lbl, levels = tasks)
+i_df$tool     <- factor(i_df$tool, levels = c("PICN", "CytoSig", "NicheNet v2", "Lignature"))
 
-p_k <- ggplot(k_df, aes(x = task_lbl, y = pct, fill = tool)) +
+p_i <- ggplot(i_df, aes(x = task_lbl, y = pct, fill = tool)) +
   geom_hline(yintercept = 50, colour = g_dk, linetype = "dashed", linewidth = 0.38) +
   geom_col(position = position_dodge(width = 0.78, preserve = "single"), width = 0.66, colour = NA, na.rm = TRUE) +
-  scale_fill_manual(values = f3_cols[c("PICN", "CytoSig", "NicheNet v2", "Lignature")], name = NULL) +
-  scale_y_continuous(expand = expansion(mult = c(0, 0.02))) +
-  coord_cartesian(ylim = c(40, 114)) +
-  labs(title = "Rank percentile across cohorts", x = NULL, y = "Rank percentile (%)") +
-  theme_nature(base_size = 6.3) +
-  theme(axis.text.x = element_text(size = 5.2, colour = ink, lineheight = 0.88),
-        legend.position = c(0.52, 0.94), legend.direction = "horizontal")
+  scale_fill_manual(values = c("PICN" = c_picn, "CytoSig" = f3_peri, "NicheNet v2" = f3_aqua, "Lignature" = f3_gold), name = NULL) +
+  scale_y_continuous(breaks = c(0, 25, 50, 75, 100), expand = expansion(mult = c(0, 0.02))) +
+  coord_cartesian(ylim = c(0, 122)) +
+  labs(title = "Rank percentile (6 contrasts)", x = NULL, y = "Rank percentile (%)") +
+  theme_nature(base_size = 6.9) +
+  theme(axis.text.x = element_text(size = 5.3, colour = ink, lineheight = 0.88),
+        legend.position = c(0.50, 0.94), legend.direction = "horizontal") +
+  guides(fill = guide_legend(nrow = 2))
 
-savefig(3, 226, function() {
+savefig(3, 164, function() {
   rect_g(0, 0, width_mm, H, fill = white, stroke = NA)
 
-  # Row 1 (y: 3..57, h=54mm)
-  plotat(2.5,   3.5, 65.0, 53.0, p_a)
-  plotat(69.5,  3.5, 55.0, 53.0, p_b)
-  plotat(126.0, 3.5, 56.0, 53.0, p_c)
+  # STRICT 3-column grid: Col1=2.0 (w=61.5), Col2=65.0 (w=57.5), Col3=124.0 (w=58.0)
+  # Row 1 (y: 2..53.5, h=51.5mm)
+  plotat(2.0,   2.8, 61.5, 50.5, p_a)
+  plotat(65.0,  2.8, 57.5, 50.5, p_b)
+  plotat(124.0, 2.8, 58.0, 50.5, p_c)
 
-  # Row 2 (y: 59..116, h=57mm)
-  plotat(2.5,   60.0, 57.5, 55.0, p_d)
-  plotat(61.5,  60.0, 62.5, 55.0, p_e)
-  plotat(125.5, 60.0, 56.5, 55.0, p_f)
+  # Row 2 (y: 55..109, h=54mm)
+  plotat(2.0,   55.8, 61.5, 53.0, p_d)
+  plotat(65.0,  55.8, 57.5, 53.0, p_e)
+  plotat(124.0, 55.8, 58.0, 53.0, p_f)
 
-  # Row 3 (y: 118..171, h=53mm): Slopegraph g + ECDF h + Rank violin i
-  plotat(2.5,   119.5, 60.0, 51.0, p_g)
-  plotat(64.5,  119.5, 59.5, 51.0, p_h)
-  plotat(126.0, 119.5, 56.0, 51.0, p_i)
+  # Row 3 (y: 111..162.5, h=51.5mm): g (Col1=2.0) + h (47.0, top-aligned!) + i (Col3=124.0 aligned with c & f!)
+  plotat(2.0,   112.0, 42.5, 50.5, p_g)
+  plotat(46.0,  112.0, 76.5, 50.5, p_h)
+  plotat(124.0, 112.0, 58.0, 50.5, p_i)
 
-  # Row 4 (y: 173..224, h=51mm): Horizontal 3x6 heatmap j + Equal-bar-width percentile k
-  plotat(2.5,   175.0, 90.0, 48.0, p_j)
-  plotat(94.0,  174.0, 88.0, 50.0, p_k)
-
-  plab(1.5,   2.0,   "a"); plab(68.5,  2.0,   "b"); plab(125.0, 2.0,   "c")
-  plab(1.5,   58.5,  "d"); plab(60.5,  58.5,  "e"); plab(124.5, 58.5,  "f")
-  plab(1.5,   118.0, "g"); plab(63.5,  118.0, "h"); plab(125.0, 118.0, "i")
-  plab(1.5,   173.0, "j"); plab(93.0,  173.0, "k")
+  # Strictly aligned panel letters: a/d/g at 1.0, b/e at 64.0, c/f/i at 123.0!
+  plab(1.0,   1.4,   "a"); plab(64.0,  1.4,   "b"); plab(123.0, 1.4,   "c")
+  plab(1.0,   54.4,  "d"); plab(64.0,  54.4,  "e"); plab(123.0, 54.4,  "f")
+  plab(1.0,   110.6, "g"); plab(45.0,  110.6, "h"); plab(123.0, 110.6, "i")
 })

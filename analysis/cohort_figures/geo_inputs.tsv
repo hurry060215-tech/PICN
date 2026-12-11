@@ -1,0 +1,5 @@
+series	file	url	sha256	bytes
+GSE146374	GSE146374_RawExpData_67Indivs.csv.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146374/suppl/GSE146374_RawExpData_67Indivs.csv.gz	79f66a9972bff9dd2ca4aad9297e50811df1eaf8e7b468d0ee286106a5e5863f	44885926
+GSE96695	GSE96695_non-normalized.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96695/suppl/GSE96695_non-normalized.txt.gz	fc398790fee51073717eb4322ea350628807de7b2d57bd0b67e4a33b3222acab	5259182
+GSE96694	GSE96694_non-normalized.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96694/suppl/GSE96694_non-normalized.txt.gz	18134e0ae0e47579f997a510ef51fc1def873382e94d49b9027b8ab0898878c7	5440162
+GSE146374_metadata	GSE146374_series_matrix.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146374/matrix/GSE146374_series_matrix.txt.gz	63377222cd5fc836b51e32fe81a4829352051d973bfec4db75f2564dc06b5b68	25477842

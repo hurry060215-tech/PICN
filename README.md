@@ -25,6 +25,8 @@ The example uses three synthetic genes. Fixed transfer predicts 3 for gene3. Con
 
 Rows and columns are matched by gene and signature identifiers. The default in this manuscript version is joint Ridge, with a fixed penalty equal to 0.05 times the mean diagonal of the inference design's Gram matrix. Pass `method="ols"` for unpenalized joint least squares or `method="full_experimental"` for nonnegative Ridge. These options share the input data and return separate method labels. Prediction error and administered-ligand recovery are separate endpoints. A coefficient is conditional on the measured profiles and design.
 
+**Other main figures:** [Replay Figures 1, 3 and 4](analysis/cohort_figures/README.md) from the pinned public inputs. Run `python analysis/cohort_figures/replay.py --mode results --out results/cohorts` in the documented environment, or use `--mode render` for the figure-ready tables.
+
 ## Repository map
 
 - [Response fitting](src/picn/response_fit.py) and [regression tests](tests/test_response_fit.py).

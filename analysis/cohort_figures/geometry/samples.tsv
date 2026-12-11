@@ -1,0 +1,7 @@
+	group	n	umi	atlas_total	atlas_matched	title	biosample	status	sample_unit	sample_id	series	time	annotation	condition	fraction_of_captured
+GSM5319987	MG	290	757950	7238.0	6198.0	Brain Sham rep1	SAMN19235062	OBSERVED	individual brain specimen per study; mouse tag not supplied	GSM5319987	GSE174574	24h	StrokeTime reanalysis (exact composite barcode)	Sham	0.0330635047315015
+GSM5319988	MG	257	711166	6986.0	5942.0	Brain Sham rep2	SAMN19235061	OBSERVED	individual brain specimen per study; mouse tag not supplied	GSM5319988	GSE174574	24h	StrokeTime reanalysis (exact composite barcode)	Sham	0.0300936768149883
+GSM5319989	MG	281	713205	7952.0	7037.0	Brain Sham rep3	SAMN19235060	OBSERVED	individual brain specimen per study; mouse tag not supplied	GSM5319989	GSE174574	24h	StrokeTime reanalysis (exact composite barcode)	Sham	0.0281563126252505
+GSM5319990	MG	399	1450872	10952.0	7473.0	Brain MCAO rep1	SAMN19235059	OBSERVED	individual brain specimen per study; mouse tag not supplied	GSM5319990	GSE174574	24h	StrokeTime reanalysis (exact composite barcode)	MCAO	0.0338939857288481
+GSM5319991	MG	431	1783094	10496.0	7649.0	Brain MCAO rep2	SAMN19235058	OBSERVED	individual brain specimen per study; mouse tag not supplied	GSM5319991	GSE174574	24h	StrokeTime reanalysis (exact composite barcode)	MCAO	0.0379368013379104
+GSM5319992	MG	313	1447526	7776.0	5455.0	Brain MCAO rep3	SAMN19235091	OBSERVED	individual brain specimen per study; mouse tag not supplied	GSM5319992	GSE174574	24h	StrokeTime reanalysis (exact composite barcode)	MCAO	0.0386229022704837
