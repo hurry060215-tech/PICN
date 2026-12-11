@@ -4,6 +4,8 @@ This release targets the three OUP submission figures identified by [SHA256](sub
 
 **[Download manifest](DOWNLOADS.tsv)** lists individual public URLs, SHA256 and sizes for the panel data, processed intermediate inputs and official GEO files. Git includes all small prepared inputs. `--mode render` needs no GEO download. `--mode results` fetches only the official files required by the requested figures, validates their hashes, regenerates the panel tables, and then renders from the regenerated values. All generated tables must agree with the archived table on explicit keys, numeric values and missingness (atol = rtol = 1e-9). The figure and method lists are fixed.
 
+[Clean-checkout results and comparison to the submitted PDFs](verification/README.md).
+
 ## From a clean checkout
 
 Use Python 3.10 and R 4.5.2 (Bioconductor 3.22). A full example for PowerShell on Windows follows. Use the equivalent environment export and virtual-environment paths on Unix.

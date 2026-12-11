@@ -1,0 +1,136 @@
+{
+  "mode": "render",
+  "figures": [
+    1,
+    3,
+    4
+  ],
+  "python": "3.10.20 | packaged by conda-forge | (main, Mar  5 2026, 16:36:49) [MSC v.1944 64 bit (AMD64)]",
+  "tables": {
+    "f2_heatmap": {
+      "figure": 1,
+      "rows": 1058,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "f2_differences": {
+      "figure": 1,
+      "rows": 198,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "f2_ci": {
+      "figure": 1,
+      "rows": 9,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "f2_errors": {
+      "figure": 1,
+      "rows": 66,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "asmc_gene_scatter": {
+      "figure": 1,
+      "rows": 8940,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "asmc_donor_enriched": {
+      "figure": 1,
+      "rows": 132,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "reference_units": {
+      "figure": 3,
+      "rows": 158,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "context_units": {
+      "figure": 3,
+      "rows": 157,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "openpool30_extended_summary": {
+      "figure": 3,
+      "rows": 36,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "openpool30_extended_units": {
+      "figure": 3,
+      "rows": 594,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "native_multicohort_summary": {
+      "figure": 3,
+      "rows": 14,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "native_multicohort_units": {
+      "figure": 3,
+      "rows": 164,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "f4_st2": {
+      "figure": 4,
+      "rows": 18,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "f4_geometry": {
+      "figure": 4,
+      "rows": 3,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "f4_external": {
+      "figure": 4,
+      "rows": 13,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "st2_enriched": {
+      "figure": 4,
+      "rows": 6,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "st2_gene_scatter": {
+      "figure": 4,
+      "rows": 17083,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "collinearity_simulation": {
+      "figure": 4,
+      "rows": 1080,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    },
+    "glia_taskA_vs_taskB_summary": {
+      "figure": 4,
+      "rows": 12,
+      "origin": "frozen panel data",
+      "max_abs_diff": null
+    }
+  },
+  "outputs": {
+    "Figure1.pdf": "1d1a2f5406ab8fa60cdc6c111911a42cd410ff7a5dfb7f4690df9d02b8d9c3b2",
+    "Figure1.png": "985f6a15c4773f0aad17e73fc8e546e8b64d20d79478f39eda8c6d0e11a61747",
+    "Figure1.svg": "57eea60689c812843d558d25fe02c58b1480cc80c8c7188d52b43cb78e75c0a8",
+    "Figure3.pdf": "ebae22791682fc03dc2bbe5982063b9c1c410be89a55742f679563e25efd35ca",
+    "Figure3.png": "42da666ff5312e6998f82fb9295ae97472b46576a225cea5014f7f0c9c392469",
+    "Figure3.svg": "57d6cb7c5dc65911808aa4425fa75380ce65a6166a2bea5d7c8788d7d2a70019",
+    "Figure4.pdf": "0b9a2bd60893e6af731831a83c22aa56b54a9df02a572fc50e9b84309ac7b4c6",
+    "Figure4.png": "12112a766c1b2c9ea837bbe6b6e84aafb6abf74a051f10c760eaa6e5accfabab",
+    "Figure4.svg": "35dc18573e815c8ff06cfaba335284d495ee3ae3f873a55ea75a18b57e011d16"
+  }
+}
