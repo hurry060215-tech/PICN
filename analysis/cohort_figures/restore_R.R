@@ -17,12 +17,12 @@ for (i in seq_len(nrow(locked))) {
   pkg <- locked$package[i]
   if(dir.exists(file.path(lib,pkg))) next
   src <- find.package(pkg,quiet=TRUE)
-  if(length(src) && as.character(packageVersion(pkg,lib.loc=dirname(src)))==locked$version[i]) {
+  if(length(src) && packageVersion(pkg,lib.loc=dirname(src))==package_version(locked$version[i])) {
     if(!file.copy(src,lib,recursive=TRUE)) stop("Could not hydrate ",pkg)
   }
 }
 renv::restore(project=project,library=lib,lockfile=file.path(here,"renv.lock"),prompt=FALSE)
 for(i in seq_len(nrow(locked)))
-  stopifnot(as.character(packageVersion(locked$package[i],lib.loc=lib))==locked$version[i])
+  stopifnot(packageVersion(locked$package[i],lib.loc=lib)==package_version(locked$version[i]))
 cat("Set R_LIBS_USER to",lib,"before launching the replay.\n")
 
