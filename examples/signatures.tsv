@@ -1,0 +1,8 @@
+gene	ligand_A	ligand_B	role
+g01	1	-0.2	inference
+g02	0	1	inference
+g03	-1	0.4	inference
+g04	0.3	0.9	inference
+g05	0.5	-0.4	evaluation
+g06	-0.8	1	evaluation
+

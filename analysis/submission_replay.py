@@ -26,6 +26,7 @@ def digest(p):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--results-only', action='store_true', help='Compute the PRIES numerical results without rendering legacy manuscript figures or tables.')
     parser.add_argument("--context", type=Path, default=HERE/"locks"/"table1_context.json")
     args = parser.parse_args()
     out = bench.OUT_DIR
@@ -59,9 +60,10 @@ def main():
                                n_clusters=d["n_studies"],mean=d["unit_mean"],ci_lo=d["unit_lo"],ci_hi=d["unit_hi"]))
     pair=pd.DataFrame(paired)
     pair.to_csv(out/"ismb_final_paired_stats.tsv",sep="\t",index=False)
-    make_table(data,pair,per_lig,meta,args.context)
-    subprocess.run(["Rscript","--vanilla",str(HERE/"figures/draw_figure2.R")],check=True)
-    subprocess.run(["Rscript","--vanilla",str(HERE/"figures/draw_submission_s1.R")],check=True)
+    if not args.results_only:
+        make_table(data,pair,per_lig,meta,args.context)
+        subprocess.run(["Rscript","--vanilla",str(HERE/"figures/draw_figure2.R")],check=True)
+        subprocess.run(["Rscript","--vanilla",str(HERE/"figures/draw_submission_s1.R")],check=True)
     objects=[p for p in RESULTS.rglob("*") if p.is_file()]
     inputs=[bench.INFO_PATH,bench.DIFF_PATH,bench.NICHENET_PATH]
     manifest=dict(python=sys.version,numpy=np.__version__,pandas=pd.__version__,scipy=scipy.__version__,
