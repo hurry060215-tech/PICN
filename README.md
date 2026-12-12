@@ -1,6 +1,8 @@
-# PICN
+# PRIES: predicting responses to interventions in extracellular signaling
 
-Perturbation-informed prediction and multi-ligand deconvolution of receiver-cell transcriptional responses. This source release accompanies the ISMB/ECCB 2027 **submission**.
+**PRIES** — Predicting Responses to Interventions in Extracellular Signaling. Running title: *PRIES response prediction*. The package and repository keep their historical PICN names.
+
+[Two tutorials, Figure 2 numerical benchmark and Figure 4 equivalent-fit reconstruction](analysis/PRIES.md).
 
 ## Install and run
 
@@ -12,11 +14,12 @@ Use Python 3.10 or later. From a fresh checkout:
 git clone https://github.com/hurry060215-tech/PICN.git
 cd PICN
 python -m pip install ".[tests]"
-python examples/response.py
+python examples/fixed_transfer.py
+python examples/conditional_prediction.py
 python -m pytest -q
 ```
 
-The example uses three synthetic genes. Fixed transfer predicts 3 for gene3. Conditional joint Ridge predicts approximately −0.95238 after seeing the other two genes. No R installation or external data are required for either prediction.
+The six-gene synthetic example predicts 0.4 and −1.0 at fixed amplitude. The conditional example reads four disjoint inference genes and predicts 0.29147 and −0.32178 on the two held-out genes. These examples run without R or network requests.
 
 | Task | Python entry point | Query information |
 |---|---|---|
@@ -25,7 +28,7 @@ The example uses three synthetic genes. Fixed transfer predicts 3 for gene3. Con
 
 Rows and columns are matched by gene and signature identifiers. The default in this manuscript version is joint Ridge, with a fixed penalty equal to 0.05 times the mean diagonal of the inference design's Gram matrix. Pass `method="ols"` for unpenalized joint least squares or `method="full_experimental"` for nonnegative Ridge. These options share the input data and return separate method labels. Prediction error and administered-ligand recovery are separate endpoints. A coefficient is conditional on the measured profiles and design.
 
-**Other main figures:** [Replay Figures 1, 3 and 4](analysis/cohort_figures/README.md) from the pinned public inputs. Run `python analysis/cohort_figures/replay.py --mode results --out results/cohorts` in the documented environment, or use `--mode render` for the figure-ready tables.
+**Archived figure layout:** [Replay Figures 1, 3 and 4](analysis/cohort_figures/README.md) from the pinned public inputs. Run `python analysis/cohort_figures/replay.py --mode results --out results/cohorts` in the documented environment, or use `--mode render` for the figure-ready tables.
 
 ## Repository map
 
